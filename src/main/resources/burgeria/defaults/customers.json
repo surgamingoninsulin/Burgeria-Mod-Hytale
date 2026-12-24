@@ -1,0 +1,77 @@
+{
+  "//": "Hand-written customer types: {\"appearance\": <model id>, \"names\": [...]}. Every generated person (humans.json, npcs.json, made with tools/make_humans.py, tools/make_player_npcs.py or the NPC Maker tool) is added automatically by tools/generate_assets.py, so this list is only for extra models. Humans only: the Kweebecs, Feran, Klops, Slothians and Tuluks were taken out (0.5.x).",
+  "customers": [
+    {
+      "appearance": "Burgeria_Human_02",
+      "names": [
+        "Sophie"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Human_03",
+      "names": [
+        "Pablo"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Human_07",
+      "names": [
+        "Jonas"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Human_08",
+      "names": [
+        "Nina"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Human_09",
+      "names": [
+        "Thijs"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Human_14",
+      "names": [
+        "Lieke"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_01",
+      "names": [
+        "Wout"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_02",
+      "names": [
+        "Roos"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_03",
+      "names": [
+        "Felix"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_04",
+      "names": [
+        "Clara"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_07",
+      "names": [
+        "Koen"
+      ]
+    },
+    {
+      "appearance": "Burgeria_Npc_08",
+      "names": [
+        "Rosa"
+      ]
+    }
+  ]
+}

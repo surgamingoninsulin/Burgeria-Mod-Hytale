@@ -1,0 +1,79 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Rice_Roll_Medley.name",
+    "Description": "burgeria.items.Burgeria_Rice_Roll_Medley.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Rice_Roll_Medley.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Rice_Roll_Medley.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Rice_Roll_Medley.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#58472d",
+    "TextureComputedColor": "#58472d",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 5,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Cooked_Rice",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Burgeria_Fish_Fillet_Cooked",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Plant_Crop_Lettuce_Item",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Rice_Roll_Medley",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

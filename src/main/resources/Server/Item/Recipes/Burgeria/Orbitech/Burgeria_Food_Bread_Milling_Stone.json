@@ -1,0 +1,29 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Milling_Stone"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Food_Bread",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Bun_Bottom",
+      "Quantity": 1
+    },
+    {
+      "ItemId": "Burgeria_Bun_Top",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Bun_Bottom",
+    "Quantity": 1
+  },
+  "TimeSeconds": 1.5
+}

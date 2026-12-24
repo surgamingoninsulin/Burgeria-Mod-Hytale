@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Overcooked_Fries.name",
+    "Description": "burgeria.items.Burgeria_Overcooked_Fries.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Overcooked_Fries.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Overcooked_Fries.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Overcooked_Fries.png"
+}

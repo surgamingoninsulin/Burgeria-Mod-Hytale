@@ -1,0 +1,41 @@
+{
+  "Name": "Burgeria",
+  "Icon": "Icons/ItemCategories/Burgeria.png",
+  "Children": [
+    {
+      "Id": "Kitchen",
+      "Name": "burgeria.ui.itemcategory.kitchen",
+      "Icon": "Icons/ItemCategories/Burgeria_Kitchen.png"
+    },
+    {
+      "Id": "Automation",
+      "Name": "burgeria.ui.itemcategory.automation",
+      "Icon": "Icons/ItemCategories/Burgeria_Automation.png"
+    },
+    {
+      "Id": "Ingredients",
+      "Name": "burgeria.ui.itemcategory.ingredients",
+      "Icon": "Icons/ItemCategories/Burgeria_Ingredients.png"
+    },
+    {
+      "Id": "Food",
+      "Name": "burgeria.ui.itemcategory.food",
+      "Icon": "Icons/ItemCategories/Burgeria_Food.png"
+    },
+    {
+      "Id": "Farming",
+      "Name": "burgeria.ui.itemcategory.farming",
+      "Icon": "Icons/ItemCategories/Burgeria_Farming.png"
+    },
+    {
+      "Id": "Tools",
+      "Name": "burgeria.ui.itemcategory.tools",
+      "Icon": "Icons/ItemCategories/Burgeria_Tools.png"
+    },
+    {
+      "Id": "Shop",
+      "Name": "burgeria.ui.itemcategory.shop",
+      "Icon": "Icons/ItemCategories/Burgeria_Shop.png"
+    }
+  ]
+}

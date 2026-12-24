@@ -1,0 +1,167 @@
+// End-of-day ticket: a till receipt of the day's takings, shown when the shop's opening hours end.
+// Filled by dev.burgeria.ui.DayTicketPage. Pictures: Burgeria/Ticket/*.png (tools/make_ticket_ui.py, which also
+// draws previews/ticket.png with this same layout). No page background: only the ticket and its two buttons.
+$C = "../Common.ui";
+
+@Ink = #342822;
+@Soft = #78685c;
+@Green = #2e7d32;
+@Red = #be281e;
+
+@Line = LabelStyle(FontSize: 17, TextColor: @Ink, VerticalAlignment: Center);
+@Qty = LabelStyle(FontSize: 17, TextColor: @Soft, VerticalAlignment: Center, HorizontalAlignment: End);
+@Amount = LabelStyle(FontSize: 17, TextColor: @Ink, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: End);
+@AmountGreen = LabelStyle(FontSize: 17, TextColor: @Green, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: End);
+@AmountRed = LabelStyle(FontSize: 17, TextColor: @Red, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: End);
+@Head = LabelStyle(FontSize: 16, TextColor: @Soft, RenderBold: true, RenderUppercase: true, VerticalAlignment: Center);
+@ButtonLabel = LabelStyle(FontSize: 17, TextColor: #ffffff, RenderBold: true, RenderUppercase: true,
+                          HorizontalAlignment: Center, VerticalAlignment: Center);
+
+Group #Ticket {
+  Anchor: (Width: 420, Height: 790);
+  LayoutMode: Top;
+
+  Group { Anchor: (Height: 14); Background: (TexturePath: "Ticket/EdgeTop.png"); }
+
+  Group #Paper {
+    Anchor: (Height: 690);
+    LayoutMode: Top;
+    Padding: (Horizontal: 22, Top: 18);
+    Background: (TexturePath: "Ticket/Paper.png");
+
+    Group #Logo { Anchor: (Height: 94, Bottom: 14); Background: (TexturePath: "Ticket/Logo.png"); }
+
+    Label #Heading {
+      Anchor: (Height: 32);
+      Text: "Day summary";
+      Style: (FontSize: 24, TextColor: @Ink, RenderBold: true, RenderUppercase: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+    }
+    Label #Sub {
+      Anchor: (Height: 28);
+      Style: (FontSize: 15, TextColor: @Soft, HorizontalAlignment: Center, VerticalAlignment: Center);
+    }
+
+    Group { Anchor: (Height: 2, Top: 6, Bottom: 6); Background: (TexturePath: "Ticket/Dash.png"); }
+
+    Group #Sold {
+      Anchor: (Height: 28);
+      Label { Anchor: (Left: 0, Width: 230); Text: "Burgers sold"; Style: @Line; }
+      Label #Qty { Anchor: (Left: 160, Width: 80); Style: @Qty; }
+      Label #Amount { Anchor: (Right: 0, Width: 150); Style: @Amount; }
+    }
+    Group #Perfect {
+      Anchor: (Height: 28);
+      Label { Anchor: (Left: 0, Width: 230); Text: "Perfect burgers"; Style: @Line; }
+      Label #Qty { Anchor: (Left: 160, Width: 80); Style: @Qty; }
+    }
+    Group #Missed {
+      Anchor: (Height: 28);
+      Label { Anchor: (Left: 0, Width: 230); Text: "Missed orders"; Style: @Line; }
+      Label #Qty { Anchor: (Left: 160, Width: 80); Style: @Qty; }
+      Label #Amount { Anchor: (Right: 0, Width: 150); Style: @AmountRed; }
+    }
+    Group #Mistakes {
+      Anchor: (Height: 28);
+      Label { Anchor: (Left: 0, Width: 230); Text: "Mistakes (paid less)"; Style: @Line; }
+      Label #Amount { Anchor: (Right: 0, Width: 150); Style: @AmountRed; }
+    }
+    Group #Licences {
+      Anchor: (Height: 28);
+      Label { Anchor: (Left: 0, Width: 230); Text: "Licences bought"; Style: @Line; }
+      Label #Qty { Anchor: (Left: 160, Width: 80); Style: @Qty; }
+      Label #Amount { Anchor: (Right: 0, Width: 150); Style: @AmountRed; }
+    }
+
+    Group { Anchor: (Height: 2, Top: 8, Bottom: 6); Background: (TexturePath: "Ticket/Dash.png"); }
+
+    Group #Earned {
+      Anchor: (Height: 26);
+      Label { Anchor: (Left: 0, Width: 150); Text: "Earned"; Style: @Head; }
+      Label #Amount { Anchor: (Right: 0, Width: 200); Style: @AmountGreen; }
+    }
+    Group #Lost {
+      Anchor: (Height: 26);
+      Label { Anchor: (Left: 0, Width: 150); Text: "Lost"; Style: @Head; }
+      Label #Amount { Anchor: (Right: 0, Width: 200); Style: @AmountRed; }
+    }
+    Group #Paid {
+      Anchor: (Height: 26);
+      Label { Anchor: (Left: 0, Width: 150); Text: "Paid"; Style: @Head; }
+      Label #Amount { Anchor: (Right: 0, Width: 200); Style: @AmountRed; }
+    }
+
+    Group { Anchor: (Height: 3, Top: 6, Bottom: 9); Background: (TexturePath: "Ticket/DashBold.png"); }
+
+    Group #Total {
+      Anchor: (Height: 40);
+      Label { Anchor: (Left: 0, Width: 160); Text: "Total"; Style: (FontSize: 26, TextColor: @Ink, RenderBold: true, RenderUppercase: true, VerticalAlignment: Center); }
+      Label #Plus { Anchor: (Right: 0, Width: 220); Style: (FontSize: 26, TextColor: @Green, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: End); }
+      Label #Minus { Anchor: (Right: 0, Width: 220); Style: (FontSize: 26, TextColor: @Red, RenderBold: true, VerticalAlignment: Center, HorizontalAlignment: End); }
+    }
+
+    Group { Anchor: (Height: 2, Top: 6, Bottom: 6); Background: (TexturePath: "Ticket/Dash.png"); }
+
+    Group #Served {
+      Anchor: (Height: 30);
+      Label { Anchor: (Left: 0, Width: 220); Text: "Customers served"; Style: @Line; }
+      Label #Value { Anchor: (Right: 0, Width: 120); Style: @Amount; }
+    }
+    Group #Rating {
+      Anchor: (Height: 30);
+      Label { Anchor: (Left: 0, Width: 120); Text: "Rating"; Style: @Line; }
+      Group #Stars {
+        Anchor: (Left: 128, Width: 130, Height: 22);
+        LayoutMode: Left;
+        Group #S0 { Anchor: (Width: 22, Height: 22, Right: 4); Group #Full { Background: (TexturePath: "Ticket/StarFull.png"); } Group #Half { Background: (TexturePath: "Ticket/StarHalf.png"); } Group #Empty { Background: (TexturePath: "Ticket/StarEmpty.png"); } }
+        Group #S1 { Anchor: (Width: 22, Height: 22, Right: 4); Group #Full { Background: (TexturePath: "Ticket/StarFull.png"); } Group #Half { Background: (TexturePath: "Ticket/StarHalf.png"); } Group #Empty { Background: (TexturePath: "Ticket/StarEmpty.png"); } }
+        Group #S2 { Anchor: (Width: 22, Height: 22, Right: 4); Group #Full { Background: (TexturePath: "Ticket/StarFull.png"); } Group #Half { Background: (TexturePath: "Ticket/StarHalf.png"); } Group #Empty { Background: (TexturePath: "Ticket/StarEmpty.png"); } }
+        Group #S3 { Anchor: (Width: 22, Height: 22, Right: 4); Group #Full { Background: (TexturePath: "Ticket/StarFull.png"); } Group #Half { Background: (TexturePath: "Ticket/StarHalf.png"); } Group #Empty { Background: (TexturePath: "Ticket/StarEmpty.png"); } }
+        Group #S4 { Anchor: (Width: 22, Height: 22, Right: 4); Group #Full { Background: (TexturePath: "Ticket/StarFull.png"); } Group #Half { Background: (TexturePath: "Ticket/StarHalf.png"); } Group #Empty { Background: (TexturePath: "Ticket/StarEmpty.png"); } }
+      }
+      Label #Value { Anchor: (Right: 0, Width: 100); Style: @Amount; }
+    }
+    Group #Reputation {
+      Anchor: (Height: 32);
+      Label { Anchor: (Left: 0, Width: 220); Text: "Reputation"; Style: @Line; }
+      Label #Plus { Anchor: (Right: 0, Width: 120); Style: @AmountGreen; }
+      Label #Minus { Anchor: (Right: 0, Width: 120); Style: @AmountRed; }
+    }
+
+    Group { Anchor: (Height: 2, Top: 6, Bottom: 6); Background: (TexturePath: "Ticket/Dash.png"); }
+
+    Group { Anchor: (Height: 40, Left: 68, Right: 68, Top: 2, Bottom: 4); Background: (TexturePath: "Ticket/Barcode.png"); }
+    Label #TicketNo {
+      Anchor: (Height: 30);
+      Style: (FontSize: 15, TextColor: @Soft, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+    }
+  }
+
+  Group { Anchor: (Height: 14); Background: (TexturePath: "Ticket/EdgeBottom.png"); }
+
+  Group #Buttons {
+    Anchor: (Height: 48, Top: 24);
+    LayoutMode: Center;
+
+    TextButton #Continue {
+      Anchor: (Width: 180, Height: 48, Right: 20);
+      Text: "Continue";
+      Style: TextButtonStyle(
+        Default: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Default.png", Border: 20), LabelStyle: @ButtonLabel),
+        Hovered: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Hovered.png", Border: 20), LabelStyle: @ButtonLabel),
+        Pressed: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Pressed.png", Border: 20), LabelStyle: @ButtonLabel),
+        Sounds: $C.@ButtonSounds
+      );
+    }
+
+    TextButton #CloseShop {
+      Anchor: (Width: 180, Height: 48);
+      Text: "Close shop";
+      Style: TextButtonStyle(
+        Default: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Default.png", Border: 20), LabelStyle: @ButtonLabel),
+        Hovered: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Hovered.png", Border: 20), LabelStyle: @ButtonLabel),
+        Pressed: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Pressed.png", Border: 20), LabelStyle: @ButtonLabel),
+        Sounds: $C.@ButtonsCancel
+      );
+    }
+  }
+}

@@ -1,0 +1,150 @@
+// Burger Counter, Settings tab: all Burgeria settings. Filled by dev.burgeria.ui.SettingsPage.
+// Sound sliders are per player; #Fields gets one Burgeria/SettingRow.ui per shop setting (admins can save them).
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+@RowLabel = LabelStyle(FontSize: 14, TextColor: #2b2b2b, VerticalAlignment: Center);
+@Help = LabelStyle(FontSize: 12, TextColor: #5a5040, Wrap: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Shop Settings";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Group #Tabs {
+        LayoutMode: Left;
+        Anchor: (Height: 0);
+        Visible: false;
+
+        $P.@SecondaryTextButton #TabCounter {
+          @Text = "Counter";
+          @Anchor = Anchor(Width: 200, Right: 8);
+        }
+
+        $P.@TextButton #TabSettings {
+          @Text = "Settings";
+          @Anchor = Anchor(Width: 200, Right: 8);
+        }
+      }
+
+      Label #Notice {
+        Anchor: (Height: 28, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        // ---- sound (only for you) ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 430);
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label {
+            Text: "Sound (only for you)";
+            Anchor: (Height: 22, Bottom: 8);
+            Style: @ColumnTitle;
+          }
+
+          Label { Text: "All Burgeria sounds"; Anchor: (Height: 24); Style: @RowLabel; }
+          $C.@SliderNumberField #VolMaster {
+            @Anchor = Anchor(Height: 30, Left: 6, Right: 8);
+            NumberFieldStyle: InputFieldStyle(TextColor: #1c3a8c, RenderBold: true);
+            NumberFieldContainerAnchor: (Width: 64, Left: 10);
+            NumberFieldSuffix: " %";
+            Step: 5;
+            Value: 100;
+          }
+          Group { Anchor: (Height: 14); }
+
+          Label { Text: "Kitchen timer (ticks, beeps, burnt tune)"; Anchor: (Height: 24); Style: @RowLabel; }
+          $C.@SliderNumberField #VolTimer {
+            @Anchor = Anchor(Height: 30, Left: 6, Right: 8);
+            NumberFieldStyle: InputFieldStyle(TextColor: #1c3a8c, RenderBold: true);
+            NumberFieldContainerAnchor: (Width: 64, Left: 10);
+            NumberFieldSuffix: " %";
+            Step: 5;
+            Value: 100;
+          }
+          Group { Anchor: (Height: 14); }
+
+          Label { Text: "Cooking (sizzle, frying, boiling, knife)"; Anchor: (Height: 24); Style: @RowLabel; }
+          $C.@SliderNumberField #VolCooking {
+            @Anchor = Anchor(Height: 30, Left: 6, Right: 8);
+            NumberFieldStyle: InputFieldStyle(TextColor: #1c3a8c, RenderBold: true);
+            NumberFieldContainerAnchor: (Width: 64, Left: 10);
+            NumberFieldSuffix: " %";
+            Step: 5;
+            Value: 100;
+          }
+          Group { Anchor: (Height: 14); }
+
+          Label { Text: "Shop and other (ka-ching, layers, bin)"; Anchor: (Height: 24); Style: @RowLabel; }
+          $C.@SliderNumberField #VolOther {
+            @Anchor = Anchor(Height: 30, Left: 6, Right: 8);
+            NumberFieldStyle: InputFieldStyle(TextColor: #1c3a8c, RenderBold: true);
+            NumberFieldContainerAnchor: (Width: 64, Left: 10);
+            NumberFieldSuffix: " %";
+            Step: 5;
+            Value: 100;
+          }
+
+          Group { FlexWeight: 1; }
+
+          Label {
+            Text: "Moving a slider plays a short example. Saved for you when you close this window or go back to the Counter tab.";
+            Anchor: (Height: 48);
+            Style: @Help;
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- shop settings (server-wide) ----
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label {
+            Text: "Shop settings (all counters)";
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Label #ShopHelp {
+            Anchor: (Height: 34, Bottom: 4);
+            Style: @Help;
+          }
+
+          Group #Fields {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 50, Top: 8);
+
+            $P.@TextButton #SaveButton {
+              @Text = "Save shop settings";
+            }
+          }
+        }
+      }
+    }
+  }
+}

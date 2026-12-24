@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Ketchup.name",
+    "Description": "burgeria.items.Burgeria_Ketchup.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Ketchup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Ketchup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Ketchup.png"
+}

@@ -1,0 +1,80 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Kitchen_Base.name",
+    "Description": "burgeria.items.Burgeria_Kitchen_Base.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Kitchen_Base.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Kitchen_Base.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Kitchen_Base.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Kitchen_Base"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#866767",
+    "HitboxType": "Burgeria_Kitchen_Base_Hitbox"
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Kitchen_Base.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Kitchen_Base.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ResourceTypeId": "Rubble",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Kitchen_Base",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Aubergine.name",
+    "Description": "server.items.Plant_Crop_Aubergine_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Aubergine.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Aubergine_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.8
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Aubergine.png"
+}

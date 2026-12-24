@@ -1,0 +1,94 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Counter.name",
+    "Description": "burgeria.items.Burgeria_Counter.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Counter.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Counter.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Counter.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Counter"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#725952",
+    "HitboxType": "Burgeria_Counter_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Counter": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Counter_Use"
+          }
+        ]
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Counter.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Counter.png",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      1.1,
+      -24.13
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Counter",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

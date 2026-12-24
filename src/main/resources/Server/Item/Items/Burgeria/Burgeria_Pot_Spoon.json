@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pot_Spoon.name",
+    "Description": "burgeria.items.Burgeria_Pot_Spoon.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pot_Spoon.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Pot_Spoon.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Pot_Spoon.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#4b3826",
+    "TextureComputedColor": "#4b3826"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Overcooked_Chicken_Soup.name",
+    "Description": "burgeria.items.Burgeria_Overcooked_Chicken_Soup.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Overcooked_Chicken_Soup.png",
+  "Quality": "Uncommon",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 8,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Overcooked_Chicken_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Overcooked_Chicken_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#693f1f",
+    "TextureComputedColor": "#693f1f",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

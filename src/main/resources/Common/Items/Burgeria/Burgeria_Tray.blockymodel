@@ -1,0 +1,691 @@
+{
+ "nodes": [
+  {
+   "id": "0",
+   "name": "Root",
+   "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "orientation": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 1
+   },
+   "shape": {
+    "offset": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "stretch": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "textureLayout": {},
+    "type": "none",
+    "settings": {
+     "isPiece": true
+    },
+    "unwrapMode": "custom",
+    "visible": true,
+    "doubleSided": false,
+    "shadingMode": "flat"
+   },
+   "children": [
+    {
+     "id": "1",
+     "name": "TrayBase",
+     "position": {
+      "x": 0.0,
+      "y": 3.2,
+      "z": 0.0
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 4,
+         "y": 288
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 188,
+         "y": 288
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 372,
+         "y": 288
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 4,
+         "y": 303
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 4,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 188,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 176,
+        "y": 6.4,
+        "z": 120.0
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    },
+    {
+     "id": "2",
+     "name": "TrayRimB",
+     "position": {
+      "x": 0.0,
+      "y": 10.4,
+      "z": -57.2
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 328,
+         "y": 132
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 4,
+         "y": 240
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 238,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 252,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 132,
+         "y": 303
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 316,
+         "y": 303
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 176,
+        "y": 8.0,
+        "z": 5.600000000000001
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    },
+    {
+     "id": "3",
+     "name": "TrayRimF",
+     "position": {
+      "x": 0.0,
+      "y": 10.4,
+      "z": 57.2
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 188,
+         "y": 240
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 4,
+         "y": 256
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 266,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 280,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 4,
+         "y": 318
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 188,
+         "y": 318
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 176,
+        "y": 8.0,
+        "z": 5.600000000000001
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    },
+    {
+     "id": "4",
+     "name": "TrayRimL",
+     "position": {
+      "x": -85.2,
+      "y": 10.4,
+      "z": 0.0
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 294,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 308,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 188,
+         "y": 256
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 305,
+         "y": 256
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 372,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 386,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 5.599999999999994,
+        "y": 8.0,
+        "z": 108.8
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    },
+    {
+     "id": "5",
+     "name": "TrayRimR",
+     "position": {
+      "x": 85.2,
+      "y": 10.4,
+      "z": 0.0
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 322,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 336,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 4,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 121,
+         "y": 272
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 400,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 414,
+         "y": 4
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 5.599999999999994,
+        "y": 8.0,
+        "z": 108.8
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    },
+    {
+     "id": "6",
+     "name": "Liner",
+     "position": {
+      "x": 0.0,
+      "y": 7.2,
+      "z": 0.0
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {
+       "front": {
+        "offset": {
+         "x": 4,
+         "y": 332
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "back": {
+        "offset": {
+         "x": 166,
+         "y": 332
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "left": {
+        "offset": {
+         "x": 328,
+         "y": 332
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "right": {
+        "offset": {
+         "x": 4,
+         "y": 342
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "top": {
+        "offset": {
+         "x": 4,
+         "y": 132
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       },
+       "bottom": {
+        "offset": {
+         "x": 166,
+         "y": 132
+        },
+        "mirror": {
+         "x": false,
+         "y": false
+        },
+        "angle": 0
+       }
+      },
+      "type": "box",
+      "settings": {
+       "size": {
+        "x": 153.6,
+        "y": 1.5999999999999996,
+        "z": 99.2
+       }
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": []
+    }
+   ]
+  }
+ ],
+ "lod": "auto"
+}

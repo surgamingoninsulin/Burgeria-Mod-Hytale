@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Milling_Stone"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Food_Cheese",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Cheese_Slice",
+      "Quantity": 4
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Cheese_Slice",
+    "Quantity": 4
+  },
+  "TimeSeconds": 1.5
+}

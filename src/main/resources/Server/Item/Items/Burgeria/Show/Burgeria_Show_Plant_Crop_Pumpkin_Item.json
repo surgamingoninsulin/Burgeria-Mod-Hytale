@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Pumpkin.name",
+    "Description": "server.items.Plant_Crop_Pumpkin_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Pumpkin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Pumpkin_default.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.3627
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Pumpkin.png"
+}

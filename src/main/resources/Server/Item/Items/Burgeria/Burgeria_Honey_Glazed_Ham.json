@@ -1,0 +1,83 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Honey_Glazed_Ham.name",
+    "Description": "burgeria.items.Burgeria_Honey_Glazed_Ham.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Honey_Glazed_Ham.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Honey_Glazed_Ham.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Honey_Glazed_Ham.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#62391c",
+    "TextureComputedColor": "#62391c",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 5,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Ham",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Tree_Sap",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Plant_Fruit_Berries_Red",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Burgeria_Cooked_Rice",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Honey_Glazed_Ham",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

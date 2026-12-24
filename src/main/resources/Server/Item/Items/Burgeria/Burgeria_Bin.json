@@ -1,0 +1,148 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bin.name",
+    "Description": "burgeria.items.Burgeria_Bin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bin.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Bin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Bin.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Bin"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#782d26",
+    "HitboxType": "Burgeria_Bin_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "PushF": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Bin_PushF.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Bin_PushF.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "PushF2": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Bin_PushF2.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Bin_PushF2.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "PushB": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Bin_PushB.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Bin_PushB.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "PushB2": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Bin_PushB2.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Bin_PushB2.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "Rest": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Bin.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Bin.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        }
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Bin.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Bin.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ResourceTypeId": "Rubble",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Bin",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

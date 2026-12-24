@@ -1,0 +1,153 @@
+// Shop menu editor, opened from the counter screen ("Edit menu").
+// Left: ingredients you may sell that are not on the menu. Right: what the shop sells.
+// Click an ingredient to select it, then press "Add" or "Remove" in the middle.
+// Filled by dev.burgeria.ui.MenuPage (rows: Burgeria/MenuRow.ui).
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Shop Menu";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Notice {
+        Anchor: (Height: 40, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 10);
+
+          Label #AllTitle {
+            Text: "Ingredients";
+            Anchor: (Height: 22, Bottom: 6);
+            Style: @ColumnTitle;
+          }
+
+          Group #AllList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+        }
+
+        Group {
+          LayoutMode: Middle;
+          Anchor: (Width: 200);
+          Padding: (Horizontal: 10);
+
+          Group {
+            LayoutMode: Top;
+            Anchor: (Height: 140);
+
+            $P.@TextButton #AddButton {
+              @Text = "Add  >";
+              @Anchor = Anchor(Height: 56, Bottom: 16);
+            }
+
+            $P.@SecondaryTextButton #RemoveButton {
+              @Text = "<  Remove";
+              @Anchor = Anchor(Height: 56);
+            }
+          }
+        }
+
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 10);
+
+          Label #SaleTitle {
+            Text: "On sale";
+            Anchor: (Height: 22, Bottom: 6);
+            Style: @ColumnTitle;
+          }
+
+          Group #SaleList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Group #PriceBar {
+
+            LayoutMode: Left;
+
+            Anchor: (Height: 40, Top: 6);
+
+
+            $P.@SecondaryTextButton #PriceDown {
+
+              @Text = "-10%";
+
+              @Anchor = Anchor(Width: 72, Right: 6);
+
+            }
+
+
+            Label #PriceInfo {
+
+              FlexWeight: 1;
+
+              Style: (FontSize: 14, TextColor: #1c3a8c, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center, Wrap: true);
+
+            }
+
+
+            $P.@SecondaryTextButton #PriceUp {
+
+              @Text = "+10%";
+
+              @Anchor = Anchor(Width: 72, Left: 6);
+
+            }
+
+
+            $P.@SecondaryTextButton #PriceReset {
+
+              @Text = "Reset";
+
+              @Anchor = Anchor(Width: 80, Left: 6);
+
+            }
+
+          }
+
+
+          Label #SaleInfo {
+            Anchor: (Height: 40, Top: 6);
+            Style: (FontSize: 13, TextColor: #5a5040, Wrap: true);
+          }
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Height: 56, Top: 10);
+
+        $P.@TextButton #CounterButton {
+          @Text = "Back to counter";
+          @Anchor = Anchor(Width: 0, Height: 0);
+          Visible: false;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Egg_Baked_Flat.name",
+    "Description": "burgeria.items.Burgeria_Egg_Baked_Flat.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Egg_Baked_Flat.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Egg_Baked_Flat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Egg_Baked_Flat.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.8286,
+    "ParticleColor": "#a99f89",
+    "TextureComputedColor": "#a99f89"
+  }
+}

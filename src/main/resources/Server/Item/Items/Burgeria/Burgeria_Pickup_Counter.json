@@ -1,0 +1,98 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pickup_Counter.name",
+    "Description": "burgeria.items.Burgeria_Pickup_Counter.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pickup_Counter.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Pickup_Counter.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Pickup_Counter.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Pickup_Counter"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#7e4f4d",
+    "HitboxType": "Burgeria_Pickup_Counter_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Pickup_Counter.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Pickup_Counter.png",
+  "IconProperties": {
+    "Scale": 0.44,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      1.15,
+      -22.31
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Pickup_Counter",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

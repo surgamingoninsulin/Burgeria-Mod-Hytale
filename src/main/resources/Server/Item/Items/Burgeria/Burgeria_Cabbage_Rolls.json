@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cabbage_Rolls.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cabbage_Rolls.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 16,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Cabbage_Rolls.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Cabbage_Rolls.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7e9d4a",
+    "TextureComputedColor": "#7e9d4a",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

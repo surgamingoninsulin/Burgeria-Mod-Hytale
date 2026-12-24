@@ -1,0 +1,143 @@
+// Burger Counter page. Opened by using a counter with the Burgeria Licence Book.
+// Filled by dev.burgeria.ui.CounterPage; lists get one Burgeria/IngredientRow.ui per entry.
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Shop";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Group #Tabs {
+        LayoutMode: Left;
+        Anchor: (Height: 0);
+        Visible: false;
+
+        $P.@TextButton #TabCounter {
+          @Text = "Counter";
+          @Anchor = Anchor(Width: 200, Right: 8);
+        }
+
+        $P.@SecondaryTextButton #TabSettings {
+          @Text = "Settings";
+          @Anchor = Anchor(Width: 200, Right: 8);
+        }
+      }
+
+      Label #Status {
+        Anchor: (Height: 24);
+        Style: (FontSize: 15, TextColor: #2b2b2b, RenderBold: true, VerticalAlignment: Center);
+      }
+
+      Label #Notice {
+        Anchor: (Height: 40, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        // ---- menu ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 340);
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label #MenuTitle {
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Group #MenuList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          $P.@SecondaryTextButton #MenuButton {
+            @Text = "Edit menu";
+            @Anchor = Anchor(Top: 6);
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- customer ----
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label #CustomerTitle {
+            Anchor: (Height: 48, Bottom: 4);
+            Style: (FontSize: 14, TextColor: #2b2b2b, RenderBold: true, Wrap: true, VerticalAlignment: Center);
+          }
+
+          Group #OrderList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          $P.@TextButton #CustomerButton {
+            @Text = "Take order";
+          }
+        }
+
+        // ---- the burger on the nearest prep station: hidden since 0.8.4 (the user asked it away) ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 0);
+          Visible: false;
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label #StackTitle {
+            Text: "Burger on the prep station";
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Label #StackInfo {
+            Anchor: (Height: 40, Bottom: 4);
+            Style: (FontSize: 13, TextColor: #b8460e, RenderBold: true, Wrap: true, VerticalAlignment: Center);
+          }
+
+          Group #StackList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Label {
+            Text: "Use (E) this counter with the Spatula: first to take the order, then to serve this burger. Tongs take the top layer off the prep station.";
+            Anchor: (Height: 72, Top: 6);
+            Style: (FontSize: 12, TextColor: #5a5040, Wrap: true);
+          }
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Height: 56, Top: 10);
+
+        $P.@TextButton #ShopButton {
+          @Text = "Open shop";
+          @Anchor = Anchor(MinWidth: 260);
+        }
+      }
+    }
+  }
+}

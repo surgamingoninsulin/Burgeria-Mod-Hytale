@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Toilet_Door_Open.name",
+    "Description": "burgeria.items.Burgeria_Toilet_Door_Open.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Toilet_Door_Open.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Toilet_Door_Open.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Toilet_Door_Open.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5,
+    "ParticleColor": "#662520",
+    "TextureComputedColor": "#662520"
+  }
+}

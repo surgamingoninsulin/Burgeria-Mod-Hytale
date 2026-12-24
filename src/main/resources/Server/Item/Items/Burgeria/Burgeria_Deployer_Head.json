@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Deployer_Head.name",
+    "Description": "burgeria.items.Burgeria_Deployer_Head.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Deployer_Head.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Deployer_Head.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Deployer_Head.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5,
+    "ParticleColor": "#44413f",
+    "TextureComputedColor": "#44413f"
+  }
+}

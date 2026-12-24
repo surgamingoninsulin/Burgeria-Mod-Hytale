@@ -1,0 +1,28 @@
+{
+  "Input": [
+    {
+      "ItemId": "Plant_Fruit_Apple",
+      "Quantity": 2
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Plant_Seeds_Apple",
+    "Quantity": 1
+  },
+  "Output": [
+    {
+      "ItemId": "Plant_Seeds_Apple",
+      "Quantity": 1
+    }
+  ],
+  "BenchRequirement": [
+    {
+      "Type": "Crafting",
+      "Id": "Farmingbench",
+      "Categories": [
+        "Seeds"
+      ]
+    }
+  ],
+  "TimeSeconds": 1
+}

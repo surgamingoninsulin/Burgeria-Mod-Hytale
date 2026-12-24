@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Orbitech_Fire_Mixer"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Burgeria_Onion_Rings",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Onion_Rings_Fried",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Onion_Rings_Fried",
+    "Quantity": 1
+  },
+  "TimeSeconds": 2
+}

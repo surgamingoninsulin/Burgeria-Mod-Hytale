@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Milling_Stone"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Plant_Fruit_Apple",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Apple_Slices",
+      "Quantity": 2
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Apple_Slices",
+    "Quantity": 2
+  },
+  "TimeSeconds": 1.5
+}

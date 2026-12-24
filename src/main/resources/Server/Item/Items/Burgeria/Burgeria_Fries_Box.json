@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Fries_Box.name",
+    "Description": "burgeria.items.Burgeria_Fries_Box.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Fries_Box.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Fries_Box.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Fries_Box.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#88492e",
+    "TextureComputedColor": "#88492e"
+  }
+}

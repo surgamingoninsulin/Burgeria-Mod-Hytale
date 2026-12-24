@@ -1,0 +1,28 @@
+{
+  "Input": [
+    {
+      "ItemId": "Burgeria_Beetroot",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Seeds_Beetroot",
+    "Quantity": 2
+  },
+  "Output": [
+    {
+      "ItemId": "Burgeria_Seeds_Beetroot",
+      "Quantity": 2
+    }
+  ],
+  "BenchRequirement": [
+    {
+      "Type": "Crafting",
+      "Id": "Farmingbench",
+      "Categories": [
+        "Seeds"
+      ]
+    }
+  ],
+  "TimeSeconds": 1
+}

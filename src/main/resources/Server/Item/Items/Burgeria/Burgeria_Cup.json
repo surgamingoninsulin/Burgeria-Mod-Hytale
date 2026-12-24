@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cup.name",
+    "Description": "burgeria.items.Burgeria_Cup.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cup.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 16,
+  "Model": "Items/Burgeria/Burgeria_Cup.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Cup.png",
+  "PlayerAnimationsId": "Item",
+  "Scale": 0.125,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim"
+}

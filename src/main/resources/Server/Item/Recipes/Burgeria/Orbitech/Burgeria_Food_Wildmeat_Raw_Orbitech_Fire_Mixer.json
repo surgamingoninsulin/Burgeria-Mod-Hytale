@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Orbitech_Fire_Mixer"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Food_Wildmeat_Raw",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Food_Wildmeat_Cooked",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Food_Wildmeat_Cooked",
+    "Quantity": 1
+  },
+  "TimeSeconds": 6
+}

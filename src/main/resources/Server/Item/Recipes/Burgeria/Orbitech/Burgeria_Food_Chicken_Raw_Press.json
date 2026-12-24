@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Press"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Food_Chicken_Raw",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Chicken_Fillet_Raw",
+      "Quantity": 2
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Chicken_Fillet_Raw",
+    "Quantity": 2
+  },
+  "TimeSeconds": 2
+}

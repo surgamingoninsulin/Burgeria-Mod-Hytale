@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Copper_Coin.name",
+    "Description": "burgeria.items.Burgeria_Copper_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Copper_Coin.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Copper_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Copper_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

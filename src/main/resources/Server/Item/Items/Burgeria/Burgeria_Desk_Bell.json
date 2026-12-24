@@ -1,0 +1,94 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Desk_Bell.name",
+    "Description": "burgeria.items.Burgeria_Desk_Bell.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Desk_Bell.png",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Desk_Bell.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Desk_Bell.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Desk_Bell"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#68593d",
+    "HitboxType": "Burgeria_Desk_Bell_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Desk_Bell.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Desk_Bell.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Desk_Bell",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Crafting"
+        ]
+      }
+    ]
+  }
+}

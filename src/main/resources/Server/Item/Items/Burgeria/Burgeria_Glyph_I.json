@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Glyph_I.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Glyph_I.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Glyph_I.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Glyph_I.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#53514d",
+    "TextureComputedColor": "#53514d"
+  }
+}

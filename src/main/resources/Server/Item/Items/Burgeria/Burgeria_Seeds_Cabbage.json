@@ -1,0 +1,49 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Seeds_Cabbage.name",
+    "Description": "burgeria.items.Burgeria_Seeds_Cabbage.description"
+  },
+  "Parent": "Template_Seeds",
+  "Quality": "Common",
+  "InteractionVars": {
+    "SeedId": {
+      "Interactions": [
+        {
+          "Parent": "Seed_Place",
+          "BlockTypeToPlace": "Burgeria_Crop_Cabbage"
+        }
+      ]
+    }
+  },
+  "Texture": "Items/Burgeria/Burgeria_Seeds_Cabbage_Bag.png",
+  "Icon": "Icons/ItemsGenerated/Burgeria_Seeds_Cabbage.png",
+  "Categories": [
+    "Burgeria.Farming"
+  ],
+  "Recipe": {
+    "TimeSeconds": 0,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Life_Essence",
+        "Quantity": 3
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Seeds_Cabbage",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "RequiredTierLevel": 2,
+        "Type": "Crafting",
+        "Id": "Farmingbench",
+        "Categories": [
+          "Seeds"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 4
+}

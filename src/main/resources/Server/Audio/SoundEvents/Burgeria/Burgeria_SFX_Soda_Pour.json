@@ -1,0 +1,17 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Burgeria/burgeria/sink_tap.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "Volume": -6
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_Quiet"
+}

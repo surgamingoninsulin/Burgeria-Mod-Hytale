@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Orbitech_Fire_Mixer"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Food_Egg",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Egg_Baked",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Egg_Baked",
+    "Quantity": 1
+  },
+  "TimeSeconds": 3
+}

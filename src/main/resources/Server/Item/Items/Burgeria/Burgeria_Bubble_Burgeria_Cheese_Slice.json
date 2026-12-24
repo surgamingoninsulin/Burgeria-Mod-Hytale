@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Burgeria_Cheese_Slice.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Burgeria_Cheese_Slice.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Burgeria_Cheese_Slice.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Burgeria_Cheese_Slice.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#6f5c27",
+    "TextureComputedColor": "#6f5c27"
+  }
+}

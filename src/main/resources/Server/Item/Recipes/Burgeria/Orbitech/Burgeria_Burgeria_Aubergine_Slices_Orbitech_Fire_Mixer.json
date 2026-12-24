@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Orbitech_Fire_Mixer"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Burgeria_Aubergine_Slices",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Aubergine_Grilled",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Aubergine_Grilled",
+    "Quantity": 1
+  },
+  "TimeSeconds": 4
+}

@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#584b38",
+    "TextureComputedColor": "#584b38"
+  }
+}

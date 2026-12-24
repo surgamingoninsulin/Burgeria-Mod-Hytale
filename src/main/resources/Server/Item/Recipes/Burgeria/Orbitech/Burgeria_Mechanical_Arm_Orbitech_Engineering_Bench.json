@@ -1,0 +1,44 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Crafting",
+      "Id": "Orbitech_Engineering_Bench",
+      "Categories": [
+        "Orbitech_Engineering_Machines"
+      ]
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Orbitech_Shaft",
+      "Quantity": 2
+    },
+    {
+      "ItemId": "Orbitech_Refined_Cogwheel",
+      "Quantity": 1
+    },
+    {
+      "ItemId": "Orbitech_Ingredient_Bar_Refined_Iron",
+      "Quantity": 2
+    },
+    {
+      "ItemId": "Orbitech_Treated_Wood",
+      "Quantity": 4
+    },
+    {
+      "ItemId": "Ingredient_Life_Essence",
+      "Quantity": 2
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Mechanical_Arm",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Mechanical_Arm",
+    "Quantity": 1
+  },
+  "TimeSeconds": 3
+}

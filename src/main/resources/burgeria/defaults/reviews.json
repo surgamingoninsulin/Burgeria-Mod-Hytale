@@ -1,0 +1,35 @@
+{
+  "//": [
+    "What customers write about your Burgeria after being served (shown in the Licence Book, Reviews tab).",
+    "good: score 75% or more, meh: 50-74%, bad: below 50%. One line is picked at random.",
+    "Edit the copy in the server's Burgeria data folder, then press Reload in /burgeriaadmin."
+  ],
+  "good": [
+    "Best burger in the whole Orbis! Coming back tomorrow.",
+    "Exactly what I ordered, and fast too.",
+    "Perfectly stacked. My compliments to the chef!",
+    "Juicy, warm and fresh. Five stars.",
+    "I'd walk across Zone 1 for this burger.",
+    "The buns were so soft. Delightful!",
+    "Friendly staff and a great burger.",
+    "This place deserves a statue in the town square."
+  ],
+  "meh": [
+    "It was okay. Not quite what I asked for.",
+    "Edible. The bun was a bit sad.",
+    "Some layers were missing, but it filled me up.",
+    "Average burger, average day.",
+    "Could have been cooked a bit longer.",
+    "Not bad, not great. I might come back.",
+    "The order was a little mixed up."
+  ],
+  "bad": [
+    "This is NOT what I ordered!",
+    "Raw in the middle. Never again.",
+    "I asked for a burger and got... this?",
+    "My Kweebec cousin cooks better than this.",
+    "Terrible. I want my coins back.",
+    "Half my order was missing.",
+    "I'm telling everyone in the village to stay away."
+  ]
+}

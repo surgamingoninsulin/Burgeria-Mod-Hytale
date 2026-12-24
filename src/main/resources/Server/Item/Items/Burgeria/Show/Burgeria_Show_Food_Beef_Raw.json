@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Beef_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Beef.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Beef_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.8763
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Beef_Raw.png"
+}

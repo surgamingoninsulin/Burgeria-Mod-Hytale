@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Gold_Coin.name",
+    "Description": "burgeria.items.Burgeria_Gold_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Gold_Coin.png",
+  "Quality": "Uncommon",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Gold_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Gold_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Trork_Head.name",
+    "Description": "burgeria.items.Burgeria_Trork_Head.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Trork_Head.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Trork_Head.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Trork_Head.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "ParticleColor": "#445244",
+    "TextureComputedColor": "#445244"
+  }
+}

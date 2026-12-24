@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Stuffed_Pumpkin.name",
+    "Description": "burgeria.items.Burgeria_Stuffed_Pumpkin.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Stuffed_Pumpkin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Stuffed_Pumpkin.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.3616
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Stuffed_Pumpkin.png"
+}

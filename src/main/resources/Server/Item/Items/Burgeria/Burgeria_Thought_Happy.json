@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Thought_Happy.name",
+    "Description": "burgeria.items.Burgeria_Thought_Happy.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Thought_Happy.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Thought_Happy.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Thought_Happy.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "ParticleColor": "#8fa089",
+    "TextureComputedColor": "#8fa089"
+  }
+}

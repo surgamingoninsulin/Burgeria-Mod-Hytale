@@ -1,0 +1,18 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Campfire/Campfire.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 3
+      }
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "SpatialBlend": 0.4,
+  "Pitch": 5
+}

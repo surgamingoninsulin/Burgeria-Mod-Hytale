@@ -1,0 +1,74 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bacon_And_Eggs.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bacon_And_Eggs.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bacon_And_Eggs.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bacon_And_Eggs.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#8a5a41",
+    "TextureComputedColor": "#8a5a41",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Cooked_Bacon",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Food_Egg",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Bacon_And_Eggs",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

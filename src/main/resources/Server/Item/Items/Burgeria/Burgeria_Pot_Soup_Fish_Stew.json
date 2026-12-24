@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pot_Soup_Fish_Stew.name",
+    "Description": "burgeria.items.Burgeria_Pot_Soup_Fish_Stew.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pot_Soup_Fish_Stew.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Pot_Soup_Fish_Stew.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Pot_Soup_Fish_Stew.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#a4997f",
+    "TextureComputedColor": "#a4997f"
+  }
+}

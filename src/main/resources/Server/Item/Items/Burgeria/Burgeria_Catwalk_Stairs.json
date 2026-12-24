@@ -1,0 +1,83 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Catwalk_Stairs.name",
+    "Description": "burgeria.items.Burgeria_Catwalk_Stairs.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Catwalk_Stairs.png",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 100,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Catwalk_Stairs.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Catwalk_Stairs.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "UpDownNESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Catwalk_Stairs"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#7c3a28",
+    "HitboxType": "Stairs",
+    "PlacementSettings": {
+      "RotationMode": "StairFacingPlayer"
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Catwalk_Stairs.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Catwalk_Stairs.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Exterior_Wall",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Dining_Floor",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Catwalk_Stairs",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Floors"
+        ]
+      }
+    ]
+  }
+}

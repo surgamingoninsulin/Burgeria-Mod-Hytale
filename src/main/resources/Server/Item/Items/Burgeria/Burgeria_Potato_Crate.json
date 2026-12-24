@@ -1,0 +1,76 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Potato_Crate.name",
+    "Description": "burgeria.items.Burgeria_Potato_Crate.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Potato_Crate.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Potato_Crate.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Potato_Crate.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Potato_Crate"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#5d4220",
+    "HitboxType": "Burgeria_Potato_Crate_Hitbox"
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Potato_Crate.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Potato_Crate.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ItemId": "Plant_Crop_Potato_Item",
+        "Quantity": 9
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Potato_Crate",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

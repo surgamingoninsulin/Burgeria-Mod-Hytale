@@ -1,0 +1,83 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Shepherds_Pie.name",
+    "Description": "burgeria.items.Burgeria_Shepherds_Pie.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Shepherds_Pie.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Shepherds_Pie.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Shepherds_Pie.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#836b3b",
+    "TextureComputedColor": "#836b3b",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 5,
+    "Input": [
+      {
+        "ItemId": "Food_Vegetable_Cooked",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Food_Cheese",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Food_Wildmeat_Cooked",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Plant_Crop_Onion_Item",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Shepherds_Pie",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Baked"
+        ]
+      }
+    ]
+  }
+}

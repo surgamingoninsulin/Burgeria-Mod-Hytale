@@ -1,0 +1,69 @@
+{
+  "Parent": "Burgeria_Human",
+  "Model": "Characters/Player.blockymodel",
+  "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+  "GradientSet": "Skin",
+  "GradientId": "03",
+  "DefaultAttachments": [
+    {
+      "Model": "Cosmetics/Underwears/Underwear.blockymodel",
+      "Texture": "Cosmetics/Underwears/Underwear_Textures/Underwear_Boxer_Texture.png",
+      "GradientSet": "Pastel_Cotton",
+      "GradientId": "White"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Face_Neutral_Freckles.png",
+      "GradientSet": "Skin",
+      "GradientId": "03"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Almond_Greyscale.png",
+      "GradientSet": "Eyes_Gradient",
+      "GradientId": "Grey"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Thick_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "BlondCaramel"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Soft_Smile.png",
+      "GradientSet": "Skin",
+      "GradientId": "03"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Ears/Ears.png",
+      "GradientSet": "Skin",
+      "GradientId": "03"
+    },
+    {
+      "Model": "Characters/Haircuts/GenericShort.blockymodel",
+      "Texture": "Characters/Haircuts/GenericShort_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "BlondCaramel"
+    },
+    {
+      "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+      "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/PastelFade_Shirt_Greyscale.png",
+      "GradientSet": "Flashy_Synthetic",
+      "GradientId": "Grey"
+    },
+    {
+      "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+      "Texture": "Cosmetics/Pants/Pants_Slim_Textures/Trousers_Greyscale.png",
+      "GradientSet": "Flashy_Synthetic",
+      "GradientId": "Grey"
+    },
+    {
+      "Model": "Cosmetics/Shoes/Bangle.blockymodel",
+      "Texture": "Cosmetics/Shoes/Bangle_Texture/Bangle_Greyscale.png",
+      "GradientSet": "Ornamented_Metal",
+      "GradientId": "Iron_Black"
+    }
+  ]
+}

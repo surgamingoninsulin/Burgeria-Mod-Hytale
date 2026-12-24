@@ -1,0 +1,224 @@
+// Manager PC app "BunBank Online" (0.8.3): bank cards and advertising. No deposits or withdrawals here: that is the
+// BunBank ATM block. Filled by dev.burgeria.ui.BunBankOnlinePage.
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@Head = LabelStyle(FontSize: 16, TextColor: #1c3a8c, RenderBold: true, RenderUppercase: true, VerticalAlignment: Center);
+@Text = LabelStyle(FontSize: 14, TextColor: #2b2b2b, Wrap: true, VerticalAlignment: Center);
+@Small = LabelStyle(FontSize: 13, TextColor: #5a5040, Wrap: true, VerticalAlignment: Center);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - BunBank Online";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Account {
+        Anchor: (Height: 26, Bottom: 2);
+        Style: (FontSize: 15, TextColor: #1c3a8c, RenderBold: true, VerticalAlignment: Center);
+      }
+
+      Label #Notice {
+        Anchor: (Height: 24, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        // ---- bank cards -------------------------------------------------------------------------------------------
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 300);
+          Background: #000000(0.07);
+          Padding: (Full: 10);
+
+          Label {
+            Text: "Bank cards";
+            Anchor: (Height: 24, Bottom: 6);
+            Style: @Head;
+          }
+
+          Label #CardInfo {
+            Anchor: (Height: 66, Bottom: 8);
+            Style: @Text;
+          }
+
+          $P.@TextButton #CardMe {
+            @Text = "Order a card for me";
+            @Anchor = Anchor(Height: 40, Bottom: 8);
+          }
+
+          $P.@SecondaryTextButton #CardTeam {
+            @Text = "Cards for my team";
+            @Anchor = Anchor(Height: 40, Bottom: 8);
+          }
+
+          Label {
+            Text: "Deposits and withdrawals: at a BunBank ATM.";
+            Anchor: (Height: 40, Top: 8);
+            Style: @Small;
+          }
+
+          Group { FlexWeight: 1; }
+
+          Label {
+            Text: "Running ads";
+            Anchor: (Height: 24, Bottom: 4);
+            Style: @Head;
+          }
+
+          Label #Running {
+            Anchor: (Height: 150);
+            Style: (FontSize: 13, TextColor: #2b2b2b, Wrap: true, VerticalAlignment: Start);
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- advertising ------------------------------------------------------------------------------------------
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 10);
+
+          Label {
+            Text: "Advertise your Burgeria";
+            Anchor: (Height: 24, Bottom: 4);
+            Style: @Head;
+          }
+
+          Label #Market {
+            Anchor: (Height: 22, Bottom: 6);
+            Style: @Small;
+          }
+
+          Label {
+            Text: "1. Where";
+            Anchor: (Height: 22);
+            Style: (FontSize: 14, TextColor: #3a3428, RenderBold: true, VerticalAlignment: Center);
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 40, Bottom: 4);
+            $P.@SecondaryTextButton #Ch0 {
+              @Text = "Facebun";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #Ch1 {
+              @Text = "BunBun";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #Ch2 {
+              @Text = "Instabun";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #Ch3 {
+              @Text = "YouBun";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #Ch4 {
+              @Text = "Bunpapers";
+              @Anchor = Anchor(Width: 120);
+            }
+          }
+
+          Label #ChannelInfo {
+            Anchor: (Height: 40, Bottom: 6);
+            Style: @Text;
+          }
+
+          Label {
+            Text: "2. How long";
+            Anchor: (Height: 22);
+            Style: (FontSize: 14, TextColor: #3a3428, RenderBold: true, VerticalAlignment: Center);
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 40, Bottom: 8);
+            $P.@SecondaryTextButton #D1 {
+              @Text = "1 day";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #D3 {
+              @Text = "3 days";
+              @Anchor = Anchor(Width: 120, Right: 6);
+            }
+            $P.@SecondaryTextButton #D7 {
+              @Text = "7 days";
+              @Anchor = Anchor(Width: 120);
+            }
+          }
+
+          Label {
+            Text: "3. What's in the ad";
+            Anchor: (Height: 22);
+            Style: (FontSize: 14, TextColor: #3a3428, RenderBold: true, VerticalAlignment: Center);
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 40, Bottom: 8);
+            $P.@SecondaryTextButton #O0 {
+              @Text = "No offer";
+              @Anchor = Anchor(Width: 140, Right: 6);
+            }
+            $P.@SecondaryTextButton #O1 {
+              @Text = "Free soda";
+              @Anchor = Anchor(Width: 140, Right: 6);
+            }
+            $P.@SecondaryTextButton #O2 {
+              @Text = "Free fries";
+              @Anchor = Anchor(Width: 140, Right: 6);
+            }
+            $P.@SecondaryTextButton #O3 {
+              @Text = "10% off";
+              @Anchor = Anchor(Width: 140);
+            }
+          }
+
+          Group { FlexWeight: 1; }
+
+          Group {
+            LayoutMode: Top;
+            Background: #ffffff(0.6);
+            Padding: (Full: 10);
+
+            Label #Choice {
+              Anchor: (Height: 24);
+              Style: (FontSize: 15, TextColor: #2b2b2b, RenderBold: true, VerticalAlignment: Center);
+            }
+
+            Label #Quote {
+              Anchor: (Height: 44, Bottom: 6);
+              Style: @Text;
+            }
+
+            Group {
+              LayoutMode: Left;
+              Anchor: (Height: 40);
+              $P.@TextButton #Buy {
+                @Text = "Place the ad";
+                @Anchor = Anchor(Width: 220, Right: 10);
+              }
+              $P.@SecondaryTextButton #Refresh {
+                @Text = "Refresh prices";
+                @Anchor = Anchor(Width: 200);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

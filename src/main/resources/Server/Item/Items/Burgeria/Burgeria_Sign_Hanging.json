@@ -1,0 +1,71 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sign_Hanging.name",
+    "Description": "burgeria.items.Burgeria_Sign_Hanging.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sign_Hanging.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Sign_Hanging.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Sign_Hanging.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Sign"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#422f20",
+    "HitboxType": "Burgeria_Sign_Hanging_Hitbox",
+    "PlacementSettings": {
+      "WallPlacementOverrideBlockId": "Burgeria_Sign_Wall",
+      "FloorPlacementOverrideBlockId": "Burgeria_Sign",
+      "PlaceInEmptyBlocks": true
+    },
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Sign_Hanging.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Sign_Hanging.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  }
+}

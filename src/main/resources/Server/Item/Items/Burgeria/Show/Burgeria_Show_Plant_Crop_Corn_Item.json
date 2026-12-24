@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Corn.name",
+    "Description": "server.items.Plant_Crop_Corn_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Corn.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Corn_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.4222
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Corn.png"
+}

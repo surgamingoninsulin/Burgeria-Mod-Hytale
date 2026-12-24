@@ -1,0 +1,75 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sweet_Berry_Cheesecake.name",
+    "Description": "burgeria.items.Burgeria_Sweet_Berry_Cheesecake.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sweet_Berry_Cheesecake.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sweet_Berry_Cheesecake.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sweet_Berry_Cheesecake.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7f4a2a",
+    "TextureComputedColor": "#7f4a2a",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 5,
+    "Input": [
+      {
+        "ItemId": "Plant_Fruit_Berries_Red",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "Food_Cheese",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Dough",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Sweet_Berry_Cheesecake",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Baked"
+        ]
+      }
+    ]
+  }
+}

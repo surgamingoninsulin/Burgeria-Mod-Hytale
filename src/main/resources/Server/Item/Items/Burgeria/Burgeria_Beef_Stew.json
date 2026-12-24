@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Beef_Stew.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Beef_Stew.png",
+  "Quality": "Uncommon",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 8,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Beef_Stew.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Beef_Stew.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#704c33",
+    "TextureComputedColor": "#704c33",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

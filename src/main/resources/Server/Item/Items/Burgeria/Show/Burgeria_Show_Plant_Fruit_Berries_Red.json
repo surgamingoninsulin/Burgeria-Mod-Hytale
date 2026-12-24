@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Fruit_Berries_Red.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Plants/Wild_Berry.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Plants/Wild_Berry_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.6069
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Fruit_Berries_Red.png"
+}

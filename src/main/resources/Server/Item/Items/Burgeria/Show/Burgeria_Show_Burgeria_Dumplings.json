@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Dumplings.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Dumplings.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Dumplings.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Dumplings.png"
+}

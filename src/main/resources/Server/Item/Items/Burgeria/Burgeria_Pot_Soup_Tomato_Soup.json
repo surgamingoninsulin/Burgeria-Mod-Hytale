@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pot_Soup_Tomato_Soup.name",
+    "Description": "burgeria.items.Burgeria_Pot_Soup_Tomato_Soup.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pot_Soup_Tomato_Soup.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Pot_Soup_Tomato_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Pot_Soup_Tomato_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#96402d",
+    "TextureComputedColor": "#96402d"
+  }
+}

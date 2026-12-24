@@ -1,0 +1,16 @@
+{
+  "Model": "Items/Burgeria/Machine/Burgeria_Machine_Cog.blockymodel",
+  "Texture": "Items/Burgeria/Machine/Burgeria_Machine_Cog.png",
+  "HitBox": {
+    "Min": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    },
+    "Max": {
+      "X": 1,
+      "Y": 1,
+      "Z": 1
+    }
+  }
+}

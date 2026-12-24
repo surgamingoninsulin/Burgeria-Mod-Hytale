@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Portrait_Employee_24.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Portrait_Employee_24.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Portrait_Employee_24.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Portrait_Employee_24.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#8b4e47",
+    "TextureComputedColor": "#8b4e47"
+  }
+}

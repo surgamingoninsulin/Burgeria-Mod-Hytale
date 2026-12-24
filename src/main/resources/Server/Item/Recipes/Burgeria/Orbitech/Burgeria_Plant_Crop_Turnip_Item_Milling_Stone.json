@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Milling_Stone"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Plant_Crop_Turnip_Item",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Turnip_Slices",
+      "Quantity": 2
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Turnip_Slices",
+    "Quantity": 2
+  },
+  "TimeSeconds": 1.5
+}

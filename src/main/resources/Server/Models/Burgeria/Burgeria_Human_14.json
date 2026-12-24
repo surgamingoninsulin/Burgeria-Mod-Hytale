@@ -1,0 +1,75 @@
+{
+  "Parent": "Burgeria_Human",
+  "Model": "Characters/Player.blockymodel",
+  "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+  "GradientSet": "Skin",
+  "GradientId": "02",
+  "DefaultAttachments": [
+    {
+      "Model": "Cosmetics/Underwears/Underwear.blockymodel",
+      "Texture": "Cosmetics/Underwears/Underwear_Textures/Underwear_Boxer_Texture.png",
+      "GradientSet": "Pastel_Cotton",
+      "GradientId": "White"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/MakeUp_Face12.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Greyscale_Large.png",
+      "GradientSet": "Eyes_Gradient",
+      "GradientId": "BlueLight"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Feral.png",
+      "GradientSet": "Hair",
+      "GradientId": "White"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Default_Greyscale.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Ears/Ears1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Ears/Ears.png",
+      "GradientSet": "Skin",
+      "GradientId": "02"
+    },
+    {
+      "Model": "Characters/Haircuts/ThickBraid.blockymodel",
+      "Texture": "Characters/Haircuts/ThickBraid_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "White"
+    },
+    {
+      "Model": "Characters/Haircuts/GenericMedium.blockymodel",
+      "Texture": "Characters/Haircuts/GenericMedium_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "White"
+    },
+    {
+      "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+      "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Rose_Shirt_Greyscale.png",
+      "GradientSet": "Pastel_Cotton",
+      "GradientId": "Purple"
+    },
+    {
+      "Model": "Cosmetics/Pants/Short_Slim.blockymodel",
+      "Texture": "Cosmetics/Pants/Short_Slim_Textures/Short_Slim_Rolled_Texture.png",
+      "GradientSet": "Jean_Generic",
+      "GradientId": "BluePastel"
+    },
+    {
+      "Model": "Cosmetics/Shoes/HeeledFlats.blockymodel",
+      "Texture": "Cosmetics/Shoes/HeeledFlatsBuckle.png",
+      "GradientSet": "Fantasy_Cotton",
+      "GradientId": "Black"
+    }
+  ]
+}

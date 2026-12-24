@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Tamagoyaki.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Tamagoyaki.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 16,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Tamagoyaki.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Tamagoyaki.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#c88c3e",
+    "TextureComputedColor": "#c88c3e",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Burgeria_Aubergine_Grilled.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Burgeria_Aubergine_Grilled.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Burgeria_Aubergine_Grilled.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Burgeria_Aubergine_Grilled.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#402f26",
+    "TextureComputedColor": "#402f26"
+  }
+}

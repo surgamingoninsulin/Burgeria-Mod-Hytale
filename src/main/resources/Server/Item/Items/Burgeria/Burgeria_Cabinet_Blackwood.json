@@ -1,0 +1,101 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cabinet_Blackwood.name",
+    "Description": "burgeria.items.Burgeria_Cabinet_Blackwood.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cabinet_Blackwood.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Cabinet_Blackwood.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Cabinet_Blackwood.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Cabinet_Blackwood"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#181511",
+    "HitboxType": "Burgeria_Cabinet_Blackwood_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "ItemContainerBlock": {
+          "Capacity": 18
+        }
+      }
+    },
+    "State": {
+      "Definitions": {
+        "OpenWindow": {
+          "InteractionSoundEventId": "SFX_Chest_Wooden_Open"
+        },
+        "CloseWindow": {
+          "InteractionSoundEventId": "SFX_Chest_Wooden_Close"
+        }
+      }
+    },
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "InteractionHint": "server.interactionHints.openDoor"
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Cabinet_Blackwood.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Cabinet_Blackwood.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ItemId": "Wood_Blackwood_Planks",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Cabinet_Blackwood",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Shop"
+        ]
+      }
+    ]
+  }
+}

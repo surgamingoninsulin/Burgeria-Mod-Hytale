@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Burger.name",
+    "Description": "burgeria.items.Burgeria_Burger.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Burger.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Burger.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.7529
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Burger.png"
+}

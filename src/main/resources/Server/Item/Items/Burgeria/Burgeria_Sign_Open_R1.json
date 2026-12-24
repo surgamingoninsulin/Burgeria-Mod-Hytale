@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sign_Open_R1.name",
+    "Description": "burgeria.items.Burgeria_Sign_Open_R1.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sign_Open_R1.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sign_Open_R1.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sign_Open_R1.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#7d836e",
+    "TextureComputedColor": "#7d836e"
+  }
+}

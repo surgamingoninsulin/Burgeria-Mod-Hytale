@@ -1,0 +1,80 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Diner_Table.name",
+    "Description": "burgeria.items.Burgeria_Diner_Table.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Diner_Table.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Diner_Table.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Diner_Table.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Diner_Table"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#3a383b",
+    "HitboxType": "Burgeria_Diner_Table_Hitbox"
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Diner_Table.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Diner_Table.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 2
+      },
+      {
+        "ResourceTypeId": "Rubble",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Diner_Table",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

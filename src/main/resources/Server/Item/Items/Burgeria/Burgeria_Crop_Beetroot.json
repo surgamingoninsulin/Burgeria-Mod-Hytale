@@ -1,0 +1,165 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Crop_Beetroot.name"
+  },
+  "Parent": "Template_Crop_Block",
+  "BlockType": {
+    "State": {
+      "Definitions": {
+        "Stage1": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Crop_Beetroot_1.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Crop_Beetroot_1.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1,
+          "HitboxType": "Plant_Small",
+          "Gathering": {
+            "Soft": {
+              "IsWeaponBreakable": false,
+              "DropList": "Drops_Burgeria_Crop_Beetroot_Stage1"
+            }
+          },
+          "BlockParticleSetId": "Grass",
+          "BlockSoundSetId": "Plant",
+          "ParticleColor": "#3f8a2e"
+        },
+        "Stage2": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Crop_Beetroot_2.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Crop_Beetroot_2.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1,
+          "HitboxType": "Plant_Medium",
+          "Gathering": {
+            "Soft": {
+              "IsWeaponBreakable": false,
+              "DropList": "Drops_Burgeria_Crop_Beetroot_Stage2"
+            }
+          },
+          "BlockParticleSetId": "Grass",
+          "BlockSoundSetId": "Plant",
+          "ParticleColor": "#3f8a2e"
+        },
+        "StageFinal": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Crop_Beetroot_3.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Crop_Beetroot_3.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1,
+          "HitboxType": "Plant_Medium",
+          "Gathering": {
+            "Soft": {
+              "IsWeaponBreakable": false,
+              "DropList": "Drops_Burgeria_Crop_Beetroot_StageFinal"
+            },
+            "Harvest": {
+              "DropList": "Drops_Burgeria_Crop_Beetroot_StageFinal_Harvest"
+            }
+          },
+          "BlockParticleSetId": "Grass",
+          "BlockSoundSetId": "Plant",
+          "ParticleColor": "#3f8a2e",
+          "InteractionHint": "server.interactionHints.harvest"
+        }
+      }
+    },
+    "Farming": {
+      "Stages": {
+        "Default": [
+          {
+            "Duration": {
+              "Min": 10500,
+              "Max": 10500
+            },
+            "Type": "BlockState",
+            "State": "default"
+          },
+          {
+            "Duration": {
+              "Min": 37950,
+              "Max": 37950
+            },
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow",
+            "State": "Stage1"
+          },
+          {
+            "Duration": {
+              "Min": 37950,
+              "Max": 37950
+            },
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow",
+            "State": "Stage2"
+          },
+          {
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow_Stage_Complete",
+            "State": "StageFinal"
+          }
+        ],
+        "Harvested": [
+          {
+            "Duration": {
+              "Min": 37950,
+              "Max": 37950
+            },
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow",
+            "State": "Stage1"
+          },
+          {
+            "Duration": {
+              "Min": 37950,
+              "Max": 37950
+            },
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow",
+            "State": "Stage2"
+          },
+          {
+            "Type": "BlockState",
+            "SoundEventId": "SFX_Crops_Grow_Stage_Complete",
+            "State": "StageFinal"
+          }
+        ]
+      },
+      "StartingStageSet": "Default",
+      "ActiveGrowthModifiers": [
+        "Fertilizer",
+        "Water",
+        "LightLevel"
+      ]
+    },
+    "Gathering": {
+      "Soft": {
+        "IsWeaponBreakable": false,
+        "DropList": "Drops_Burgeria_Crop_Beetroot_Block"
+      }
+    },
+    "ParticleColor": "#7a633a",
+    "TextureComputedColor": "#4c3d2b"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Crop_Beetroot.png",
+  "IconProperties": {
+    "Scale": 0.9,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -8
+    ]
+  }
+}

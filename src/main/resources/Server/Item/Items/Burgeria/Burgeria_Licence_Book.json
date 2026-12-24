@@ -1,0 +1,70 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Licence_Book.name",
+    "Description": "burgeria.items.Burgeria_Licence_Book.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Licence_Book.png",
+  "Quality": "Rare",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 1,
+  "Model": "Items/Burgeria/Burgeria_Licence_Book.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Licence_Book.png",
+  "PlayerAnimationsId": "Torch",
+  "Scale": 1.0,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Utility": {
+    "Usable": true
+  },
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Burgeria_Licence_Book_Use"
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Leather_Light",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Fibre",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Licence_Book",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Crafting"
+        ]
+      }
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Tool"
+    ]
+  },
+  "InteractionConfig": {
+    "Priorities": {
+      "Secondary": {
+        "MainHand": -1,
+        "OffHand": 0
+      }
+    }
+  }
+}

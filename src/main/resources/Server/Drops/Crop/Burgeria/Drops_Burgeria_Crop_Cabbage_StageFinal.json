@@ -1,0 +1,31 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Burgeria_Cabbage"
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Ingredient_Life_Essence",
+          "QuantityMin": 3,
+          "QuantityMax": 6
+        },
+        "Weight": 100
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Burgeria_Seeds_Cabbage",
+          "QuantityMin": 1,
+          "QuantityMax": 2
+        },
+        "Weight": 60
+      }
+    ]
+  }
+}

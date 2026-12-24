@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Baked_Cod_Stew.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Baked_Cod_Stew.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 16,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Baked_Cod_Stew.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Baked_Cod_Stew.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#775d2d",
+    "TextureComputedColor": "#775d2d",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

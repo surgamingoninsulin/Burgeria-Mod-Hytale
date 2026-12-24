@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Mixer_Whisk.name",
+    "Description": "burgeria.items.Burgeria_Mixer_Whisk.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Mixer_Whisk.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Mixer_Whisk.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Mixer_Whisk.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5,
+    "ParticleColor": "#363433",
+    "TextureComputedColor": "#363433"
+  }
+}

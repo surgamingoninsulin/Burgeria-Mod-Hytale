@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Fryer_Basket_R3.name",
+    "Description": "burgeria.items.Burgeria_Fryer_Basket_R3.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Fryer_Basket_R3.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Fryer_Basket_R3.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Fryer_Basket_R3.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5,
+    "ParticleColor": "#5d595a",
+    "TextureComputedColor": "#5d595a"
+  }
+}

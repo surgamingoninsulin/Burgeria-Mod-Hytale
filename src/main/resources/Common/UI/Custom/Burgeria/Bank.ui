@@ -1,0 +1,81 @@
+// BunBank ATM screen (0.8.0 banking): the card balance, the coins carried, deposit and withdraw buttons.
+// Filled by dev.burgeria.ui.BankPage. Buttons reuse the day ticket's pictures (Ticket/*.png).
+$C = "../Common.ui";
+
+@Green = #78ffaa;
+@Dim = #4fae78;
+@ButtonLabel = LabelStyle(FontSize: 16, TextColor: #ffffff, RenderBold: true, RenderUppercase: true,
+                          HorizontalAlignment: Center, VerticalAlignment: Center);
+@Big = LabelStyle(FontSize: 30, TextColor: @Green, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+@Text = LabelStyle(FontSize: 17, TextColor: @Green, HorizontalAlignment: Center, VerticalAlignment: Center);
+@Head = LabelStyle(FontSize: 15, TextColor: @Dim, RenderBold: true, RenderUppercase: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+
+@GreenButton = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Default.png", Border: 20), LabelStyle: @ButtonLabel),
+  Hovered: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Hovered.png", Border: 20), LabelStyle: @ButtonLabel),
+  Pressed: (Background: PatchStyle(TexturePath: "Ticket/ButtonGreen_Pressed.png", Border: 20), LabelStyle: @ButtonLabel),
+  Sounds: $C.@ButtonSounds
+);
+@RedButton = TextButtonStyle(
+  Default: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Default.png", Border: 20), LabelStyle: @ButtonLabel),
+  Hovered: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Hovered.png", Border: 20), LabelStyle: @ButtonLabel),
+  Pressed: (Background: PatchStyle(TexturePath: "Ticket/ButtonRed_Pressed.png", Border: 20), LabelStyle: @ButtonLabel),
+  Sounds: $C.@ButtonSounds
+);
+
+Group #Atm {
+  Anchor: (Width: 520, Height: 560);
+  LayoutMode: Top;
+  Padding: (Full: 14);
+  Background: #9c1e15;
+
+  Label #Brand {
+    Anchor: (Height: 46);
+    Text: "BUNBANK ATM";
+    Style: (FontSize: 30, TextColor: #f4ead2, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+  }
+
+  Group #Screen {
+    Anchor: (Height: 470, Top: 6);
+    LayoutMode: Top;
+    Padding: (Full: 16);
+    Background: #123428;
+
+    Label #Status { Anchor: (Height: 28); Style: @Text; }
+    Label { Anchor: (Height: 24, Top: 6); Text: "Card balance"; Style: @Head; }
+    Label #Balance { Anchor: (Height: 40); Style: @Big; }
+    Label { Anchor: (Height: 24, Top: 4); Text: "Coins carried"; Style: @Head; }
+    Label #Carried { Anchor: (Height: 32); Style: @Text; }
+
+    Group #NoCard {
+      Anchor: (Height: 60, Top: 14);
+      LayoutMode: Top;
+      Label { Anchor: (Height: 28); Text: "You need a BunBank card to use this ATM."; Style: @Text; }
+      Label { Anchor: (Height: 28); Text: "Buy one on the Manager PC: BunBank Online."; Style: @Text; }
+    }
+
+    Group #Moves {
+      Anchor: (Height: 260, Top: 10);
+      LayoutMode: Top;
+      Label { Anchor: (Height: 24); Text: "Deposit"; Style: @Head; }
+      Group {
+        Anchor: (Height: 54);
+        LayoutMode: Center;
+        TextButton #D10 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "10"; Style: @GreenButton; }
+        TextButton #D100 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "100"; Style: @GreenButton; }
+        TextButton #D1000 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "1000"; Style: @GreenButton; }
+        TextButton #DAll { Anchor: (Width: 100, Height: 46); Text: "All"; Style: @GreenButton; }
+      }
+      Label { Anchor: (Height: 24, Top: 10); Text: "Withdraw"; Style: @Head; }
+      Group {
+        Anchor: (Height: 54);
+        LayoutMode: Center;
+        TextButton #W10 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "10"; Style: @RedButton; }
+        TextButton #W100 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "100"; Style: @RedButton; }
+        TextButton #W1000 { Anchor: (Width: 100, Height: 46, Right: 8); Text: "1000"; Style: @RedButton; }
+        TextButton #WAll { Anchor: (Width: 100, Height: 46); Text: "All"; Style: @RedButton; }
+      }
+      Label { Anchor: (Height: 40, Top: 12); Text: "Customers who visit a BunBank ATM pay by card: it goes straight onto your balance."; Style: (FontSize: 13, TextColor: @Dim, Wrap: true, HorizontalAlignment: Center, VerticalAlignment: Center); }
+    }
+  }
+}

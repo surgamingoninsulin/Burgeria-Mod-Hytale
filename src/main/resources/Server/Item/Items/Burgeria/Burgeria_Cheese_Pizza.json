@@ -1,0 +1,74 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cheese_Pizza.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cheese_Pizza.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Cheese_Pizza.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Cheese_Pizza.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#a97c39",
+    "TextureComputedColor": "#a97c39",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ItemId": "Food_Cheese",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Dough",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Burgeria_Tomato_Sauce",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Cheese_Pizza",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+// 0.8.5: the Soda Machine tap you look at, bottom right (dev.burgeria.ui.DrinkHud).
+Group #Drink {
+  Anchor: (Right: 24, Bottom: 120, Width: 300, Height: 64);
+  LayoutMode: Top;
+  Background: #1b1b1f(0.78);
+  Padding: (Horizontal: 12, Top: 6);
+
+  Label #Name {
+    Anchor: (Height: 28);
+    Style: (FontSize: 20, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: End);
+  }
+
+  Label #Hint {
+    Anchor: (Height: 20);
+    Style: (FontSize: 13, TextColor: #f3e6c8, HorizontalAlignment: End);
+  }
+}

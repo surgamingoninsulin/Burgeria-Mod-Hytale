@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Soda_Lemon_Zing.name",
+    "Description": "burgeria.items.Burgeria_Soda_Lemon_Zing.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Soda_Lemon_Zing.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Soda_Lemon_Zing.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.1322
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Soda_Lemon_Zing.png"
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Rice_Roll_Medley.name",
+    "Description": "burgeria.items.Burgeria_Rice_Roll_Medley.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Rice_Roll_Medley.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Rice_Roll_Medley.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.1429
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Rice_Roll_Medley.png"
+}

@@ -1,0 +1,135 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Workbench.name",
+    "Description": "burgeria.items.Burgeria_Workbench.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Workbench.png",
+  "Categories": [
+    "Burgeria.Kitchen",
+    "Furniture.Benches"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 1,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Workbench.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Workbench.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches",
+        "ItemId": "Burgeria_Workbench"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#55403a",
+    "HitboxType": "Burgeria_Workbench_Hitbox",
+    "Bench": {
+      "Type": "Crafting",
+      "Categories": [
+        {
+          "Id": "Burgeria_Kitchen",
+          "Icon": "Icons/CraftingCategories/Burgeria/Burgeria_Kitchen.png",
+          "Name": "burgeria.benchCategories.Burgeria_Kitchen"
+        },
+        {
+          "Id": "Burgeria_Shop",
+          "Icon": "Icons/CraftingCategories/Burgeria/Burgeria_Shop.png",
+          "Name": "burgeria.benchCategories.Burgeria_Shop"
+        },
+        {
+          "Id": "Burgeria_Floors",
+          "Icon": "Icons/CraftingCategories/Burgeria/Burgeria_Floors.png",
+          "Name": "burgeria.benchCategories.Burgeria_Floors"
+        },
+        {
+          "Id": "Burgeria_Automation",
+          "Icon": "Icons/CraftingCategories/Burgeria/Burgeria_Automation.png",
+          "Name": "burgeria.benchCategories.Burgeria_Automation"
+        },
+        {
+          "Id": "Burgeria_Tools",
+          "Icon": "Icons/CraftingCategories/Burgeria/Burgeria_Tools.png",
+          "Name": "burgeria.benchCategories.Burgeria_Tools"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Workbench_Open",
+      "LocalCloseSoundEventId": "SFX_Workbench_Close",
+      "CompletedSoundEventId": "SFX_Workbench_Craft",
+      "FailedSoundEventId": "SFX_Generic_Crafting_Failed",
+      "BenchUpgradeSoundEventId": "SFX_Workbench_Upgrade_Start_Default",
+      "BenchUpgradeCompletedSoundEventId": "SFX_Workbench_Upgrade_Complete_Default",
+      "Id": "Burgeria_Workbench"
+    },
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {}
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Workbench.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Workbench.png",
+  "IconProperties": {
+    "Scale": 0.42,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      12.9,
+      -11.7
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 8
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Workbench",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Workbench",
+        "Categories": [
+          "Workbench_Crafting"
+        ]
+      }
+    ]
+  }
+}

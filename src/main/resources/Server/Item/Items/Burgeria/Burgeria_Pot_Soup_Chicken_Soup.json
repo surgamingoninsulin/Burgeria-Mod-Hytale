@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pot_Soup_Chicken_Soup.name",
+    "Description": "burgeria.items.Burgeria_Pot_Soup_Chicken_Soup.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pot_Soup_Chicken_Soup.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Pot_Soup_Chicken_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Pot_Soup_Chicken_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#a28a49",
+    "TextureComputedColor": "#a28a49"
+  }
+}

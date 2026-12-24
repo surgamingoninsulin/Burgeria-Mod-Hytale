@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Prisma_Coin.name",
+    "Description": "burgeria.items.Burgeria_Prisma_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Prisma_Coin.png",
+  "Quality": "Legendary",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Prisma_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Prisma_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

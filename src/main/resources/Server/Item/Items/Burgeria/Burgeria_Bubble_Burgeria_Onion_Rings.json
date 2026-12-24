@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Burgeria_Onion_Rings.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Burgeria_Onion_Rings.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Burgeria_Onion_Rings.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Burgeria_Onion_Rings.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#706c65",
+    "TextureComputedColor": "#706c65"
+  }
+}

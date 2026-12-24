@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Mango_Slices.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Mango_Slices.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Mango_Slices.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Mango_Slices.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#9c7826",
+    "TextureComputedColor": "#9c7826",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T1"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

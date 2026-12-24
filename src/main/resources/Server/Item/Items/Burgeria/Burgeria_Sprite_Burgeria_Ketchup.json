@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Burgeria_Ketchup.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Burgeria_Ketchup.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Burgeria_Ketchup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Burgeria_Ketchup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#591a15",
+    "TextureComputedColor": "#591a15"
+  }
+}

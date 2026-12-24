@@ -1,0 +1,135 @@
+{
+ "nodes": [
+  {
+   "id": "0",
+   "name": "R-Attachment",
+   "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "orientation": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 1
+   },
+   "shape": {
+    "offset": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "stretch": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "textureLayout": {},
+    "type": "none",
+    "settings": {
+     "isPiece": true
+    },
+    "unwrapMode": "custom",
+    "visible": true,
+    "doubleSided": false,
+    "shadingMode": "flat"
+   },
+   "children": [
+    {
+     "id": "1",
+     "name": "Origin_Item",
+     "position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "orientation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+     },
+     "shape": {
+      "offset": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "stretch": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "textureLayout": {},
+      "type": "none",
+      "settings": {
+       "isPiece": true
+      },
+      "unwrapMode": "custom",
+      "visible": true,
+      "doubleSided": false,
+      "shadingMode": "flat"
+     },
+     "children": [
+      {
+       "id": "2",
+       "name": "Sticker",
+       "position": {
+        "x": 0.0,
+        "y": 16.8,
+        "z": 0.0
+       },
+       "orientation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+       },
+       "shape": {
+        "offset": {
+         "x": 0,
+         "y": 0,
+         "z": 0.4
+        },
+        "stretch": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "textureLayout": {
+         "front": {
+          "offset": {
+           "x": 2,
+           "y": 2
+          },
+          "mirror": {
+           "x": false,
+           "y": false
+          },
+          "angle": 0
+         }
+        },
+        "type": "quad",
+        "settings": {
+         "isPiece": false,
+         "size": {
+          "x": 33.6,
+          "y": 33.6
+         },
+         "normal": "+Z"
+        },
+        "unwrapMode": "custom",
+        "visible": true,
+        "doubleSided": true,
+        "shadingMode": "flat"
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lod": "auto"
+}

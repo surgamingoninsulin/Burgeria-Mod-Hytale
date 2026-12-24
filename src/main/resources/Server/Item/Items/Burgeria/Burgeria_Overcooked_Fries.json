@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Overcooked_Fries.name",
+    "Description": "burgeria.items.Burgeria_Overcooked_Fries.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Overcooked_Fries.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Overcooked_Fries.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Overcooked_Fries.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7c4f20",
+    "TextureComputedColor": "#7c4f20",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T1"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

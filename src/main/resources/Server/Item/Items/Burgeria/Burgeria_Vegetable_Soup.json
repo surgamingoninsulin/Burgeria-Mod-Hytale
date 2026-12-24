@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Vegetable_Soup.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Vegetable_Soup.png",
+  "Quality": "Uncommon",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 8,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Vegetable_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Vegetable_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#81623a",
+    "TextureComputedColor": "#81623a",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Orbitech_Fire_Mixer"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Burgeria_Patty_Raw",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Patty_Cooked",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Patty_Cooked",
+    "Quantity": 1
+  },
+  "TimeSeconds": 6
+}

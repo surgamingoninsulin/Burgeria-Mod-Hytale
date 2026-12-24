@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Burgeria_Lettuce_Leaf.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Burgeria_Lettuce_Leaf.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Burgeria_Lettuce_Leaf.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Burgeria_Lettuce_Leaf.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#3b5829",
+    "TextureComputedColor": "#3b5829"
+  }
+}

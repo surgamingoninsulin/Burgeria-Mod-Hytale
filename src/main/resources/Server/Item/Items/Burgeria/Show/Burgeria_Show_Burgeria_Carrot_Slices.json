@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Carrot_Slices.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Carrot_Slices.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Carrot_Slices.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.2069
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Carrot_Slices.png"
+}

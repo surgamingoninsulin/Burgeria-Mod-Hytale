@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Potato.name",
+    "Description": "server.items.Plant_Crop_Potato_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Potato.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Potato_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.1636
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Potato.png"
+}

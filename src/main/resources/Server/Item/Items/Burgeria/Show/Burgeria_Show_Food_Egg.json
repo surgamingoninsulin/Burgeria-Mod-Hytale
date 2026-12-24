@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Egg.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Egg.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Egg_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.7446
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Egg.png"
+}

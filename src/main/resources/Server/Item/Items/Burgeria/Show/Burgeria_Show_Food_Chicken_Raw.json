@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Chicken_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Chicken.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Chicken_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0413
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Chicken_Raw.png"
+}

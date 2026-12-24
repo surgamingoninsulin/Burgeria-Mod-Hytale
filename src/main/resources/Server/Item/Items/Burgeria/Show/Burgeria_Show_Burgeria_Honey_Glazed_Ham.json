@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Honey_Glazed_Ham.name",
+    "Description": "burgeria.items.Burgeria_Honey_Glazed_Ham.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Honey_Glazed_Ham.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Honey_Glazed_Ham.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.64
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Honey_Glazed_Ham.png"
+}

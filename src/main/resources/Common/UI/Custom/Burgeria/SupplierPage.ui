@@ -1,0 +1,66 @@
+// 0.8.5 Manager PC "Shop": the Burgeria supplier. Buy stacks of raw ingredients (those your licences cover) at a
+// steep price, paid from your BunBank balance. Growing and harvesting them yourself stays free.
+// Filled by dev.burgeria.ui.SupplierPage (rows: Burgeria/MenuRow.ui).
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Supplier Shop";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Notice {
+        Anchor: (Height: 40, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Top;
+        FlexWeight: 1;
+        Background: #000000(0.07);
+        Padding: (Full: 10);
+
+        Label #ListTitle {
+          Text: "Raw ingredients";
+          Anchor: (Height: 22, Bottom: 6);
+          Style: @ColumnTitle;
+        }
+
+        Group #ItemList {
+          FlexWeight: 1;
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 56, Top: 10);
+
+        Label #Balance {
+          FlexWeight: 1;
+          Style: (FontSize: 15, TextColor: #1c3a8c, RenderBold: true, VerticalAlignment: Center);
+        }
+
+        $P.@TextButton #Buy16 {
+          @Text = "Buy 16";
+          @Anchor = Anchor(Width: 170, Right: 10);
+        }
+
+        $P.@TextButton #Buy64 {
+          @Text = "Buy 64";
+          @Anchor = Anchor(Width: 170, Right: 10);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Aubergine_Grilled.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Aubergine_Grilled.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Aubergine_Grilled.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Aubergine_Grilled.png"
+}

@@ -1,0 +1,189 @@
+{
+  "Parent": "Player",
+  "AnimationSets": {
+    "Talk": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Talk/Talk.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Talk2": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Talk/Talk2.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Talk3": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Talk/Talk3.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Talk4": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Talk/Talk4.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Talk5": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Talk/Talk5.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "Smile": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Smile.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Grin": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Grin.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Frown": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Frown.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Cheerful": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Cheerful.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Angry": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Angry.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Surprised": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Expressions/Suprised.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Wave": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Wave.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "WaveSubtle": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Wave_Subtle.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Laugh": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Laugh_Strong.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Yawn": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Yawn.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Shrug": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Shrug.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Clap": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Clap.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "ShakeHeadNo": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Shake_Head_No.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "PonderDismissive": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Ponder_Dismissive.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Salute": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Salute_Chest.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "DanceBoogie": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Dance_Boogie.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "DancePop": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Emote/Dance_Pop.blockyanim",
+          "Looping": true
+        }
+      ]
+    },
+    "BusyHands": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Burgeria/Busy_Hands.blockyanim",
+          "Looping": true
+        }
+      ]
+    }
+  }
+}

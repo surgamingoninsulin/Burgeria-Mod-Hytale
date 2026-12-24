@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#513a20",
+    "TextureComputedColor": "#513a20"
+  }
+}

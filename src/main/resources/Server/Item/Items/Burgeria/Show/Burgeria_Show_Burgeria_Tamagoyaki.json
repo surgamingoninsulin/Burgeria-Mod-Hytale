@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Tamagoyaki.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Tamagoyaki.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Tamagoyaki.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.2857
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Tamagoyaki.png"
+}

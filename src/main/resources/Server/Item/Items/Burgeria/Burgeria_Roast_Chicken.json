@@ -1,0 +1,87 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Roast_Chicken.name",
+    "Description": "burgeria.items.Burgeria_Roast_Chicken.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Roast_Chicken.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Roast_Chicken.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Roast_Chicken.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#724d2c",
+    "TextureComputedColor": "#724d2c",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 5,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Chicken_Fillet_Cooked",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Food_Vegetable_Cooked",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Plant_Crop_Carrot_Item",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Plant_Crop_Onion_Item",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Food_Bread",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Roast_Chicken",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

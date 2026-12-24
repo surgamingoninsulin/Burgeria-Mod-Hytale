@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Overcooked_Onion_Rings_Fried.name",
+    "Description": "burgeria.items.Burgeria_Overcooked_Onion_Rings_Fried.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Overcooked_Onion_Rings_Fried.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Overcooked_Onion_Rings_Fried.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.1333
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Overcooked_Onion_Rings_Fried.png"
+}

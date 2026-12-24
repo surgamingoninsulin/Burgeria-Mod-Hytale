@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bubble_Plant_Fruit_Berries_Red.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bubble_Plant_Fruit_Berries_Red.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bubble_Plant_Fruit_Berries_Red.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bubble_Plant_Fruit_Berries_Red.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#421617",
+    "TextureComputedColor": "#421617"
+  }
+}

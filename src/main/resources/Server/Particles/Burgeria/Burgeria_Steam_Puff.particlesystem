@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Burgeria_Steam_Wisp"
+    }
+  ],
+  "CullDistance": 48,
+  "IsImportant": false
+}

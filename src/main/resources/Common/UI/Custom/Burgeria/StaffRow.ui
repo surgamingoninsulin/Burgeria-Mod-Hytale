@@ -1,0 +1,31 @@
+// 0.8.5 Hire Staff: one employee you hired. Click to select; then Train / Next job / Let go below.
+Button #Row {
+  Anchor: (Height: 52);
+  Padding: (Right: 8, Vertical: 2);
+  LayoutMode: Left;
+  Style: (
+    Hovered: (
+      Background: #000000(0.06),
+    )
+  );
+
+  Group #Mark {
+    Anchor: (Width: 5, Right: 6);
+    Background: #E8A93B;
+    Visible: false;
+  }
+
+  ItemIcon #Face {
+    Anchor: (Width: 44, Height: 44);
+  }
+
+  Label #Name {
+    FlexWeight: 1;
+    Anchor: (Left: 8);
+    Style: (FontSize: 15, TextColor: #2b2b2b, VerticalAlignment: Center);
+  }
+
+  Label #Info {
+    Style: (FontSize: 13, TextColor: #b8460e, RenderBold: true, VerticalAlignment: Center);
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Burger_Build.name",
+    "Description": "burgeria.items.Burgeria_Burger_Build.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Burger_Build.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Burger_Build.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Burger_Build.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#80602e",
+    "TextureComputedColor": "#80602e",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

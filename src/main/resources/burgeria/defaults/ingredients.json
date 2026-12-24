@@ -1,0 +1,431 @@
+{
+  "//": [
+    "What customers can order. 'item' is the prepared ingredient (cut on a Cutting Table, grilled on a Campfire Grill).",
+    "'raw' lists items that also count for that layer but only give HALF the points (and half the price).",
+    "type: bun / main / veggie / sauce / extra. A top bun names its 'bottom'. license: see licenses.json.",
+    "Edit the copy in the server's Burgeria data folder, then press Reload in /burgeriaadmin."
+  ],
+  "ingredients": [
+    {
+      "item": "Burgeria_Bun_Bottom",
+      "type": "bun",
+      "price": 1,
+      "extraPrice": 0,
+      "favor": 1,
+      "chapter": 1,
+      "license": "starter",
+      "raw": [
+        "Food_Bread"
+      ]
+    },
+    {
+      "item": "Burgeria_Bun_Top",
+      "type": "bun",
+      "bottom": "Burgeria_Bun_Bottom",
+      "price": 1,
+      "extraPrice": 0,
+      "favor": 1,
+      "chapter": 1,
+      "license": "starter",
+      "raw": [
+        "Food_Bread"
+      ]
+    },
+    {
+      "item": "Burgeria_Patty_Cooked",
+      "type": "main",
+      "price": 7,
+      "extraPrice": 4,
+      "favor": 1,
+      "chapter": 1,
+      "license": "butcher",
+      "raw": [
+        "Burgeria_Patty_Raw",
+        "Food_Beef_Raw",
+        "Food_Pork_Raw"
+      ]
+    },
+    {
+      "item": "Food_Wildmeat_Cooked",
+      "type": "main",
+      "price": 6,
+      "extraPrice": 4,
+      "favor": 1,
+      "chapter": 1,
+      "license": "butcher",
+      "raw": [
+        "Food_Wildmeat_Raw"
+      ]
+    },
+    {
+      "item": "Burgeria_Chicken_Fillet_Cooked",
+      "type": "main",
+      "price": 6,
+      "extraPrice": 4,
+      "favor": 0.9,
+      "chapter": 2,
+      "license": "poultry",
+      "raw": [
+        "Burgeria_Chicken_Fillet_Raw",
+        "Food_Chicken_Raw"
+      ]
+    },
+    {
+      "item": "Burgeria_Fish_Fillet_Cooked",
+      "type": "main",
+      "price": 6,
+      "extraPrice": 4,
+      "favor": 0.8,
+      "chapter": 2,
+      "license": "fish",
+      "raw": [
+        "Burgeria_Fish_Fillet_Raw",
+        "Food_Fish_Raw",
+        "Food_Fish_Grilled"
+      ]
+    },
+    {
+      "item": "Burgeria_Egg_Baked",
+      "type": "main",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.7,
+      "chapter": 2,
+      "license": "dairy",
+      "raw": [
+        "Food_Egg"
+      ]
+    },
+    {
+      "item": "Food_Kebab_Meat",
+      "type": "main",
+      "price": 9,
+      "extraPrice": 6,
+      "favor": 0.9,
+      "chapter": 4,
+      "license": "grill"
+    },
+    {
+      "item": "Burgeria_Lettuce_Leaf",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.9,
+      "chapter": 1,
+      "license": "starter",
+      "raw": [
+        "Plant_Crop_Lettuce_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Tomato_Slice",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.9,
+      "chapter": 1,
+      "license": "starter",
+      "raw": [
+        "Plant_Crop_Tomato_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Mushroom_Slice",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.85,
+      "chapter": 1,
+      "license": "starter",
+      "raw": [
+        "Plant_Crop_Mushroom_Common_Brown",
+        "Plant_Crop_Mushroom_Common_Blue",
+        "Plant_Crop_Mushroom_Common_Lime",
+        "Plant_Crop_Mushroom_Common_Lime_Large",
+        "Plant_Crop_Mushroom_Cap_Brown",
+        "Plant_Crop_Mushroom_Cap_White",
+        "Plant_Crop_Mushroom_Cap_Red",
+        "Plant_Crop_Mushroom_Cap_Green",
+        "Plant_Crop_Mushroom_Flatcap_Blue",
+        "Plant_Crop_Mushroom_Flatcap_Green",
+        "Plant_Crop_Mushroom_Shelve_Brown"
+      ]
+    },
+    {
+      "item": "Burgeria_Onion_Rings",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.7,
+      "chapter": 1,
+      "license": "salad",
+      "raw": [
+        "Plant_Crop_Onion_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Onions_Grilled",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.7,
+      "chapter": 2,
+      "license": "salad",
+      "raw": [
+        "Burgeria_Onion_Rings",
+        "Plant_Crop_Onion_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Carrot_Slices",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.6,
+      "chapter": 1,
+      "license": "salad",
+      "raw": [
+        "Plant_Crop_Carrot_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Fries",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.8,
+      "chapter": 2,
+      "license": "salad",
+      "raw": [
+        "Burgeria_Potato_Slices",
+        "Plant_Crop_Potato_Item"
+      ]
+    },
+    {
+      "item": "Plant_Crop_Corn_Item",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 1,
+      "favor": 0.6,
+      "chapter": 2,
+      "license": "salad"
+    },
+    {
+      "item": "Burgeria_Turnip_Slices",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 1,
+      "favor": 0.5,
+      "chapter": 3,
+      "license": "garden",
+      "raw": [
+        "Plant_Crop_Turnip_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Cauliflower_Florets",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.5,
+      "chapter": 3,
+      "license": "garden",
+      "raw": [
+        "Plant_Crop_Cauliflower_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Aubergine_Grilled",
+      "type": "veggie",
+      "price": 4,
+      "extraPrice": 2,
+      "favor": 0.6,
+      "chapter": 3,
+      "license": "garden",
+      "raw": [
+        "Burgeria_Aubergine_Slices",
+        "Plant_Crop_Aubergine_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Pumpkin_Slices",
+      "type": "veggie",
+      "price": 4,
+      "extraPrice": 2,
+      "favor": 0.5,
+      "chapter": 4,
+      "license": "harvest",
+      "raw": [
+        "Plant_Crop_Pumpkin_Item"
+      ]
+    },
+    {
+      "item": "Burgeria_Chilli_Rings",
+      "type": "veggie",
+      "price": 5,
+      "extraPrice": 3,
+      "favor": 0.7,
+      "chapter": 4,
+      "license": "harvest",
+      "raw": [
+        "Plant_Crop_Chilli_Item"
+      ]
+    },
+    {
+      "item": "Food_Vegetable_Cooked",
+      "type": "veggie",
+      "price": 5,
+      "extraPrice": 3,
+      "favor": 0.8,
+      "chapter": 5,
+      "license": "harvest"
+    },
+    {
+      "item": "Plant_Fruit_Berries_Red",
+      "type": "sauce",
+      "price": 1,
+      "extraPrice": 1,
+      "favor": 0.8,
+      "chapter": 1,
+      "license": "sauce"
+    },
+    {
+      "item": "Ingredient_Salt",
+      "type": "sauce",
+      "price": 1,
+      "extraPrice": 0,
+      "favor": 0.6,
+      "chapter": 1,
+      "license": "sauce"
+    },
+    {
+      "item": "Ingredient_Spices",
+      "type": "sauce",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.7,
+      "chapter": 2,
+      "license": "sauce"
+    },
+    {
+      "item": "Ingredient_Tree_Sap",
+      "type": "sauce",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.5,
+      "chapter": 3,
+      "license": "sauce"
+    },
+    {
+      "item": "Burgeria_Ketchup",
+      "type": "sauce",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 1.0,
+      "chapter": 3,
+      "license": "sauce"
+    },
+    {
+      "item": "Burgeria_Mayo",
+      "type": "sauce",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.9,
+      "chapter": 3,
+      "license": "sauce"
+    },
+    {
+      "item": "Burgeria_Mustard",
+      "type": "sauce",
+      "price": 3,
+      "extraPrice": 2,
+      "favor": 0.8,
+      "chapter": 3,
+      "license": "sauce"
+    },
+    {
+      "item": "Burgeria_BBQ_Sauce",
+      "type": "sauce",
+      "price": 4,
+      "extraPrice": 2,
+      "favor": 1.0,
+      "chapter": 4,
+      "license": "sauce"
+    },
+    {
+      "item": "Burgeria_Cheese_Slice",
+      "type": "extra",
+      "price": 4,
+      "extraPrice": 2,
+      "favor": 1,
+      "chapter": 1,
+      "license": "dairy",
+      "raw": [
+        "Food_Cheese"
+      ]
+    },
+    {
+      "item": "Plant_Crop_Wheat_Item",
+      "type": "extra",
+      "price": 1,
+      "extraPrice": 1,
+      "favor": 0.4,
+      "chapter": 1,
+      "license": "bakery"
+    },
+    {
+      "item": "Burgeria_Apple_Slices",
+      "type": "extra",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.5,
+      "chapter": 2,
+      "license": "orchard",
+      "raw": [
+        "Plant_Fruit_Apple"
+      ]
+    },
+    {
+      "item": "Plant_Crop_Rice_Item",
+      "type": "extra",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.5,
+      "chapter": 3,
+      "license": "bakery"
+    },
+    {
+      "item": "Food_Popcorn",
+      "type": "extra",
+      "price": 5,
+      "extraPrice": 3,
+      "favor": 0.6,
+      "chapter": 5,
+      "license": "bakery"
+    },
+    {
+      "item": "Burgeria_Beetroot_Slices",
+      "type": "veggie",
+      "price": 3,
+      "extraPrice": 1,
+      "favor": 0.6,
+      "chapter": 2,
+      "license": "garden",
+      "raw": [
+        "Burgeria_Beetroot"
+      ]
+    },
+    {
+      "item": "Burgeria_Cabbage_Leaf",
+      "type": "veggie",
+      "price": 2,
+      "extraPrice": 1,
+      "favor": 0.8,
+      "chapter": 1,
+      "license": "salad",
+      "raw": [
+        "Burgeria_Cabbage"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Burgeria_Seeds_Cabbage"
+        },
+        "Weight": 100
+      }
+    ]
+  }
+}

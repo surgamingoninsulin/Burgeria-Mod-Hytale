@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Cheese.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Cheese.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Cheese_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.9052
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Cheese.png"
+}

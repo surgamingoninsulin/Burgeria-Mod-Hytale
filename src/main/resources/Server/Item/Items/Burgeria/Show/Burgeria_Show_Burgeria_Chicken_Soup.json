@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Chicken_Soup.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Chicken_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Chicken_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.1333
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Chicken_Soup.png"
+}

@@ -1,0 +1,73 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_DarkOak_Cabinet.name",
+    "Description": "burgeria.items.Burgeria_DarkOak_Cabinet.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_DarkOak_Cabinet.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_DarkOak_Cabinet.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_DarkOak_Cabinet.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_DarkOak_Cabinet"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#372411",
+    "HitboxType": "Burgeria_DarkOak_Cabinet_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "ItemContainerBlock": {
+          "Capacity": 18
+        }
+      }
+    },
+    "State": {
+      "Definitions": {
+        "OpenWindow": {
+          "InteractionSoundEventId": "SFX_Chest_Wooden_Open"
+        },
+        "CloseWindow": {
+          "InteractionSoundEventId": "SFX_Chest_Wooden_Close"
+        }
+      }
+    },
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "InteractionHint": "server.interactionHints.openDoor"
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_DarkOak_Cabinet.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_DarkOak_Cabinet.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sweet_Berry_Mason_Jar.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sweet_Berry_Mason_Jar.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sweet_Berry_Mason_Jar.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.4615
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sweet_Berry_Mason_Jar.png"
+}

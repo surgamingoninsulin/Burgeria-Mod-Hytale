@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cabbage.name",
+    "Description": "burgeria.items.Burgeria_Cabbage.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Cabbage.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Cabbage.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.2698
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cabbage.png"
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Onion.name",
+    "Description": "server.items.Plant_Crop_Onion_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Onion.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Onion_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.6231
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Onion.png"
+}

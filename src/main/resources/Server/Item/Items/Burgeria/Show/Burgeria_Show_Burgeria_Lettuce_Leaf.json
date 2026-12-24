@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Lettuce_Leaf.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Lettuce_Leaf.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Lettuce_Leaf.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.7778
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Lettuce_Leaf.png"
+}

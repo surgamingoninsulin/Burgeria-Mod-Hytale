@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Food_Popcorn.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Food_Popcorn.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Food_Popcorn.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Food_Popcorn.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#775a4c",
+    "TextureComputedColor": "#775a4c"
+  }
+}

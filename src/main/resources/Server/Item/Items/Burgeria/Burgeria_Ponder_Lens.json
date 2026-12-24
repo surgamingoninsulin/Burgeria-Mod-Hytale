@@ -1,0 +1,66 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Ponder_Lens.name",
+    "Description": "burgeria.items.Burgeria_Ponder_Lens.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Ponder_Lens.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Tools"
+  ],
+  "MaxStack": 1,
+  "Model": "Items/Burgeria/Burgeria_Ponder_Lens.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Ponder_Lens.png",
+  "PlayerAnimationsId": "Item",
+  "Scale": 1.0,
+  "IconProperties": {
+    "Scale": 0.26,
+    "Rotation": [
+      0,
+      180,
+      315
+    ],
+    "Translation": [
+      24,
+      -24
+    ]
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Burgeria_Ponder"
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Ponder_Lens",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Tools"
+        ]
+      }
+    ]
+  }
+}

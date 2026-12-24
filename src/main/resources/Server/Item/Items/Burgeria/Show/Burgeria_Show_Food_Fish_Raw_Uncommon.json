@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Fish_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Fish_Piece.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Fish_Piece_Raw_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0133
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Fish_Raw.png"
+}

@@ -1,0 +1,78 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Milkshake.name",
+    "Description": "burgeria.items.Burgeria_Milkshake.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Milkshake.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 8,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Milkshake.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Milkshake.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#917578",
+    "TextureComputedColor": "#917578",
+    "CustomModelScale": 0.1062
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T1"
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+            "ItemAnimationId": "Consume",
+            "LocalSoundEventId": "SFX_Drink_Gulps_Local",
+            "WorldSoundEventId": "SFX_Drink_Gulps",
+            "ClearAnimationOnFinish": true,
+            "ClearSoundEventOnFinish": true
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Health_Regen_Small"
+        }
+      ]
+    }
+  },
+  "PlayerAnimationsId": {
+    "Parent": "Item",
+    "Animations": {
+      "Consume": {
+        "FirstPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Drink/Drink_FPS.blockyanim",
+        "ThirdPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Drink/Drink.blockyanim",
+        "Speed": 1,
+        "Looping": true
+      }
+    }
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

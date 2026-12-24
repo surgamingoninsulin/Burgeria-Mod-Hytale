@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cooked_Tropical_Fish_Slice.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Cooked_Tropical_Fish_Slice.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Cooked_Tropical_Fish_Slice.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.6667
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cooked_Tropical_Fish_Slice.png"
+}

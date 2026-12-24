@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bank_Card.name",
+    "Description": "burgeria.items.Burgeria_Bank_Card.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bank_Card.png",
+  "Quality": "Uncommon",
+  "Categories": [
+    "Burgeria.Tools"
+  ],
+  "MaxStack": 1,
+  "Model": "Items/Burgeria/Burgeria_Bank_Card.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Bank_Card.png",
+  "PlayerAnimationsId": "Item"
+}

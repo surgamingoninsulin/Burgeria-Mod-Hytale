@@ -1,0 +1,14 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Order_Tray.name",
+    "Description": "burgeria.items.Burgeria_Order_Tray.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Order_Tray.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "Model": "Items/Burgeria/Burgeria_Order_Tray.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Order_Tray.png",
+  "PlayerAnimationsId": "Item",
+  "Scale": 0.125,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim"
+}

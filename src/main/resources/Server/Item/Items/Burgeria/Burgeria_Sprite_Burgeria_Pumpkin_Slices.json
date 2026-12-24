@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Burgeria_Pumpkin_Slices.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Burgeria_Pumpkin_Slices.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Burgeria_Pumpkin_Slices.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Burgeria_Pumpkin_Slices.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#5c3b1d",
+    "TextureComputedColor": "#5c3b1d"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Soda_Orange_Blaze.name",
+    "Description": "burgeria.items.Burgeria_Soda_Orange_Blaze.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Soda_Orange_Blaze.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Soda_Orange_Blaze.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.1322
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Soda_Orange_Blaze.png"
+}

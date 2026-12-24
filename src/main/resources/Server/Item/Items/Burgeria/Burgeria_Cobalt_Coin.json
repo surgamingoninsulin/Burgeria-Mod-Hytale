@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Cobalt_Coin.name",
+    "Description": "burgeria.items.Burgeria_Cobalt_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Cobalt_Coin.png",
+  "Quality": "Rare",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Cobalt_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Cobalt_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

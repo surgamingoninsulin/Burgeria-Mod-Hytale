@@ -1,0 +1,25 @@
+// One clickable list entry: item icon, name and a right-hand info text.
+Button #Row {
+  Anchor: (Height: 40);
+  Padding: (Horizontal: 6, Vertical: 2);
+  LayoutMode: Left;
+  Style: (
+    Hovered: (
+      Background: #000000(0.06),
+    )
+  );
+
+  ItemIcon #Icon {
+    Anchor: (Width: 32, Height: 32);
+  }
+
+  Label #Name {
+    FlexWeight: 1;
+    Anchor: (Left: 8);
+    Style: (FontSize: 15, TextColor: #2b2b2b, VerticalAlignment: Center);
+  }
+
+  Label #Info {
+    Style: (FontSize: 13, TextColor: #5a5040, VerticalAlignment: Center);
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Ingredient_Tree_Sap.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Ingredient_Tree_Sap.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Ingredient_Tree_Sap.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Ingredient_Tree_Sap.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#6f4d20",
+    "TextureComputedColor": "#6f4d20"
+  }
+}

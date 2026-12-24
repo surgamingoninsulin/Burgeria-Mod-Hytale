@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Adamantite_Coin.name",
+    "Description": "burgeria.items.Burgeria_Adamantite_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Adamantite_Coin.png",
+  "Quality": "Rare",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Adamantite_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Adamantite_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

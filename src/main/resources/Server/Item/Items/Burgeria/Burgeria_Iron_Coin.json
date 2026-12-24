@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Iron_Coin.name",
+    "Description": "burgeria.items.Burgeria_Iron_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Iron_Coin.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Iron_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Iron_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

@@ -1,0 +1,44 @@
+{
+  "Type": "Generic",
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": 2.5,
+      "RunThreshold": 0.95,
+      "RunThresholdRange": 0.05,
+      "Gravity": 10,
+      "MaxFallSpeed": 20,
+      "Acceleration": 10,
+      "MaxClimbHeight": 0.6,
+      "MaxRotationSpeed": 360,
+      "DescendFlatness": 0.7,
+      "DescendSpeedCompensation": 0.5
+    }
+  ],
+  "Appearance": "Burgeria_Npc_03",
+  "MaxHealth": {
+    "Compute": "MaxHealth"
+  },
+  "Parameters": {
+    "MaxHealth": {
+      "Value": 100,
+      "Description": "Max health for the NPC"
+    }
+  },
+  "Instructions": [
+    {
+      "Sensor": {
+        "Type": "Leash",
+        "Range": 0.5
+      },
+      "BodyMotion": {
+        "Type": "Seek",
+        "SlowDownDistance": 1,
+        "StopDistance": 0.2,
+        "RelativeSpeed": 1,
+        "UsePathfinder": true
+      }
+    }
+  ],
+  "NameTranslationKey": "burgeria.npcRoles.Burgeria_Customer_Burgeria_Npc_03.name"
+}

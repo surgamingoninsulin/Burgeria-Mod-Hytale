@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Mushroom_Slice.name",
+    "Description": "burgeria.items.Burgeria_Mushroom_Slice.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Mushroom_Slice.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Mushroom_Slice.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.8391
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Mushroom_Slice.png"
+}

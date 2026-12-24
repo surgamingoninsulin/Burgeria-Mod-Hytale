@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Milkshake.name",
+    "Description": "burgeria.items.Burgeria_Milkshake.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Milkshake.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Milkshake.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.1231
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Milkshake.png"
+}

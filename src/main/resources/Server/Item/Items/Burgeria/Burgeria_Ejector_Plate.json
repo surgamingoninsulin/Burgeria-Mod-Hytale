@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Ejector_Plate.name",
+    "Description": "burgeria.items.Burgeria_Ejector_Plate.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Ejector_Plate.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Ejector_Plate.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Ejector_Plate.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5,
+    "ParticleColor": "#7c443e",
+    "TextureComputedColor": "#7c443e"
+  }
+}

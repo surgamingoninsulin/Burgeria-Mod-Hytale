@@ -1,0 +1,64 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Roof_Tiles_Flat.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Roof_Tiles_Flat.png",
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Roofs/Flat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Roof_Tiles.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Stairs_Flat",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Burgeria_Roof_Tiles_Flat"
+      }
+    },
+    "ParticleColor": "#b23a26",
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "TextureComputedColor": "#a8402a"
+  },
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Burgeria"
+    ]
+  },
+  "Parent": "Wood_Softwood_Roof_Flat",
+  "MaxStack": 100,
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "SubCategory": "Roof Set",
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Soil_Clay",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Roof_Tiles_Flat",
+        "Quantity": 4
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Floors"
+        ]
+      }
+    ]
+  }
+}

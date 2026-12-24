@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Overcooked_Fish_Fillet_Cooked.name",
+    "Description": "burgeria.items.Burgeria_Overcooked_Fish_Fillet_Cooked.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Overcooked_Fish_Fillet_Cooked.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Food"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Overcooked_Fish_Fillet_Cooked.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Overcooked_Fish_Fillet_Cooked.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#764b2a",
+    "TextureComputedColor": "#764b2a",
+    "CustomModelScale": 0.85
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T1"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

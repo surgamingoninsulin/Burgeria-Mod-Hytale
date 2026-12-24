@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Stuffed_Pumpkin.name",
+    "Description": "burgeria.items.Burgeria_Stuffed_Pumpkin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Stuffed_Pumpkin.png",
+  "Quality": "Rare",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Stuffed_Pumpkin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Stuffed_Pumpkin.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#754519",
+    "TextureComputedColor": "#754519",
+    "CustomModelScale": 1.0
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  }
+}

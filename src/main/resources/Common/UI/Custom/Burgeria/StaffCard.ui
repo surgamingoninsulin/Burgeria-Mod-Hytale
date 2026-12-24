@@ -1,0 +1,47 @@
+// 0.8.5 Hire Staff: one job candidate (or a locked spot). Click to select it; then Hire / Ignore below.
+Button #Card {
+  Anchor: (Width: 330, Height: 132, Right: 10);
+  Padding: (Full: 6);
+  LayoutMode: Left;
+  Style: (
+    Hovered: (
+      Background: #000000(0.12),
+    )
+  );
+
+  Group #Mark {
+    Anchor: (Width: 5, Right: 6);
+    Background: #E8A93B;
+    Visible: false;
+  }
+
+  ItemIcon #Face {
+    Anchor: (Width: 96, Height: 96);
+  }
+
+  Group {
+    LayoutMode: Top;
+    FlexWeight: 1;
+    Padding: (Left: 10);
+
+    Label #Name {
+      Anchor: (Height: 26);
+      Style: (FontSize: 17, TextColor: #1c3a8c, RenderBold: true, VerticalAlignment: Center);
+    }
+
+    Label #Stats {
+      Anchor: (Height: 40);
+      Style: (FontSize: 13, TextColor: #2b2b2b, Wrap: true, VerticalAlignment: Center);
+    }
+
+    Label #Wage {
+      Anchor: (Height: 22);
+      Style: (FontSize: 14, TextColor: #b8460e, RenderBold: true, VerticalAlignment: Center);
+    }
+
+    Label #State {
+      Anchor: (Height: 22);
+      Style: (FontSize: 13, TextColor: #5a5040, VerticalAlignment: Center);
+    }
+  }
+}

@@ -1,0 +1,26 @@
+// One layer on the receipt: number (from the bottom), item icon, name and its state on your plate.
+Group #Row {
+  Anchor: (Height: 30);
+  LayoutMode: Left;
+  Background: #f4ecd6(0.96);
+  Padding: (Horizontal: 8);
+
+  Label #Num {
+    Anchor: (Width: 26);
+    Style: (FontSize: 12, TextColor: #9b8a76, VerticalAlignment: Center);
+  }
+
+  ItemIcon #Icon {
+    Anchor: (Width: 26, Height: 26, Right: 6);
+  }
+
+  Label #Name {
+    FlexWeight: 1;
+    Style: (FontSize: 14, TextColor: #3b2a1e, VerticalAlignment: Center);
+  }
+
+  Label #State {
+    Anchor: (Width: 56);
+    Style: (FontSize: 12, TextColor: #3d8a3a, RenderBold: true, HorizontalAlignment: End, VerticalAlignment: Center);
+  }
+}

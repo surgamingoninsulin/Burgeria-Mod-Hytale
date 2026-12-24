@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Thought_Angry.name",
+    "Description": "burgeria.items.Burgeria_Thought_Angry.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Thought_Angry.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Thought_Angry.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Thought_Angry.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "ParticleColor": "#a6837e",
+    "TextureComputedColor": "#a6837e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Milling_Stone"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Plant_Crop_Mushroom_Common_Lime",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Mushroom_Slice",
+      "Quantity": 3
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Mushroom_Slice",
+    "Quantity": 3
+  },
+  "TimeSeconds": 1.5
+}

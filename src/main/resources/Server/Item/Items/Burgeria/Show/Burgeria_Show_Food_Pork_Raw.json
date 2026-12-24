@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Pork_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Pork.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Pork_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.1323
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Pork_Raw.png"
+}

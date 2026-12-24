@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Stuffed_Portobello_Cap.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Stuffed_Portobello_Cap.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Stuffed_Portobello_Cap.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.2857
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Stuffed_Portobello_Cap.png"
+}

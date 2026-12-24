@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Fish_Fillet_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Fish_Fillet_Raw.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Fish_Fillet_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.8824
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Fish_Fillet_Raw.png"
+}

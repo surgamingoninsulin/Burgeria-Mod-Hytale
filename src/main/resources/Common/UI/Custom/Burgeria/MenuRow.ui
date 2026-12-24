@@ -1,0 +1,35 @@
+// One ingredient in the menu window. Click to select it; the gold bar and "selected" mark the choice.
+Button #Row {
+  Anchor: (Height: 44);
+  Padding: (Right: 8, Vertical: 2);
+  LayoutMode: Left;
+  Style: (
+    Hovered: (
+      Background: #000000(0.06),
+    )
+  );
+
+  Group #Mark {
+    Anchor: (Width: 5, Right: 6);
+    Background: #E8A93B;
+    Visible: false;
+  }
+
+  Group #Pad {
+    Anchor: (Width: 11);
+  }
+
+  ItemIcon #Icon {
+    Anchor: (Width: 36, Height: 36);
+  }
+
+  Label #Name {
+    FlexWeight: 1;
+    Anchor: (Left: 8);
+    Style: (FontSize: 15, TextColor: #2b2b2b, VerticalAlignment: Center);
+  }
+
+  Label #Info {
+    Style: (FontSize: 13, TextColor: #b8460e, RenderBold: true, VerticalAlignment: Center);
+  }
+}

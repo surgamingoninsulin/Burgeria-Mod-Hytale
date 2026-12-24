@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Chilli_Rings.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Chilli_Rings.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Chilli_Rings.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.2857
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Chilli_Rings.png"
+}

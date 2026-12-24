@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Mutton_Chops.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Mutton_Chops.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Mutton_Chops.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.6667
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Mutton_Chops.png"
+}

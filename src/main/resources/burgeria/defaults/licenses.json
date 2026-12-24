@@ -1,0 +1,186 @@
+{
+  "//": [
+    "Product licences, bought in-game in the Burgeria Licence Book's skill tree (right-click the book).",
+    "A licence only lets a player put its ingredients on a shop menu; growing, harvesting and eating are never limited.",
+    "row/col place it in the tree (rows 0-4, columns 0-3); requires = licences that must be owned first. price 0 = everybody owns it.",
+    "Which ingredients a licence covers is set in ingredients.json (\"license\": \"<id>\"). Edit the server's copy, then Reload in /burgeriaadmin."
+  ],
+  "licenses": [
+    {
+      "id": "starter",
+      "name": "Burger Stand Licence",
+      "description": "Every shop starts here: bread buns, lettuce, tomato and mushrooms (pick them in the wild, slice them on a Cutting Table).",
+      "icon": "Food_Bread",
+      "price": 0,
+      "row": 0,
+      "col": 1,
+      "requires": []
+    },
+    {
+      "id": "butcher",
+      "name": "Butcher Licence",
+      "description": "Beef, pork and wild meat patties.",
+      "icon": "Burgeria_Patty_Cooked",
+      "price": 15,
+      "row": 1,
+      "col": 0,
+      "requires": [
+        "starter"
+      ],
+      "keywords": [
+        "Beef",
+        "Pork",
+        "Patty",
+        "Wildmeat",
+        "Bacon"
+      ]
+    },
+    {
+      "id": "salad",
+      "name": "Salad Licence",
+      "description": "Fresh salad toppings from your farm.",
+      "icon": "Plant_Crop_Lettuce_Item",
+      "price": 25,
+      "row": 1,
+      "col": 1,
+      "requires": [
+        "starter"
+      ]
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy & Egg Licence",
+      "description": "Cheese slices and eggs.",
+      "icon": "Food_Cheese",
+      "price": 40,
+      "row": 1,
+      "col": 2,
+      "requires": [
+        "starter"
+      ],
+      "keywords": [
+        "Cream",
+        "Butter",
+        "Milk",
+        "Cheese",
+        "Egg",
+        "Mayonnaise"
+      ]
+    },
+    {
+      "id": "poultry",
+      "name": "Poultry Licence",
+      "description": "Sell chicken fillets.",
+      "icon": "Burgeria_Chicken_Fillet_Cooked",
+      "price": 80,
+      "row": 2,
+      "col": 0,
+      "requires": [
+        "butcher"
+      ],
+      "keywords": [
+        "Chicken",
+        "Nugget"
+      ]
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce Licence",
+      "description": "Berry sauce, spices and sweet tree sap.",
+      "icon": "Ingredient_Spices",
+      "price": 50,
+      "row": 2,
+      "col": 1,
+      "requires": [
+        "salad"
+      ],
+      "keywords": [
+        "Ketchup",
+        "Mustard",
+        "BBQ_Sauce",
+        "Mayo"
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery Licence",
+      "description": "Wheat, rice and popcorn extras.",
+      "icon": "Plant_Crop_Wheat_Item",
+      "price": 60,
+      "row": 2,
+      "col": 2,
+      "requires": [
+        "dairy"
+      ],
+      "keywords": [
+        "Bread",
+        "Bun",
+        "Dough",
+        "Flour"
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden Licence",
+      "description": "Turnip, cauliflower and aubergine.",
+      "icon": "Plant_Crop_Aubergine_Item",
+      "price": 200,
+      "row": 2,
+      "col": 3,
+      "requires": [
+        "salad"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fishmonger Licence",
+      "description": "Grilled fish burgers.",
+      "icon": "Food_Fish_Grilled",
+      "price": 120,
+      "row": 3,
+      "col": 0,
+      "requires": [
+        "poultry"
+      ],
+      "keywords": [
+        "Fish"
+      ]
+    },
+    {
+      "id": "orchard",
+      "name": "Orchard Licence",
+      "description": "Apple slices for sweet burgers.",
+      "icon": "Plant_Fruit_Mango",
+      "price": 300,
+      "row": 3,
+      "col": 1,
+      "requires": [
+        "sauce"
+      ]
+    },
+    {
+      "id": "harvest",
+      "name": "Harvest Licence",
+      "description": "Pumpkin, chilli and cooked vegetables.",
+      "icon": "Plant_Crop_Pumpkin_Item",
+      "price": 500,
+      "row": 3,
+      "col": 3,
+      "requires": [
+        "garden"
+      ]
+    },
+    {
+      "id": "grill",
+      "name": "Grillmaster Licence",
+      "description": "Kebab meat: the best main there is.",
+      "icon": "Food_Kebab_Meat",
+      "price": 1000,
+      "row": 4,
+      "col": 0,
+      "requires": [
+        "fish"
+      ]
+    }
+  ]
+}

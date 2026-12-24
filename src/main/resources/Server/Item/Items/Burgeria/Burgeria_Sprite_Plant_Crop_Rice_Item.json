@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Plant_Crop_Rice_Item.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Plant_Crop_Rice_Item.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Plant_Crop_Rice_Item.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Plant_Crop_Rice_Item.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#33302d",
+    "TextureComputedColor": "#33302d"
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "employees": [
+  {
+   "id": "Burgeria_Employee_01",
+   "name": "Stijn",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_02",
+   "name": "Anna",
+   "gender": "female"
+  },
+  {
+   "id": "Burgeria_Employee_03",
+   "name": "Theo",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_04",
+   "name": "Lucia",
+   "gender": "female"
+  },
+  {
+   "id": "Burgeria_Employee_09",
+   "name": "Niels",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_11",
+   "name": "Oscar",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_14",
+   "name": "Fenna",
+   "gender": "female"
+  },
+  {
+   "id": "Burgeria_Employee_15",
+   "name": "Jasper",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_18",
+   "name": "Olivia",
+   "gender": "female"
+  },
+  {
+   "id": "Burgeria_Employee_20",
+   "name": "Elin",
+   "gender": "female"
+  },
+  {
+   "id": "Burgeria_Employee_23",
+   "name": "Ravi",
+   "gender": "male"
+  },
+  {
+   "id": "Burgeria_Employee_24",
+   "name": "Lisa",
+   "gender": "female"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Beetroot.name",
+    "Description": "burgeria.items.Burgeria_Beetroot.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Beetroot.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Beetroot.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.219
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Beetroot.png"
+}

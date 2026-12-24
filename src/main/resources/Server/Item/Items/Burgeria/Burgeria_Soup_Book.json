@@ -1,0 +1,57 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Soup_Book.name",
+    "Description": "burgeria.items.Burgeria_Soup_Book.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Soup_Book.png",
+  "Quality": "Uncommon",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 1,
+  "Model": "Items/Weapons/Spellbook/Book.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Soup_Book.png",
+  "PlayerAnimationsId": "Spellbook",
+  "Scale": 1.0,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Utility": {
+    "Usable": true
+  },
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Burgeria_Soup_Book_Use"
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Leather_Light",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Fibre",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Soup_Book",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Crafting"
+        ]
+      }
+    ]
+  }
+}

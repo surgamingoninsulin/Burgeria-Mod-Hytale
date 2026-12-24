@@ -1,0 +1,107 @@
+// 0.8.5 Manager PC "Hire Staff": six job candidates (portrait, stats, daily wage) and the staff you hired.
+// Ignore locks a spot for 7 in-game days, Hire for 4. Wages are paid from the bank at the end of every day.
+// Filled by dev.burgeria.ui.HireStaffPage (cards: Burgeria/StaffCard.ui, rows: Burgeria/StaffRow.ui).
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Hire Staff";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Notice {
+        Anchor: (Height: 36, Bottom: 4);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Label #CandTitle {
+        Text: "Job candidates";
+        Anchor: (Height: 22, Bottom: 4);
+        Style: @ColumnTitle;
+      }
+
+      Group #Cards1 {
+        LayoutMode: Left;
+        Anchor: (Height: 132, Bottom: 8);
+      }
+
+      Group #Cards2 {
+        LayoutMode: Left;
+        Anchor: (Height: 132, Bottom: 8);
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44, Bottom: 8);
+
+        $P.@TextButton #HireButton {
+          @Text = "Hire";
+          @Anchor = Anchor(Width: 160, Right: 10);
+        }
+
+        $P.@SecondaryTextButton #IgnoreButton {
+          @Text = "Ignore";
+          @Anchor = Anchor(Width: 160, Right: 10);
+        }
+
+        Label #Wages {
+          FlexWeight: 1;
+          Style: (FontSize: 14, TextColor: #1c3a8c, RenderBold: true, Wrap: true, VerticalAlignment: Center);
+        }
+      }
+
+      Group {
+        LayoutMode: Top;
+        FlexWeight: 1;
+        Background: #000000(0.07);
+        Padding: (Full: 8);
+
+        Label #StaffTitle {
+          Text: "Your staff";
+          Anchor: (Height: 22, Bottom: 4);
+          Style: @ColumnTitle;
+        }
+
+        Group #StaffList {
+          FlexWeight: 1;
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44, Top: 8);
+
+        $P.@TextButton #TrainButton {
+          @Text = "Train";
+          @Anchor = Anchor(Width: 150, Right: 10);
+        }
+
+        $P.@SecondaryTextButton #JobButton {
+          @Text = "Next job";
+          @Anchor = Anchor(Width: 150, Right: 10);
+        }
+
+        $P.@SecondaryTextButton #FireButton {
+          @Text = "Let go";
+          @Anchor = Anchor(Width: 150, Right: 10);
+        }
+
+        $P.@TextButton #PayButton {
+          @Text = "Pay wages owed";
+          @Anchor = Anchor(Width: 220);
+        }
+      }
+    }
+  }
+}

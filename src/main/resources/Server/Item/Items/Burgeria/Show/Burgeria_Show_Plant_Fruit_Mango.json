@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Fruit_Mango.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Mango_Magic.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Mango_Magic_Red.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.3002
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Fruit_Mango.png"
+}

@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sweet_Berry_Cheesecake.name",
+    "Description": "burgeria.items.Burgeria_Sweet_Berry_Cheesecake.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sweet_Berry_Cheesecake.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sweet_Berry_Cheesecake.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.3333
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sweet_Berry_Cheesecake.png"
+}

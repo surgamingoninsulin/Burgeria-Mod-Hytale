@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Wildmeat_Raw.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Wildmeat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Wildmeat_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.5591
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Wildmeat_Raw.png"
+}

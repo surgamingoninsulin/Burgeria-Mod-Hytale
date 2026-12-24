@@ -1,0 +1,37 @@
+// The order receipt, shown in the top-left corner while you stand near a counter with a customer at it.
+// Filled by dev.burgeria.ui.ReceiptHud: #Lines gets one Burgeria/ReceiptRow.ui per burger layer, top layer first.
+Group #Receipt {
+  Anchor: (Left: 16, Top: 90, Width: 270, Height: 620);
+  LayoutMode: Top;
+
+  Group #Head {
+    Anchor: (Height: 54);
+    LayoutMode: Top;
+    Background: #f4ecd6(0.96);
+    Padding: (Horizontal: 10, Top: 6);
+
+    Label #Title {
+      Anchor: (Height: 22);
+      Style: (FontSize: 16, TextColor: #5a2a1a, RenderBold: true, RenderUppercase: true);
+    }
+
+    Label #Customer {
+      Anchor: (Height: 20);
+      Style: (FontSize: 13, TextColor: #6b5a48);
+    }
+  }
+
+  Group #Lines {
+    LayoutMode: Top;
+  }
+
+  Group #Foot {
+    Anchor: (Height: 30);
+    Background: #f4ecd6(0.96);
+    Padding: (Horizontal: 10);
+
+    Label #Footer {
+      Style: (FontSize: 12, TextColor: #6b5a48, VerticalAlignment: Center);
+    }
+  }
+}

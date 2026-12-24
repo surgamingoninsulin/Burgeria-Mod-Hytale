@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Silver_Coin.name",
+    "Description": "burgeria.items.Burgeria_Silver_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Silver_Coin.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Silver_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Silver_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

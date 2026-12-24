@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bun_Top.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Bun_Top.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Bun_Top.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.8286
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bun_Top.png"
+}

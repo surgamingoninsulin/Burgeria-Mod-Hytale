@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Kebab_Meat.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Meat_Skewer.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Meat_Skewer_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.39
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Skewer_Meat.png"
+}

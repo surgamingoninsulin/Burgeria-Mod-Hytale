@@ -1,0 +1,28 @@
+{
+  "Input": [
+    {
+      "ItemId": "Plant_Crop_Rice_Item",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Plant_Seeds_Rice",
+    "Quantity": 2
+  },
+  "Output": [
+    {
+      "ItemId": "Plant_Seeds_Rice",
+      "Quantity": 2
+    }
+  ],
+  "BenchRequirement": [
+    {
+      "Type": "Crafting",
+      "Id": "Farmingbench",
+      "Categories": [
+        "Seeds"
+      ]
+    }
+  ],
+  "TimeSeconds": 1
+}

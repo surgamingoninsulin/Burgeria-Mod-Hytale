@@ -1,0 +1,15 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Mithril_Coin.name",
+    "Description": "burgeria.items.Burgeria_Mithril_Coin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Mithril_Coin.png",
+  "Quality": "Epic",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "MaxStack": 100,
+  "Model": "Items/Burgeria/Burgeria_Mithril_Coin.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Mithril_Coin.png",
+  "PlayerAnimationsId": "Item"
+}

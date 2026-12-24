@@ -1,0 +1,59 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Exterior_Wall.name",
+    "Description": "burgeria.items.Burgeria_Exterior_Wall.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Exterior_Wall.png",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 100,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Wood",
+    "Textures": [
+      {
+        "Up": "BlockTextures/Burgeria/Burgeria_Exterior_Wall_up.png",
+        "Down": "BlockTextures/Burgeria/Burgeria_Exterior_Wall_down.png",
+        "Sides": "BlockTextures/Burgeria/Burgeria_Exterior_Wall_sides.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Exterior_Wall"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#bb5746"
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ResourceTypeId": "Rubble",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Exterior_Wall",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Floors"
+        ]
+      }
+    ]
+  }
+}

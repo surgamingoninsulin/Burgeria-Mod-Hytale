@@ -1,0 +1,142 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Ejector.name",
+    "Description": "burgeria.items.Burgeria_Ejector.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Ejector.png",
+  "Categories": [
+    "Burgeria.Automation"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Ejector.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Ejector.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Ejector"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#554d4a",
+    "HitboxType": "Burgeria_Ejector_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {},
+        "KineticComponent": {
+          "TheoricalPower": 4,
+          "MaxSpeed": 256,
+          "OrbitechKineticConnection": "Wooden_Cogwheel_Small_Center",
+          "EntityData": {
+            "Ground_Cogwheel": {
+              "OffsetConfig": {
+                "Orientation": "Default",
+                "Value": 22.5
+              },
+              "BlockPlacement": {
+                "Orientation": "Ground",
+                "LocalYawRotation": "All"
+              },
+              "DisplayEntityData": {
+                "Position": {
+                  "X": 0.5,
+                  "Y": 0,
+                  "Z": 0.5
+                },
+                "Rotation": {
+                  "Pitch": 0,
+                  "Yaw": 0,
+                  "Roll": 0
+                },
+                "ModelAsset": "Burgeria_Machine_Cog",
+                "ModelScale": 1
+              },
+              "RotationOffsetConfig": {
+                "PlacementConfig": {
+                  "Orientation": "Vertical",
+                  "LocalYawRotation": "All"
+                },
+                "Value": 22.5
+              },
+              "RotationDirectionConfig": {
+                "RotateYaw": true,
+                "YawRotationSpeedFactor": 1
+              },
+              "RequiredSpeedDirection": 0,
+              "RequiresEnergy": false
+            }
+          }
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Ejector.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Ejector.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Ejector",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Automation"
+        ]
+      }
+    ]
+  }
+}

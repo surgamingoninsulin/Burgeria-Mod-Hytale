@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Roast_Chicken.name",
+    "Description": "burgeria.items.Burgeria_Roast_Chicken.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Roast_Chicken.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Roast_Chicken.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.7111
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Roast_Chicken.png"
+}

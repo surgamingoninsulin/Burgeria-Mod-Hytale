@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sauce_Dip.name",
+    "Description": "burgeria.items.Burgeria_Sauce_Dip.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sauce_Dip.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sauce_Dip.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sauce_Dip.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#9f7974",
+    "TextureComputedColor": "#9f7974"
+  }
+}

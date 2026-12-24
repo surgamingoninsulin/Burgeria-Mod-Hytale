@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Egg_Baked.name",
+    "Description": "burgeria.items.Burgeria_Egg_Baked.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Egg_Baked.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Egg_Baked.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.8286
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Egg_Baked.png"
+}

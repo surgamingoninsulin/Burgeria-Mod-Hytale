@@ -1,0 +1,258 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Order_Board.name",
+    "Description": "burgeria.items.Burgeria_Order_Board.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Order_Board.png",
+  "Categories": [
+    "Burgeria.Kitchen"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 16,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Order_Board.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Order_Board"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#3b2f2e",
+    "HitboxType": "Burgeria_Order_Board_Hitbox",
+    "BlockEntity": {
+      "Components": {
+        "Burgeria_Station": {}
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Burgeria_Station_Use"
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "P0000": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0000.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0000.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0001": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0001.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0001.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0010": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0010.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0010.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0011": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0011.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0011.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0100": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0100.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0100.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0101": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0101.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0101.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0110": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0110.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0110.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P0111": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P0111.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P0111.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1000": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1000.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1000.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1001": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1001.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1001.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1010": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1010.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1010.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1011": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1011.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1011.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1100": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1100.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1100.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1101": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1101.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1101.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1110": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1110.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1110.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        },
+        "P1111": {
+          "CustomModel": "Blocks/Burgeria/Burgeria_Order_Board_P1111.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Burgeria/Burgeria_Order_Board_P1111.png",
+              "Weight": 1
+            }
+          ],
+          "CustomModelScale": 1.0
+        }
+      }
+    }
+  },
+  "Model": "Items/Burgeria/Blocks/Burgeria_Order_Board.blockymodel",
+  "Texture": "Items/Burgeria/Blocks/Burgeria_Order_Board.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -16.2
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Order_Board",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Kitchen"
+        ]
+      }
+    ]
+  }
+}

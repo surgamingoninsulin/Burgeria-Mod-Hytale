@@ -1,0 +1,146 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Spatula.name",
+    "Description": "burgeria.items.Burgeria_Spatula.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Spatula.png",
+  "Quality": "Uncommon",
+  "Categories": [
+    "Burgeria.Tools"
+  ],
+  "MaxStack": 1,
+  "Model": "Items/Burgeria/Burgeria_Spatula.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Spatula.png",
+  "PlayerAnimationsId": "Torch",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      0,
+      180,
+      315
+    ],
+    "Translation": [
+      23.7,
+      -22.4
+    ]
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Utility": {
+    "Usable": true
+  },
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        {
+          "$Comment": "A real swing like Hytale's shovel (Shovel_Dig): a left-hand swing (the torch's SwingLeft), then a sweep in front of the player; a customer it hits gets a 0-damage hit (small knockback, impact sound) and the plugin sends them out of the line (Burgeria_Spatula_Shoo). No block breaking.",
+          "Type": "Simple",
+          "Effects": {
+            "ItemAnimationId": "SwingLeft",
+            "WorldSoundEventId": "SFX_Tool_T1_Swing"
+          },
+          "RunTime": 0.083,
+          "Next": {
+            "Type": "Selector",
+            "RunTime": 0.1,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 0.5,
+              "ExtendBottom": 0.5,
+              "StartDistance": 0.5,
+              "EndDistance": 3.0,
+              "Length": 30,
+              "RollOffset": 180,
+              "YawStartOffset": -15
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Burgeria_Spatula_Shoo"
+                },
+                {
+                  "Parent": "DamageEntityParent",
+                  "DamageCalculator": {
+                    "BaseDamage": {
+                      "Physical": 0
+                    }
+                  },
+                  "DamageEffects": {
+                    "Knockback": {
+                      "Type": "Angled",
+                      "Force": 0.8,
+                      "VelocityY": 3
+                    },
+                    "WorldSoundEventId": "SFX_Light_Melee_T1_Impact",
+                    "WorldParticles": [
+                      {
+                        "SystemId": "Impact_Blade_01"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "RunTime": 0.4
+            }
+          }
+        }
+      ]
+    },
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Burgeria_Spatula_Use"
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Spatula",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Tools"
+        ]
+      }
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Tool"
+    ]
+  },
+  "InteractionConfig": {
+    "Priorities": {
+      "Primary": {
+        "MainHand": -1,
+        "OffHand": 0
+      },
+      "Secondary": {
+        "MainHand": -1,
+        "OffHand": 0
+      }
+    }
+  }
+}

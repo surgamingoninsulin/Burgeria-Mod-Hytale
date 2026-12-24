@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Vegetable_Cooked.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Corn_Roasted.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Corn_Roasted.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.7468
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Roasted_Corn.png"
+}

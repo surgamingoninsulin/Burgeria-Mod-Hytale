@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Mushroom_Common_Lime.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Blocks/Foliage/Plants/Mushroom_Pear_Large.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Foliage/Plants/Mushroom_Pear_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.3724
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Mushroom_Common_Lime_Large.png"
+}

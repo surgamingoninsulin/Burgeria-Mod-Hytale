@@ -1,0 +1,219 @@
+{
+  "Biomes": [
+    {
+      "Biome": "Tile_Plains_Spawn",
+      "Order": 13,
+      "ConvertedPin": true,
+      "SeedIndex": 13,
+      "Blocks": [
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_StageFinal",
+          "SeedIndex": 0,
+          "Weight": 0.9
+        },
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_Stage2",
+          "SeedIndex": 1,
+          "Weight": 0.1
+        }
+      ],
+      "NoiseMask": {
+        "Noise": {
+          "Type": "MIN",
+          "Noise": [
+            "Burgeria_Wild_Beetroot"
+          ]
+        },
+        "Threshold": [
+          0,
+          0.2
+        ]
+      },
+      "HeightThreshold": {
+        "Type": "Basic",
+        "Positions": [
+          114,
+          115
+        ],
+        "Values": [
+          0,
+          1
+        ]
+      },
+      "Parent": "Match_Grass_Soils_And_Leaves_With_Sunny_And_Grass_Grass_Before_Full",
+      "Density": 0.8
+    },
+    {
+      "Biome": "Tile_Plains_Temple",
+      "Order": 17,
+      "ConvertedPin": true,
+      "SeedIndex": 17,
+      "Blocks": [
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_StageFinal",
+          "SeedIndex": 0,
+          "Weight": 0.9
+        },
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_Stage2",
+          "SeedIndex": 1,
+          "Weight": 0.1
+        }
+      ],
+      "NoiseMask": {
+        "Noise": {
+          "Type": "MIN",
+          "Noise": [
+            "Burgeria_Wild_Beetroot"
+          ]
+        },
+        "Threshold": [
+          0,
+          0.2
+        ]
+      },
+      "HeightThreshold": {
+        "Type": "Basic",
+        "Positions": [
+          114,
+          115
+        ],
+        "Values": [
+          0,
+          1
+        ]
+      },
+      "Parent": "Match_Grass_Soils_And_Leaves_With_Sunny_And_Grass_Grass_Before_Full",
+      "Density": 0.8
+    },
+    {
+      "Biome": "Tile_Plains_Smooth",
+      "Order": 19,
+      "ConvertedPin": true,
+      "SeedIndex": 19,
+      "Blocks": [
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_StageFinal",
+          "SeedIndex": 0,
+          "Weight": 0.9
+        },
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_Stage2",
+          "SeedIndex": 1,
+          "Weight": 0.1
+        }
+      ],
+      "NoiseMask": {
+        "Noise": {
+          "Type": "MIN",
+          "Noise": [
+            "Burgeria_Wild_Beetroot"
+          ]
+        },
+        "Threshold": [
+          0,
+          0.2
+        ]
+      },
+      "HeightThreshold": {
+        "Type": "Basic",
+        "Positions": [
+          114,
+          115
+        ],
+        "Values": [
+          0,
+          1
+        ]
+      },
+      "Parent": "Match_Grass_Soils_And_Leaves_With_Sunny_And_Grass_Grass_Before_Full",
+      "Density": 0.8
+    },
+    {
+      "Biome": "Tile_Plains_Tallgrass",
+      "Order": 21,
+      "ConvertedPin": true,
+      "SeedIndex": 21,
+      "Blocks": [
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_StageFinal",
+          "SeedIndex": 0,
+          "Weight": 0.9
+        },
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_Stage2",
+          "SeedIndex": 1,
+          "Weight": 0.1
+        }
+      ],
+      "NoiseMask": {
+        "Noise": {
+          "Type": "MIN",
+          "Noise": [
+            "Burgeria_Wild_Beetroot"
+          ]
+        },
+        "Threshold": [
+          0,
+          0.2
+        ]
+      },
+      "HeightThreshold": {
+        "Type": "Basic",
+        "Positions": [
+          114,
+          115
+        ],
+        "Values": [
+          0,
+          1
+        ]
+      },
+      "Parent": "Match_Grass_Soils_And_Leaves_With_Sunny_And_Grass_Grass_Before_Full",
+      "Density": 0.8
+    },
+    {
+      "Biome": "Custom_River_Plains_Tallsgrass",
+      "Order": 19,
+      "ConvertedPin": true,
+      "SeedIndex": 19,
+      "Blocks": [
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_StageFinal",
+          "SeedIndex": 0,
+          "Weight": 0.9
+        },
+        {
+          "Block": "*Burgeria_Crop_Beetroot_State_Definitions_Stage2",
+          "SeedIndex": 1,
+          "Weight": 0.1
+        }
+      ],
+      "NoiseMask": {
+        "Noise": {
+          "Type": "MIN",
+          "Noise": [
+            "Burgeria_Wild_Beetroot"
+          ]
+        },
+        "Threshold": [
+          0,
+          0.2
+        ]
+      },
+      "HeightThreshold": {
+        "Type": "Basic",
+        "Positions": [
+          114,
+          115
+        ],
+        "Values": [
+          0,
+          1
+        ]
+      },
+      "Parent": "Match_Grass_Soils_And_Leaves_With_Sunny_And_Grass_Grass_Before_Full",
+      "Density": 0.8
+    }
+  ]
+}

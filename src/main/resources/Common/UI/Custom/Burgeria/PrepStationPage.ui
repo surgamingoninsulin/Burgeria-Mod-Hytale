@@ -1,0 +1,113 @@
+// Burger Prep Station page. Opened by using a prep station with an empty hand.
+// Filled by dev.burgeria.ui.PrepStationPage; lists get one Burgeria/IngredientRow.ui per entry.
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Burger Prep Station";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Notice {
+        Anchor: (Height: 40, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        // ---- the burger on the station ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 330);
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label #StackTitle {
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Group #StackList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 44, Top: 6);
+
+            $P.@SecondaryTextButton #UndoButton {
+              @Text = "Undo layer";
+              @Anchor = Anchor(Right: 6);
+            }
+
+            $P.@SecondaryTextButton #ClearButton {
+              @Text = "Clear";
+            }
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- the customer's order ----
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label #OrderTitle {
+            Anchor: (Height: 48, Bottom: 4);
+            Style: (FontSize: 14, TextColor: #2b2b2b, RenderBold: true, Wrap: true, VerticalAlignment: Center);
+          }
+
+          Group #OrderList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Label {
+            Text: "Done? Right-click the station with the Spatula to pick the burger up, then Use (E) the counter.";
+            Anchor: (Height: 44, Top: 6);
+            Style: (FontSize: 13, TextColor: #5a5040, Wrap: true, VerticalAlignment: Center);
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- your ingredients ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 330);
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label {
+            Text: "Your ingredients - click to stack";
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Group #StockList {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+        }
+      }
+    }
+  }
+}

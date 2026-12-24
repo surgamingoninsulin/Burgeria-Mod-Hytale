@@ -1,0 +1,92 @@
+// Burgeria admin page (/burgeriaadmin). Filled by dev.burgeria.ui.AdminPage:
+// #Fields gets one Burgeria/SettingRow.ui per setting, #Players one Burgeria/PlayerRow.ui per online player.
+$C = "../Common.ui";
+$P = "Pc.ui";
+
+@ColumnTitle = LabelStyle(FontSize: 14, RenderUppercase: true, TextColor: #5a5040, RenderBold: true);
+
+$P.@Desktop {
+  $P.@Window {
+
+    #Title {
+      $P.@WinTitle {
+        @Text = "Burgeria - Admin";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #Notice {
+        Anchor: (Height: 40, Bottom: 6);
+        Style: (FontSize: 14, TextColor: #b8460e, Wrap: true, VerticalAlignment: Center);
+      }
+
+      Group {
+        LayoutMode: Left;
+        FlexWeight: 1;
+
+        // ---- settings ----
+        Group {
+          LayoutMode: Top;
+          FlexWeight: 1;
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label {
+            Text: "Shop settings (all counters)";
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Group #Fields {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Height: 50, Top: 8);
+
+            $P.@TextButton #SaveButton {
+              @Text = "Save settings";
+              @Anchor = Anchor(Right: 8);
+            }
+
+            $P.@SecondaryTextButton #ReloadButton {
+              @Text = "Reload data files";
+            }
+          }
+        }
+
+        Group { Anchor: (Width: 12); }
+
+        // ---- admins ----
+        Group {
+          LayoutMode: Top;
+          Anchor: (Width: 340);
+          Background: #000000(0.07);
+          Padding: (Full: 8);
+
+          Label {
+            Text: "Burgeria admins";
+            Anchor: (Height: 22, Bottom: 4);
+            Style: @ColumnTitle;
+          }
+
+          Label #PlayersHelp {
+            Anchor: (Height: 54, Bottom: 6);
+            Style: (FontSize: 13, TextColor: #5a5040, Wrap: true);
+          }
+
+          Group #Players {
+            FlexWeight: 1;
+            LayoutMode: TopScrolling;
+            ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          }
+        }
+      }
+    }
+  }
+}

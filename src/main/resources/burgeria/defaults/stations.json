@@ -1,0 +1,2067 @@
+{
+  "//": [
+    "Burgeria work stations. Edit the copy in the server's Burgeria data folder, then Reload in /burgeriaadmin.",
+    "cutting: put 'input' on a Cutting Table, Use with a Kitchen Knife 'chops' times -> 'output' goes to your inventory.",
+    "prepMaxLayers: tallest burger a prep station holds. serveRange: blocks from the prep station to a counter. kitchenRange: a counter opens only with a Prep Station, Cutting Table and Kitchen Stove within this many blocks.",
+    "layerHeightScale: how far apart stacked items are, times their model height. Below 1 they overlap a little, so they never look like they float (item drops are drawn slightly smaller than their model data). Default 1.0: layers touch exactly (a tiny invisible gap keeps faces from z-fighting).",
+    "grill: put 'input' on a Grill Pan standing on a heat source; after 'seconds' it turns into 'output'.",
+    "heatSources: block ids that always heat what stands on them. A vanilla Campfire also works while it burns (grillNeedsLitFire false = even when out).",
+    "pot: put all 'input' items in a Cooking Pot on a heat source (any order; 'a|b' = either). After 'seconds' it holds 'qty' servings of 'output'; Use with a 'bowl' to fill one.",
+    "panMaxStack / boardMaxStack: how many of ONE food the Grill Pan / Cutting Board takes (the whole stack in your hand). potSlots: how many things fit in a pot."
+  ],
+  "chops": 3,
+  "panMaxStack": 100,
+  "boardMaxStack": 100,
+  "grillNeedsLitFire": true,
+  "prepMaxLayers": 14,
+  "serveRange": 8,
+  "kitchenRange": 12,
+  "layerHeightScale": 1.0,
+  "stoveDamage": 5,
+  "cutting": [
+    {
+      "input": "Food_Bread",
+      "output": [
+        {
+          "item": "Burgeria_Bun_Bottom",
+          "qty": 1
+        },
+        {
+          "item": "Burgeria_Bun_Top",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Food_Beef_Raw",
+      "output": [
+        {
+          "item": "Burgeria_Patty_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Chicken_Raw",
+      "output": [
+        {
+          "item": "Burgeria_Chicken_Fillet_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Raw",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Lettuce_Item",
+      "output": [
+        {
+          "item": "Burgeria_Lettuce_Leaf",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Tomato_Item",
+      "output": [
+        {
+          "item": "Burgeria_Tomato_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Onion_Item",
+      "output": [
+        {
+          "item": "Burgeria_Onion_Rings",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Carrot_Item",
+      "output": [
+        {
+          "item": "Burgeria_Carrot_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Potato_Item",
+      "output": [
+        {
+          "item": "Burgeria_Potato_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Turnip_Item",
+      "output": [
+        {
+          "item": "Burgeria_Turnip_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Cauliflower_Item",
+      "output": [
+        {
+          "item": "Burgeria_Cauliflower_Florets",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Aubergine_Item",
+      "output": [
+        {
+          "item": "Burgeria_Aubergine_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Pumpkin_Item",
+      "output": [
+        {
+          "item": "Burgeria_Pumpkin_Slices",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Chilli_Item",
+      "output": [
+        {
+          "item": "Burgeria_Chilli_Rings",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Cheese",
+      "output": [
+        {
+          "item": "Burgeria_Cheese_Slice",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Plant_Fruit_Apple",
+      "output": [
+        {
+          "item": "Burgeria_Apple_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Plant_Fruit_Mango",
+      "output": [
+        {
+          "item": "Burgeria_Mango_Slices",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Wildmeat_Raw",
+      "output": [
+        {
+          "item": "Burgeria_Patty_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Pork_Raw",
+      "output": [
+        {
+          "item": "Burgeria_Patty_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Raw_Uncommon",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Raw",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Raw_Rare",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Raw",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Raw_Epic",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Raw",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Raw_Legendary",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Raw",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Beetroot",
+      "output": [
+        {
+          "item": "Burgeria_Beetroot_Slices",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Cabbage",
+      "output": [
+        {
+          "item": "Burgeria_Cabbage_Leaf",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Common_Brown",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Common_Blue",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Common_Lime",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Common_Lime_Large",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Cap_Brown",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Cap_White",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Cap_Red",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Cap_Green",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Flatcap_Blue",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Flatcap_Green",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Plant_Crop_Mushroom_Shelve_Brown",
+      "output": [
+        {
+          "item": "Burgeria_Mushroom_Slice",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Chicken_Fried",
+      "output": [
+        {
+          "item": "Burgeria_Nuggets",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Chicken_Fillet_Cooked",
+      "output": [
+        {
+          "item": "Burgeria_Chicken_Fillet_Cooked",
+          "qty": 2
+        },
+        {
+          "item": "Ingredient_Bone_Fragment",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Food_Fish_Grilled",
+      "output": [
+        {
+          "item": "Burgeria_Fish_Fillet_Cooked",
+          "qty": 2
+        },
+        {
+          "item": "Ingredient_Bone_Fragment",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Food_Wildmeat_Cooked",
+      "output": [
+        {
+          "item": "Burgeria_Cooked_Mutton_Chops",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Cooked_Tropical_Fish",
+      "output": [
+        {
+          "item": "Burgeria_Cooked_Tropical_Fish_Slice",
+          "qty": 2
+        },
+        {
+          "item": "Ingredient_Bone_Fragment",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Ingredient_Spices",
+      "output": [
+        {
+          "item": "Ingredient_Spices",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Sweet_Berry_Cheesecake",
+      "output": [
+        {
+          "item": "Burgeria_Sweet_Berry_Cheesecake_Slice",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Ingredient_Dough",
+      "output": [
+        {
+          "item": "Burgeria_Raw_Pasta",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Bun_Top",
+      "output": [
+        {
+          "item": "Burgeria_Bun_Bottom",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Cheese_Pizza",
+      "output": [
+        {
+          "item": "Burgeria_Cheese_Pizza_Slice",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Meat_Pizza",
+      "output": [
+        {
+          "item": "Burgeria_Meat_Pizza_Slice",
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "input": "Burgeria_Tamagoyaki",
+      "output": [
+        {
+          "item": "Burgeria_Tamagoyaki_Slice",
+          "qty": 3
+        }
+      ]
+    }
+  ],
+  "grill": [
+    {
+      "input": "Burgeria_Patty_Raw",
+      "output": "Burgeria_Patty_Cooked",
+      "seconds": 12
+    },
+    {
+      "input": "Burgeria_Chicken_Fillet_Raw",
+      "output": "Burgeria_Chicken_Fillet_Cooked",
+      "seconds": 12
+    },
+    {
+      "input": "Burgeria_Fish_Fillet_Raw",
+      "output": "Burgeria_Fish_Fillet_Cooked",
+      "seconds": 9
+    },
+    {
+      "input": "Burgeria_Onion_Rings",
+      "output": "Burgeria_Onions_Grilled",
+      "seconds": 6
+    },
+    {
+      "input": "Burgeria_Aubergine_Slices",
+      "output": "Burgeria_Aubergine_Grilled",
+      "seconds": 7
+    },
+    {
+      "input": "Food_Wildmeat_Raw",
+      "output": "Food_Wildmeat_Cooked",
+      "seconds": 12
+    },
+    {
+      "input": "Food_Egg",
+      "output": "Burgeria_Egg_Baked",
+      "seconds": 6
+    },
+    {
+      "input": "Food_Fish_Raw",
+      "output": "Burgeria_Cooked_Tropical_Fish",
+      "seconds": 10
+    },
+    {
+      "input": "Burgeria_Tropical_Fish_Slice",
+      "output": "Burgeria_Cooked_Tropical_Fish_Slice",
+      "seconds": 10
+    },
+    {
+      "input": "Ingredient_Dough",
+      "output": "Food_Bread",
+      "seconds": 5
+    },
+    {
+      "input": "Burgeria_Bacon",
+      "output": "Burgeria_Cooked_Bacon",
+      "seconds": 10
+    },
+    {
+      "input": "Burgeria_Mutton_Chops",
+      "output": "Burgeria_Cooked_Mutton_Chops",
+      "seconds": 10
+    },
+    {
+      "input": "Burgeria_Bread_Slice",
+      "output": "Burgeria_Toasted_Bread_Slice",
+      "seconds": 10
+    }
+  ],
+  "heatSources": [
+    "Burgeria_Stove",
+    "Burgeria_Campfire"
+  ],
+  "potSlots": 6,
+  "bowl": "Burgeria_Bowl",
+  "pot": [
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Plant_Crop_Onion_Item|Burgeria_Onion_Rings"
+      ],
+      "output": "Burgeria_Tomato_Soup",
+      "qty": 2,
+      "seconds": 15
+    },
+    {
+      "input": [
+        "Plant_Crop_Carrot_Item|Burgeria_Carrot_Slices",
+        "Plant_Crop_Potato_Item|Burgeria_Potato_Slices",
+        "Plant_Crop_Onion_Item|Burgeria_Onion_Rings"
+      ],
+      "output": "Burgeria_Vegetable_Soup",
+      "qty": 2,
+      "seconds": 15
+    },
+    {
+      "input": [
+        "Food_Beef_Raw|Burgeria_Patty_Raw|Food_Wildmeat_Raw|Food_Pork_Raw",
+        "Plant_Crop_Potato_Item|Burgeria_Potato_Slices",
+        "Plant_Crop_Carrot_Item|Burgeria_Carrot_Slices"
+      ],
+      "output": "Burgeria_Beef_Stew",
+      "qty": 2,
+      "seconds": 20
+    },
+    {
+      "input": [
+        "Food_Chicken_Raw|Burgeria_Chicken_Fillet_Raw",
+        "Plant_Crop_Carrot_Item|Burgeria_Carrot_Slices",
+        "Plant_Crop_Onion_Item|Burgeria_Onion_Rings"
+      ],
+      "output": "Burgeria_Chicken_Soup",
+      "qty": 2,
+      "seconds": 18
+    },
+    {
+      "input": [
+        "Food_Fish_Raw|Burgeria_Fish_Fillet_Raw",
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Plant_Crop_Onion_Item|Burgeria_Onion_Rings"
+      ],
+      "output": "Burgeria_Fish_Stew",
+      "qty": 2,
+      "seconds": 18
+    },
+    {
+      "input": [
+        "Plant_Crop_Pumpkin_Item|Burgeria_Pumpkin_Slices",
+        "Plant_Crop_Onion_Item|Burgeria_Onion_Rings"
+      ],
+      "output": "Burgeria_Pumpkin_Soup",
+      "qty": 2,
+      "seconds": 15
+    },
+    {
+      "input": [
+        "Plant_Crop_Mushroom_Common_Brown",
+        "Plant_Crop_Onion_Item",
+        "Plant_Crop_Tomato_Item"
+      ],
+      "output": "Burgeria_Stuffed_Portobello_Cap",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Apple",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Apple_Cider",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Fish_Raw",
+        "Plant_Crop_Potato_Item",
+        "Food_Egg",
+        "Plant_Crop_Tomato_Item"
+      ],
+      "output": "Burgeria_Baked_Cod_Stew",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Lettuce_Item",
+        "Food_Pork_Raw|Burgeria_Tropical_Fish_Slice|Food_Chicken_Raw|Burgeria_Chicken_Fillet_Raw|Food_Beef_Raw|Burgeria_Patty_Raw|Food_Wildmeat_Raw|Food_Egg|Plant_Crop_Carrot_Item|Plant_Crop_Potato_Item|Plant_Crop_Turnip_Item"
+      ],
+      "output": "Burgeria_Cabbage_Rolls",
+      "qty": 1,
+      "seconds": 10,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Rice_Item"
+      ],
+      "output": "Burgeria_Cooked_Rice",
+      "qty": 1,
+      "seconds": 10,
+      "container": ""
+    },
+    {
+      "input": [
+        "Ingredient_Dough",
+        "Plant_Crop_Lettuce_Item",
+        "Plant_Crop_Onion_Item",
+        "Food_Chicken_Raw|Food_Pork_Raw|Food_Beef_Raw|Plant_Crop_Mushroom_Common_Brown"
+      ],
+      "output": "Burgeria_Dumplings",
+      "qty": 2,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Rice_Item",
+        "Food_Egg",
+        "Plant_Crop_Carrot_Item",
+        "Plant_Crop_Onion_Item"
+      ],
+      "output": "Burgeria_Fried_Rice",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Fruit_Pinkberry",
+        "Food_Cheese",
+        "Food_Egg",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Glow_Berry_Custard",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Mushroom_Common_Brown",
+        "Plant_Crop_Mushroom_Cap_Red",
+        "Plant_Crop_Rice_Item",
+        "Plant_Crop_Carrot_Item|Plant_Crop_Potato_Item"
+      ],
+      "output": "Burgeria_Mushroom_Rice",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item",
+        "Plant_Crop_Onion_Item",
+        "Plant_Crop_Turnip_Item",
+        "Plant_Crop_Carrot_Item"
+      ],
+      "output": "Burgeria_Ratatouille",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Rice_Item",
+        "Plant_Crop_Onion_Item",
+        "Plant_Crop_Mushroom_Common_Brown",
+        "Plant_Crop_Potato_Item",
+        "Plant_Fruit_Berries_Red",
+        "Plant_Crop_Carrot_Item"
+      ],
+      "output": "Burgeria_Stuffed_Pumpkin",
+      "qty": 1,
+      "seconds": 30,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item",
+        "Plant_Crop_Tomato_Item"
+      ],
+      "output": "Burgeria_Tomato_Sauce",
+      "qty": 1,
+      "seconds": 10,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Food_Egg",
+        "Food_Egg",
+        "Plant_Crop_Onion_Item"
+      ],
+      "output": "Burgeria_Egg_Soup",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Food_Egg",
+        "Burgeria_Patty_Raw",
+        "Food_Bread"
+      ],
+      "output": "Burgeria_Scotch_Eggs",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Apple",
+        "Plant_Fruit_Apple",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Apple_Sauce_Mason_Jar",
+      "qty": 1,
+      "seconds": 30,
+      "container": ""
+    },
+    {
+      "input": [
+        "Burgeria_Raw_Pasta",
+        "Food_Cheese",
+        "Food_Cheese"
+      ],
+      "output": "Burgeria_Cheese_Pasta",
+      "qty": 1,
+      "seconds": 20,
+      "container": "Burgeria_Bowl"
+    },
+    {
+      "input": [
+        "Plant_Fruit_Pinkberry",
+        "Plant_Fruit_Pinkberry",
+        "Plant_Fruit_Pinkberry",
+        "Plant_Fruit_Pinkberry",
+        "Plant_Fruit_Pinkberry",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Glow_Berry_Mason_Jar",
+      "qty": 1,
+      "seconds": 30,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Fruit_Berries_Red",
+        "Plant_Fruit_Berries_Red",
+        "Plant_Fruit_Berries_Red",
+        "Plant_Fruit_Berries_Red",
+        "Plant_Fruit_Berries_Red",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Sweet_Berry_Mason_Jar",
+      "qty": 1,
+      "seconds": 30,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Plant_Fruit_Pinkberry",
+        "Plant_Fruit_Pinkberry"
+      ],
+      "output": "Burgeria_Avgolemono",
+      "qty": 1,
+      "seconds": 20,
+      "container": "Burgeria_Bowl"
+    },
+    {
+      "input": [
+        "Food_Cheese",
+        "Food_Cheese",
+        "Food_Cheese"
+      ],
+      "output": "Burgeria_Bowl_Of_Cream",
+      "qty": 1,
+      "seconds": 20,
+      "container": "Burgeria_Bowl"
+    },
+    {
+      "input": [
+        "Plant_Fruit_Apple",
+        "Ingredient_Spices",
+        "Ingredient_Spices",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Candy_Apple",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Fish_Raw",
+        "Food_Fish_Raw",
+        "Food_Fish_Raw",
+        "Plant_Crop_Lettuce_Item"
+      ],
+      "output": "Burgeria_Dried_Fish",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Fish_Raw",
+        "Food_Fish_Raw",
+        "Plant_Crop_Wheat_Item",
+        "Plant_Crop_Wheat_Item",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Imitation_Crab",
+      "qty": 4,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Plant_Crop_Rice_Item",
+        "Food_Pork_Raw"
+      ],
+      "output": "Burgeria_Pork_Rice_Ball",
+      "qty": 1,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Food_Egg",
+        "Food_Egg",
+        "Food_Cheese",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Tamagoyaki",
+      "qty": 2,
+      "seconds": 20,
+      "container": ""
+    },
+    {
+      "input": [
+        "Food_Fish_Raw",
+        "Plant_Crop_Tomato_Item",
+        "Plant_Crop_Lettuce_Item",
+        "Burgeria_Bowl_Of_Cream"
+      ],
+      "output": "Burgeria_Tuscan_Salmon",
+      "qty": 1,
+      "seconds": 20,
+      "container": "Burgeria_Bowl"
+    }
+  ],
+  "fryer": [
+    {
+      "input": "Burgeria_Potato_Slices",
+      "output": "Burgeria_Fries",
+      "seconds": 6
+    },
+    {
+      "input": "Burgeria_Onion_Rings",
+      "output": "Burgeria_Onion_Rings_Fried",
+      "seconds": 5
+    },
+    {
+      "input": "Burgeria_Chicken_Fillet_Raw",
+      "output": "Burgeria_Chicken_Fried",
+      "seconds": 10
+    },
+    {
+      "input": "Burgeria_Fish_Fillet_Raw",
+      "output": "Burgeria_Fish_Fillet_Cooked",
+      "seconds": 7
+    }
+  ],
+  "assembly": {
+    "//": "What a Burgeria Magic Arm stacks on a prep station (bottom first) from its pickup chest, and what it packs into its output chest.",
+    "layers": [
+      "Burgeria_Bun_Bottom",
+      "Burgeria_Patty_Cooked",
+      "Burgeria_Tomato_Slice",
+      "Burgeria_Lettuce_Leaf",
+      "Burgeria_Onion_Rings",
+      "Burgeria_Bun_Top"
+    ],
+    "output": "Burgeria_Burger"
+  },
+  "overcook": {
+    "//": "Food left on the Grill Pan, in the Deep Fryer or in the Cooking Pot after it is done: overcooked after overcookSeconds (sells, but customers who don't like it well done write a bad review and give no reputation), Burnt Food after burnSeconds more. 0 = off. wellDoneChance: share of customers who like it well done.",
+    "overcookSeconds": 20,
+    "burnSeconds": 20,
+    "wellDoneChance": 0.2,
+    "burnt": "Burgeria_Burnt_Food"
+  },
+  "sauces": [
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Ingredient_Salt"
+      ],
+      "output": "Burgeria_Ketchup",
+      "qty": 4,
+      "seconds": 8,
+      "heat": true
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Ingredient_Tree_Sap"
+      ],
+      "output": "Burgeria_Mayo",
+      "qty": 4,
+      "seconds": 6
+    },
+    {
+      "input": [
+        "Ingredient_Spices",
+        "Ingredient_Spices",
+        "Ingredient_Salt"
+      ],
+      "output": "Burgeria_Mustard",
+      "qty": 4,
+      "seconds": 6
+    },
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Ingredient_Spices",
+        "Ingredient_Tree_Sap"
+      ],
+      "output": "Burgeria_BBQ_Sauce",
+      "qty": 4,
+      "seconds": 10,
+      "heat": "super"
+    }
+  ],
+  "mixer": [
+    {
+      "input": [
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Plant_Crop_Tomato_Item|Burgeria_Tomato_Slice",
+        "Ingredient_Salt"
+      ],
+      "output": "Burgeria_Ketchup",
+      "qty": 4,
+      "seconds": 8
+    },
+    {
+      "input": [
+        "Food_Egg",
+        "Ingredient_Tree_Sap"
+      ],
+      "output": "Burgeria_Mayo",
+      "qty": 4,
+      "seconds": 6
+    },
+    {
+      "input": [
+        "Ingredient_Spices",
+        "Ingredient_Spices",
+        "Ingredient_Salt"
+      ],
+      "output": "Burgeria_Mustard",
+      "qty": 4,
+      "seconds": 6
+    },
+    {
+      "input": [
+        "Burgeria_Bowl_Of_Cream",
+        "Burgeria_Bowl_Of_Cream"
+      ],
+      "output": "Burgeria_Butter",
+      "qty": 1,
+      "seconds": 10
+    },
+    {
+      "input": [
+        "Burgeria_Butter",
+        "Food_Egg",
+        "Ingredient_Spices"
+      ],
+      "output": "Burgeria_Mayonnaise_Bottle",
+      "qty": 2,
+      "seconds": 10
+    }
+  ],
+  "layerHeights": {
+    "Burgeria_Egg_Baked_Flat": 0.0343,
+    "Burgeria_Overcooked_Egg_Baked_Flat": 0.0343,
+    "Burgeria_Bun_Bottom": 0.125,
+    "Burgeria_Burger": 0.2,
+    "Burgeria_Burger_To_Serve": 0.2,
+    "Burgeria_Burger_Build": 0.2,
+    "Burgeria_Bun_Top": 0.2,
+    "Burgeria_Patty_Raw": 0.1,
+    "Burgeria_Patty_Cooked": 0.1,
+    "Burgeria_Chicken_Fillet_Raw": 0.0735,
+    "Burgeria_Chicken_Fillet_Cooked": 0.0735,
+    "Burgeria_Fish_Fillet_Raw": 0.0588,
+    "Burgeria_Fish_Fillet_Cooked": 0.0588,
+    "Burgeria_Lettuce_Leaf": 0.0444,
+    "Burgeria_Tomato_Slice": 0.0714,
+    "Burgeria_Mushroom_Slice": 0.046,
+    "Burgeria_Onion_Rings": 0.0667,
+    "Burgeria_Onions_Grilled": 0.0667,
+    "Burgeria_Carrot_Slices": 0.1241,
+    "Burgeria_Potato_Slices": 0.12,
+    "Burgeria_Fries": 0.15,
+    "Burgeria_Onion_Rings_Fried": 0.0867,
+    "Burgeria_Chicken_Fried": 0.1367,
+    "Burgeria_Turnip_Slices": 0.0563,
+    "Burgeria_Cauliflower_Florets": 0.1923,
+    "Burgeria_Aubergine_Slices": 0.0563,
+    "Burgeria_Aubergine_Grilled": 0.0563,
+    "Burgeria_Pumpkin_Slices": 0.0969,
+    "Burgeria_Chilli_Rings": 0.0571,
+    "Burgeria_Cheese_Slice": 0.0625,
+    "Burgeria_Apple_Slices": 0.1357,
+    "Burgeria_Mango_Slices": 0.1233,
+    "Burgeria_Tomato_Soup": 0.2,
+    "Burgeria_Vegetable_Soup": 0.2,
+    "Burgeria_Beef_Stew": 0.2,
+    "Burgeria_Chicken_Soup": 0.2,
+    "Burgeria_Fish_Stew": 0.2,
+    "Burgeria_Pumpkin_Soup": 0.2,
+    "Burgeria_Pot_Soup": 0.0938,
+    "Burgeria_Pot_Soup_Tomato_Soup": 0.0938,
+    "Burgeria_Pot_Soup_Vegetable_Soup": 0.0938,
+    "Burgeria_Pot_Soup_Beef_Stew": 0.0938,
+    "Burgeria_Pot_Soup_Chicken_Soup": 0.0938,
+    "Burgeria_Pot_Soup_Fish_Stew": 0.0938,
+    "Burgeria_Pot_Soup_Pumpkin_Soup": 0.0938,
+    "Burgeria_Warmer_Lid": 0.1844,
+    "Burgeria_Pot_Spoon": 1.3926,
+    "Burgeria_Fryer_Basket": 0.7875,
+    "Burgeria_Fryer_Basket_R0": 0.7875,
+    "Burgeria_Fryer_Basket_R1": 0.7875,
+    "Burgeria_Fryer_Basket_R2": 0.7875,
+    "Burgeria_Fryer_Basket_R3": 0.7875,
+    "Burgeria_Mechanical_Arm_Head": 0.9318,
+    "Burgeria_Deployer_Head": 1.64,
+    "Burgeria_Mechanical_Arm_Boom": 1.1875,
+    "Burgeria_Sign_Closed": 0.8156,
+    "Burgeria_Sign_Open": 0.8156,
+    "Burgeria_Sign_Open_R0": 0.8156,
+    "Burgeria_Sign_Open_R1": 0.8156,
+    "Burgeria_Sign_Closed_R0": 0.8156,
+    "Burgeria_Sign_Closed_R1": 0.8156,
+    "Burgeria_Beetroot": 0.2,
+    "Burgeria_Beetroot_Slices": 0.0455,
+    "Burgeria_Cabbage": 0.2,
+    "Burgeria_Cabbage_Leaf": 0.0441,
+    "Burgeria_Egg_Baked": 0.0971,
+    "Burgeria_Mixer_Whisk": 1.9031,
+    "Burgeria_Ejector_Plate": 0.15,
+    "Burgeria_Ketchup": 0.05,
+    "Burgeria_Mayo": 0.05,
+    "Burgeria_Mustard": 0.05,
+    "Burgeria_BBQ_Sauce": 0.05,
+    "Burgeria_Trork_Head": 1.3753,
+    "Burgeria_Trork_Head_Super": 1.3753,
+    "Burgeria_Order_Ticket": 0.2875,
+    "Burgeria_Ponder_Floor": 0.1125,
+    "Burgeria_Ponder_Marker": 0.125,
+    "Burgeria_Thought_Happy": 1.75,
+    "Burgeria_Thought_Okay": 1.75,
+    "Burgeria_Thought_Angry": 1.75,
+    "Burgeria_Toilet_Door_Open": 3.5,
+    "Burgeria_Toilet_Door_Closed": 3.5,
+    "Burgeria_Sink_Water": 0.5625,
+    "Burgeria_Tray": 0.1125,
+    "Burgeria_Burger_Box": 0.3125,
+    "Burgeria_Fries_Box": 0.5938,
+    "Burgeria_Soda_Cup": 0.7563,
+    "Burgeria_Nuggets": 0.2,
+    "Burgeria_Sauce_Dip": 0.1,
+    "Burgeria_Tray_Burger_Menu": 0.8188,
+    "Burgeria_Tray_Nugget_Menu": 0.8188,
+    "Burgeria_Soda_Bunola": 0.2,
+    "Burgeria_Soda_Orange_Blaze": 0.2,
+    "Burgeria_Soda_Lemon_Zing": 0.2,
+    "Burgeria_Soda_Berry_Bash": 0.2,
+    "Burgeria_Milkshake": 0.2,
+    "Burgeria_Stuffed_Portobello_Cap": 0.0357,
+    "Burgeria_Cooked_Tropical_Fish": 0.0357,
+    "Burgeria_Cooked_Tropical_Fish_Slice": 0.0417,
+    "Burgeria_Tropical_Fish_Slice": 0.0417,
+    "Burgeria_Apple_Cider": 0.0385,
+    "Burgeria_Bacon": 0.0357,
+    "Burgeria_Bacon_And_Eggs": 0.0312,
+    "Burgeria_Baked_Cod_Stew": 0.0357,
+    "Burgeria_Cabbage_Rolls": 0.0357,
+    "Burgeria_Cooked_Bacon": 0.0357,
+    "Burgeria_Cooked_Mutton_Chops": 0.0417,
+    "Burgeria_Cooked_Rice": 0.0417,
+    "Burgeria_Dumplings": 0.0312,
+    "Burgeria_Fried_Rice": 0.0417,
+    "Burgeria_Glow_Berry_Custard": 0.0357,
+    "Burgeria_Grilled_Salmon": 0.0312,
+    "Burgeria_Mushroom_Rice": 0.0312,
+    "Burgeria_Mutton_Chops": 0.0417,
+    "Burgeria_Ratatouille": 0.0312,
+    "Burgeria_Raw_Pasta": 0.0357,
+    "Burgeria_Roasted_Mutton_Chops": 0.0312,
+    "Burgeria_Steak_And_Potatoes": 0.0312,
+    "Burgeria_Sweet_Berry_Cheesecake_Slice": 0.0455,
+    "Burgeria_Tomato_Sauce": 0.0417,
+    "Burgeria_Egg_Soup": 0.0417,
+    "Burgeria_Scotch_Eggs": 0.0312,
+    "Burgeria_Ham": 0.0417,
+    "Burgeria_Bread_Slice": 0.0357,
+    "Burgeria_Chopped_Beetroot": 0.0357,
+    "Burgeria_Toasted_Bread_Slice": 0.0357,
+    "Burgeria_Apple_Sauce_Mason_Jar": 0.0385,
+    "Burgeria_Cheese_Pasta": 0.0312,
+    "Burgeria_Cheese_Pizza": 0.0312,
+    "Burgeria_Cheese_Pizza_Slice": 0.0357,
+    "Burgeria_Glow_Berry_Mason_Jar": 0.0385,
+    "Burgeria_Meat_Pizza": 0.0312,
+    "Burgeria_Meat_Pizza_Slice": 0.0357,
+    "Burgeria_Sweet_Berry_Mason_Jar": 0.0385,
+    "Burgeria_Avgolemono": 0.0417,
+    "Burgeria_Bowl_Of_Cream": 0.0417,
+    "Burgeria_Butter": 0.0417,
+    "Burgeria_Candy_Apple": 0.0333,
+    "Burgeria_Dried_Fish": 0.0385,
+    "Burgeria_Imitation_Crab": 0.0357,
+    "Burgeria_Mayonnaise_Bottle": 0.0417,
+    "Burgeria_Pork_Rice_Ball": 0.0417,
+    "Burgeria_Tamagoyaki": 0.0357,
+    "Burgeria_Tamagoyaki_Slice": 0.0625,
+    "Burgeria_Tuscan_Salmon": 0.0312,
+    "Burgeria_Roast_Chicken": 0.2,
+    "Burgeria_Honey_Glazed_Ham": 0.2,
+    "Burgeria_Shepherds_Pie": 0.2,
+    "Burgeria_Rice_Roll_Medley": 0.1786,
+    "Burgeria_Stuffed_Pumpkin": 0.2,
+    "Burgeria_Sweet_Berry_Cheesecake": 0.1667,
+    "Burgeria_Sprite_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Sprite_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Sprite_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Sprite_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Bubble_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Sprite_Food_Kebab_Meat": 0.0,
+    "Burgeria_Bubble_Food_Kebab_Meat": 0.0,
+    "Burgeria_Sprite_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Sprite_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Fries": 0.0,
+    "Burgeria_Bubble_Burgeria_Fries": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Bubble_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Sprite_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Sprite_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Sprite_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Bubble_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Sprite_Ingredient_Salt": 0.0,
+    "Burgeria_Bubble_Ingredient_Salt": 0.0,
+    "Burgeria_Sprite_Ingredient_Spices": 0.0,
+    "Burgeria_Bubble_Ingredient_Spices": 0.0,
+    "Burgeria_Sprite_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Bubble_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Sprite_Burgeria_Ketchup": 0.0,
+    "Burgeria_Bubble_Burgeria_Ketchup": 0.0,
+    "Burgeria_Sprite_Burgeria_Mayo": 0.0,
+    "Burgeria_Bubble_Burgeria_Mayo": 0.0,
+    "Burgeria_Sprite_Burgeria_Mustard": 0.0,
+    "Burgeria_Bubble_Burgeria_Mustard": 0.0,
+    "Burgeria_Sprite_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Bubble_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Sprite_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Sprite_Food_Popcorn": 0.0,
+    "Burgeria_Bubble_Food_Popcorn": 0.0,
+    "Burgeria_Sprite_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Nuggets": 0.0,
+    "Burgeria_Bubble_Burgeria_Nuggets": 0.0,
+    "Burgeria_Glyph_A": 0.0,
+    "Burgeria_Glyph_B": 0.0,
+    "Burgeria_Glyph_C": 0.0,
+    "Burgeria_Glyph_D": 0.0,
+    "Burgeria_Glyph_E": 0.0,
+    "Burgeria_Glyph_F": 0.0,
+    "Burgeria_Glyph_G": 0.0,
+    "Burgeria_Glyph_H": 0.0,
+    "Burgeria_Glyph_I": 0.0,
+    "Burgeria_Glyph_J": 0.0,
+    "Burgeria_Glyph_K": 0.0,
+    "Burgeria_Glyph_L": 0.0,
+    "Burgeria_Glyph_M": 0.0,
+    "Burgeria_Glyph_N": 0.0,
+    "Burgeria_Glyph_O": 0.0,
+    "Burgeria_Glyph_P": 0.0,
+    "Burgeria_Glyph_Q": 0.0,
+    "Burgeria_Glyph_R": 0.0,
+    "Burgeria_Glyph_S": 0.0,
+    "Burgeria_Glyph_T": 0.0,
+    "Burgeria_Glyph_U": 0.0,
+    "Burgeria_Glyph_V": 0.0,
+    "Burgeria_Glyph_W": 0.0,
+    "Burgeria_Glyph_X": 0.0,
+    "Burgeria_Glyph_Y": 0.0,
+    "Burgeria_Glyph_Z": 0.0,
+    "Burgeria_Glyph_0": 0.0,
+    "Burgeria_Glyph_1": 0.0,
+    "Burgeria_Glyph_2": 0.0,
+    "Burgeria_Glyph_3": 0.0,
+    "Burgeria_Glyph_4": 0.0,
+    "Burgeria_Glyph_5": 0.0,
+    "Burgeria_Glyph_6": 0.0,
+    "Burgeria_Glyph_7": 0.0,
+    "Burgeria_Glyph_8": 0.0,
+    "Burgeria_Glyph_9": 0.0,
+    "Burgeria_Glyph_Hash": 0.0,
+    "Burgeria_Portrait_Employee_01": 0.0,
+    "Burgeria_Portrait_Employee_02": 0.0,
+    "Burgeria_Portrait_Employee_03": 0.0,
+    "Burgeria_Portrait_Employee_04": 0.0,
+    "Burgeria_Portrait_Employee_09": 0.0,
+    "Burgeria_Portrait_Employee_11": 0.0,
+    "Burgeria_Portrait_Employee_14": 0.0,
+    "Burgeria_Portrait_Employee_15": 0.0,
+    "Burgeria_Portrait_Employee_18": 0.0,
+    "Burgeria_Portrait_Employee_20": 0.0,
+    "Burgeria_Portrait_Employee_23": 0.0,
+    "Burgeria_Portrait_Employee_24": 0.0,
+    "Burgeria_Overcooked_Patty_Cooked": 0.1,
+    "Burgeria_Overcooked_Chicken_Fillet_Cooked": 0.0735,
+    "Burgeria_Overcooked_Fish_Fillet_Cooked": 0.0588,
+    "Burgeria_Overcooked_Onions_Grilled": 0.0667,
+    "Burgeria_Overcooked_Aubergine_Grilled": 0.0563,
+    "Burgeria_Overcooked_Egg_Baked": 0.0971,
+    "Burgeria_Overcooked_Fries": 0.15,
+    "Burgeria_Overcooked_Onion_Rings_Fried": 0.0867,
+    "Burgeria_Overcooked_Chicken_Fried": 0.1367,
+    "Burgeria_Overcooked_Tomato_Soup": 0.2,
+    "Burgeria_Overcooked_Vegetable_Soup": 0.2,
+    "Burgeria_Overcooked_Beef_Stew": 0.2,
+    "Burgeria_Overcooked_Chicken_Soup": 0.2,
+    "Burgeria_Overcooked_Fish_Stew": 0.2,
+    "Burgeria_Overcooked_Pumpkin_Soup": 0.2,
+    "Food_Bread": 0.1319,
+    "Food_Beef_Raw": 0.1164,
+    "Food_Chicken_Raw": 0.1956,
+    "Food_Fish_Raw": 0.1742,
+    "Plant_Crop_Lettuce_Item": 0.2,
+    "Plant_Crop_Tomato_Item": 0.2,
+    "Plant_Crop_Onion_Item": 0.2,
+    "Plant_Crop_Carrot_Item": 0.2,
+    "Plant_Crop_Potato_Item": 0.2,
+    "Plant_Crop_Turnip_Item": 0.2,
+    "Plant_Crop_Cauliflower_Item": 0.2,
+    "Plant_Crop_Aubergine_Item": 0.2,
+    "Plant_Crop_Pumpkin_Item": 0.2,
+    "Plant_Crop_Chilli_Item": 0.2,
+    "Food_Cheese": 0.2,
+    "Plant_Fruit_Apple": 0.2,
+    "Plant_Fruit_Mango": 0.2,
+    "Food_Wildmeat_Raw": 0.2,
+    "Food_Pork_Raw": 0.1303,
+    "Food_Fish_Raw_Uncommon": 0.1742,
+    "Food_Fish_Raw_Rare": 0.1742,
+    "Food_Fish_Raw_Epic": 0.1742,
+    "Food_Fish_Raw_Legendary": 0.1742,
+    "Plant_Crop_Mushroom_Common_Brown": 0.2,
+    "Plant_Crop_Mushroom_Common_Blue": 0.2,
+    "Plant_Crop_Mushroom_Common_Lime": 0.2,
+    "Plant_Crop_Mushroom_Common_Lime_Large": 0.2,
+    "Plant_Crop_Mushroom_Cap_Brown": 0.2,
+    "Plant_Crop_Mushroom_Cap_White": 0.2,
+    "Plant_Crop_Mushroom_Cap_Red": 0.2,
+    "Plant_Crop_Mushroom_Cap_Green": 0.2,
+    "Plant_Crop_Mushroom_Flatcap_Blue": 0.1957,
+    "Plant_Crop_Mushroom_Flatcap_Green": 0.1957,
+    "Plant_Crop_Mushroom_Shelve_Brown": 0.2,
+    "Food_Wildmeat_Cooked": 0.2,
+    "Food_Egg": 0.2,
+    "Food_Fish_Grilled": 0.1742,
+    "Food_Kebab_Meat": 0.2,
+    "Plant_Crop_Corn_Item": 0.2,
+    "Food_Vegetable_Cooked": 0.2,
+    "Plant_Fruit_Berries_Red": 0.1366,
+    "Ingredient_Salt": 0.2,
+    "Ingredient_Spices": 0.2,
+    "Ingredient_Tree_Sap": 0.0,
+    "Plant_Crop_Wheat_Item": 0.0,
+    "Plant_Crop_Rice_Item": 0.0,
+    "Food_Popcorn": 0.2
+  },
+  "layerLift": {
+    "Burgeria_Egg_Baked_Flat": 0.0,
+    "Burgeria_Overcooked_Egg_Baked_Flat": 0.0,
+    "Burgeria_Bun_Bottom": -0.0,
+    "Burgeria_Burger": -0.0,
+    "Burgeria_Burger_To_Serve": -0.0,
+    "Burgeria_Burger_Build": -0.0,
+    "Burgeria_Bun_Top": -0.0,
+    "Burgeria_Patty_Raw": -0.0,
+    "Burgeria_Patty_Cooked": -0.0,
+    "Burgeria_Chicken_Fillet_Raw": -0.0,
+    "Burgeria_Chicken_Fillet_Cooked": -0.0,
+    "Burgeria_Fish_Fillet_Raw": -0.0,
+    "Burgeria_Fish_Fillet_Cooked": -0.0,
+    "Burgeria_Lettuce_Leaf": -0.0,
+    "Burgeria_Tomato_Slice": -0.0,
+    "Burgeria_Mushroom_Slice": -0.0,
+    "Burgeria_Onion_Rings": -0.0,
+    "Burgeria_Onions_Grilled": -0.0,
+    "Burgeria_Carrot_Slices": -0.0,
+    "Burgeria_Potato_Slices": -0.0,
+    "Burgeria_Fries": -0.0,
+    "Burgeria_Onion_Rings_Fried": -0.0,
+    "Burgeria_Chicken_Fried": -0.0,
+    "Burgeria_Turnip_Slices": -0.0,
+    "Burgeria_Cauliflower_Florets": -0.0,
+    "Burgeria_Aubergine_Slices": -0.0,
+    "Burgeria_Aubergine_Grilled": -0.0,
+    "Burgeria_Pumpkin_Slices": -0.0,
+    "Burgeria_Chilli_Rings": -0.0,
+    "Burgeria_Cheese_Slice": -0.0,
+    "Burgeria_Apple_Slices": -0.0,
+    "Burgeria_Mango_Slices": -0.0,
+    "Burgeria_Tomato_Soup": -0.0,
+    "Burgeria_Vegetable_Soup": -0.0,
+    "Burgeria_Beef_Stew": -0.0,
+    "Burgeria_Chicken_Soup": -0.0,
+    "Burgeria_Fish_Stew": -0.0,
+    "Burgeria_Pumpkin_Soup": -0.0,
+    "Burgeria_Pot_Soup": 0.0,
+    "Burgeria_Pot_Soup_Tomato_Soup": 0.0,
+    "Burgeria_Pot_Soup_Vegetable_Soup": 0.0,
+    "Burgeria_Pot_Soup_Beef_Stew": 0.0,
+    "Burgeria_Pot_Soup_Chicken_Soup": 0.0,
+    "Burgeria_Pot_Soup_Fish_Stew": 0.0,
+    "Burgeria_Pot_Soup_Pumpkin_Soup": 0.0,
+    "Burgeria_Warmer_Lid": 0.0,
+    "Burgeria_Pot_Spoon": 0.066,
+    "Burgeria_Fryer_Basket": 0.0,
+    "Burgeria_Fryer_Basket_R0": 0.0,
+    "Burgeria_Fryer_Basket_R1": 0.0,
+    "Burgeria_Fryer_Basket_R2": 0.0,
+    "Burgeria_Fryer_Basket_R3": 0.0,
+    "Burgeria_Mechanical_Arm_Head": 0.0,
+    "Burgeria_Deployer_Head": 0.015,
+    "Burgeria_Mechanical_Arm_Boom": 0.0,
+    "Burgeria_Sign_Closed": 0.0031,
+    "Burgeria_Sign_Open": 0.0031,
+    "Burgeria_Sign_Open_R0": 0.0031,
+    "Burgeria_Sign_Open_R1": 0.0031,
+    "Burgeria_Sign_Closed_R0": 0.0031,
+    "Burgeria_Sign_Closed_R1": 0.0031,
+    "Burgeria_Beetroot": -0.0,
+    "Burgeria_Beetroot_Slices": -0.0,
+    "Burgeria_Cabbage": -0.0,
+    "Burgeria_Cabbage_Leaf": -0.0,
+    "Burgeria_Egg_Baked": -0.0,
+    "Burgeria_Mixer_Whisk": 0.0281,
+    "Burgeria_Ejector_Plate": 0.0,
+    "Burgeria_Ketchup": -0.0,
+    "Burgeria_Mayo": -0.0,
+    "Burgeria_Mustard": -0.0,
+    "Burgeria_BBQ_Sauce": -0.0,
+    "Burgeria_Trork_Head": 0.0387,
+    "Burgeria_Trork_Head_Super": 0.0387,
+    "Burgeria_Order_Ticket": 0.0,
+    "Burgeria_Ponder_Floor": 0.0,
+    "Burgeria_Ponder_Marker": 0.0,
+    "Burgeria_Thought_Happy": 0.0625,
+    "Burgeria_Thought_Okay": 0.0625,
+    "Burgeria_Thought_Angry": 0.0625,
+    "Burgeria_Toilet_Door_Open": -0.1875,
+    "Burgeria_Toilet_Door_Closed": -0.1875,
+    "Burgeria_Sink_Water": -1.4375,
+    "Burgeria_Tray": 0.0,
+    "Burgeria_Burger_Box": 0.0,
+    "Burgeria_Fries_Box": 0.0,
+    "Burgeria_Soda_Cup": 0.0,
+    "Burgeria_Nuggets": -0.0,
+    "Burgeria_Sauce_Dip": 0.0,
+    "Burgeria_Tray_Burger_Menu": 0.0,
+    "Burgeria_Tray_Nugget_Menu": 0.0,
+    "Burgeria_Soda_Bunola": -0.0,
+    "Burgeria_Soda_Orange_Blaze": -0.0,
+    "Burgeria_Soda_Lemon_Zing": -0.0,
+    "Burgeria_Soda_Berry_Bash": -0.0,
+    "Burgeria_Milkshake": -0.0,
+    "Burgeria_Stuffed_Portobello_Cap": -0.0,
+    "Burgeria_Cooked_Tropical_Fish": -0.0,
+    "Burgeria_Cooked_Tropical_Fish_Slice": -0.0,
+    "Burgeria_Tropical_Fish_Slice": -0.0,
+    "Burgeria_Apple_Cider": -0.0,
+    "Burgeria_Bacon": -0.0,
+    "Burgeria_Bacon_And_Eggs": -0.0,
+    "Burgeria_Baked_Cod_Stew": -0.0,
+    "Burgeria_Cabbage_Rolls": -0.0,
+    "Burgeria_Cooked_Bacon": -0.0,
+    "Burgeria_Cooked_Mutton_Chops": -0.0,
+    "Burgeria_Cooked_Rice": -0.0,
+    "Burgeria_Dumplings": -0.0,
+    "Burgeria_Fried_Rice": -0.0,
+    "Burgeria_Glow_Berry_Custard": -0.0,
+    "Burgeria_Grilled_Salmon": -0.0,
+    "Burgeria_Mushroom_Rice": -0.0,
+    "Burgeria_Mutton_Chops": -0.0,
+    "Burgeria_Ratatouille": -0.0,
+    "Burgeria_Raw_Pasta": -0.0,
+    "Burgeria_Roasted_Mutton_Chops": -0.0,
+    "Burgeria_Steak_And_Potatoes": -0.0,
+    "Burgeria_Sweet_Berry_Cheesecake_Slice": -0.0,
+    "Burgeria_Tomato_Sauce": -0.0,
+    "Burgeria_Egg_Soup": -0.0,
+    "Burgeria_Scotch_Eggs": -0.0,
+    "Burgeria_Ham": -0.0,
+    "Burgeria_Bread_Slice": -0.0,
+    "Burgeria_Chopped_Beetroot": -0.0,
+    "Burgeria_Toasted_Bread_Slice": -0.0,
+    "Burgeria_Apple_Sauce_Mason_Jar": -0.0,
+    "Burgeria_Cheese_Pasta": -0.0,
+    "Burgeria_Cheese_Pizza": -0.0,
+    "Burgeria_Cheese_Pizza_Slice": -0.0,
+    "Burgeria_Glow_Berry_Mason_Jar": -0.0,
+    "Burgeria_Meat_Pizza": -0.0,
+    "Burgeria_Meat_Pizza_Slice": -0.0,
+    "Burgeria_Sweet_Berry_Mason_Jar": -0.0,
+    "Burgeria_Avgolemono": -0.0,
+    "Burgeria_Bowl_Of_Cream": -0.0,
+    "Burgeria_Butter": -0.0,
+    "Burgeria_Candy_Apple": -0.0,
+    "Burgeria_Dried_Fish": -0.0,
+    "Burgeria_Imitation_Crab": -0.0,
+    "Burgeria_Mayonnaise_Bottle": -0.0,
+    "Burgeria_Pork_Rice_Ball": -0.0,
+    "Burgeria_Tamagoyaki": -0.0,
+    "Burgeria_Tamagoyaki_Slice": -0.0,
+    "Burgeria_Tuscan_Salmon": -0.0,
+    "Burgeria_Roast_Chicken": -0.0,
+    "Burgeria_Honey_Glazed_Ham": -0.0,
+    "Burgeria_Shepherds_Pie": -0.0,
+    "Burgeria_Rice_Roll_Medley": -0.0,
+    "Burgeria_Stuffed_Pumpkin": -0.0,
+    "Burgeria_Sweet_Berry_Cheesecake": -0.0,
+    "Burgeria_Sprite_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Sprite_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Sprite_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Sprite_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Bubble_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Sprite_Food_Kebab_Meat": 0.0,
+    "Burgeria_Bubble_Food_Kebab_Meat": 0.0,
+    "Burgeria_Sprite_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Sprite_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Fries": 0.0,
+    "Burgeria_Bubble_Burgeria_Fries": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Bubble_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Sprite_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Sprite_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Sprite_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Bubble_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Sprite_Ingredient_Salt": 0.0,
+    "Burgeria_Bubble_Ingredient_Salt": 0.0,
+    "Burgeria_Sprite_Ingredient_Spices": 0.0,
+    "Burgeria_Bubble_Ingredient_Spices": 0.0,
+    "Burgeria_Sprite_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Bubble_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Sprite_Burgeria_Ketchup": 0.0,
+    "Burgeria_Bubble_Burgeria_Ketchup": 0.0,
+    "Burgeria_Sprite_Burgeria_Mayo": 0.0,
+    "Burgeria_Bubble_Burgeria_Mayo": 0.0,
+    "Burgeria_Sprite_Burgeria_Mustard": 0.0,
+    "Burgeria_Bubble_Burgeria_Mustard": 0.0,
+    "Burgeria_Sprite_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Bubble_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Sprite_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Sprite_Food_Popcorn": 0.0,
+    "Burgeria_Bubble_Food_Popcorn": 0.0,
+    "Burgeria_Sprite_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Nuggets": 0.0,
+    "Burgeria_Bubble_Burgeria_Nuggets": 0.0,
+    "Burgeria_Glyph_A": 0.0,
+    "Burgeria_Glyph_B": 0.0,
+    "Burgeria_Glyph_C": 0.0,
+    "Burgeria_Glyph_D": 0.0,
+    "Burgeria_Glyph_E": 0.0,
+    "Burgeria_Glyph_F": 0.0,
+    "Burgeria_Glyph_G": 0.0,
+    "Burgeria_Glyph_H": 0.0,
+    "Burgeria_Glyph_I": 0.0,
+    "Burgeria_Glyph_J": 0.0,
+    "Burgeria_Glyph_K": 0.0,
+    "Burgeria_Glyph_L": 0.0,
+    "Burgeria_Glyph_M": 0.0,
+    "Burgeria_Glyph_N": 0.0,
+    "Burgeria_Glyph_O": 0.0,
+    "Burgeria_Glyph_P": 0.0,
+    "Burgeria_Glyph_Q": 0.0,
+    "Burgeria_Glyph_R": 0.0,
+    "Burgeria_Glyph_S": 0.0,
+    "Burgeria_Glyph_T": 0.0,
+    "Burgeria_Glyph_U": 0.0,
+    "Burgeria_Glyph_V": 0.0,
+    "Burgeria_Glyph_W": 0.0,
+    "Burgeria_Glyph_X": 0.0,
+    "Burgeria_Glyph_Y": 0.0,
+    "Burgeria_Glyph_Z": 0.0,
+    "Burgeria_Glyph_0": 0.0,
+    "Burgeria_Glyph_1": 0.0,
+    "Burgeria_Glyph_2": 0.0,
+    "Burgeria_Glyph_3": 0.0,
+    "Burgeria_Glyph_4": 0.0,
+    "Burgeria_Glyph_5": 0.0,
+    "Burgeria_Glyph_6": 0.0,
+    "Burgeria_Glyph_7": 0.0,
+    "Burgeria_Glyph_8": 0.0,
+    "Burgeria_Glyph_9": 0.0,
+    "Burgeria_Glyph_Hash": 0.0,
+    "Burgeria_Portrait_Employee_01": 0.0,
+    "Burgeria_Portrait_Employee_02": 0.0,
+    "Burgeria_Portrait_Employee_03": 0.0,
+    "Burgeria_Portrait_Employee_04": 0.0,
+    "Burgeria_Portrait_Employee_09": 0.0,
+    "Burgeria_Portrait_Employee_11": 0.0,
+    "Burgeria_Portrait_Employee_14": 0.0,
+    "Burgeria_Portrait_Employee_15": 0.0,
+    "Burgeria_Portrait_Employee_18": 0.0,
+    "Burgeria_Portrait_Employee_20": 0.0,
+    "Burgeria_Portrait_Employee_23": 0.0,
+    "Burgeria_Portrait_Employee_24": 0.0,
+    "Burgeria_Overcooked_Patty_Cooked": -0.0,
+    "Burgeria_Overcooked_Chicken_Fillet_Cooked": -0.0,
+    "Burgeria_Overcooked_Fish_Fillet_Cooked": -0.0,
+    "Burgeria_Overcooked_Onions_Grilled": -0.0,
+    "Burgeria_Overcooked_Aubergine_Grilled": -0.0,
+    "Burgeria_Overcooked_Egg_Baked": -0.0,
+    "Burgeria_Overcooked_Fries": -0.0,
+    "Burgeria_Overcooked_Onion_Rings_Fried": -0.0,
+    "Burgeria_Overcooked_Chicken_Fried": -0.0,
+    "Burgeria_Overcooked_Tomato_Soup": -0.0,
+    "Burgeria_Overcooked_Vegetable_Soup": -0.0,
+    "Burgeria_Overcooked_Beef_Stew": -0.0,
+    "Burgeria_Overcooked_Chicken_Soup": -0.0,
+    "Burgeria_Overcooked_Fish_Stew": -0.0,
+    "Burgeria_Overcooked_Pumpkin_Soup": -0.0,
+    "Food_Bread": 0.0,
+    "Food_Beef_Raw": 0.0164,
+    "Food_Chicken_Raw": 0.0098,
+    "Food_Fish_Raw": 0.0019,
+    "Plant_Crop_Lettuce_Item": 0.119,
+    "Plant_Crop_Tomato_Item": -0.0,
+    "Plant_Crop_Onion_Item": -0.0,
+    "Plant_Crop_Carrot_Item": 0.0172,
+    "Plant_Crop_Potato_Item": 0.0,
+    "Plant_Crop_Turnip_Item": -0.05,
+    "Plant_Crop_Cauliflower_Item": 0.119,
+    "Plant_Crop_Aubergine_Item": 0.0011,
+    "Plant_Crop_Pumpkin_Item": 0.0014,
+    "Plant_Crop_Chilli_Item": 0.0121,
+    "Food_Cheese": 0.001,
+    "Plant_Fruit_Apple": -0.0,
+    "Plant_Fruit_Mango": 0.0061,
+    "Food_Wildmeat_Raw": 0.0325,
+    "Food_Pork_Raw": 0.0147,
+    "Food_Fish_Raw_Uncommon": 0.0019,
+    "Food_Fish_Raw_Rare": 0.0019,
+    "Food_Fish_Raw_Epic": 0.0019,
+    "Food_Fish_Raw_Legendary": 0.0019,
+    "Plant_Crop_Mushroom_Common_Brown": -0.0115,
+    "Plant_Crop_Mushroom_Common_Blue": -0.0115,
+    "Plant_Crop_Mushroom_Common_Lime": 0.0058,
+    "Plant_Crop_Mushroom_Common_Lime_Large": 0.0092,
+    "Plant_Crop_Mushroom_Cap_Brown": 0.0058,
+    "Plant_Crop_Mushroom_Cap_White": 0.0163,
+    "Plant_Crop_Mushroom_Cap_Red": -0.0202,
+    "Plant_Crop_Mushroom_Cap_Green": 0.0058,
+    "Plant_Crop_Mushroom_Flatcap_Blue": -0.0573,
+    "Plant_Crop_Mushroom_Flatcap_Green": -0.0573,
+    "Plant_Crop_Mushroom_Shelve_Brown": 0.054,
+    "Food_Wildmeat_Cooked": 0.0325,
+    "Food_Egg": 0.0186,
+    "Food_Fish_Grilled": 0.0019,
+    "Food_Kebab_Meat": 0.3539,
+    "Plant_Crop_Corn_Item": 0.0778,
+    "Food_Vegetable_Cooked": 0.0208,
+    "Plant_Fruit_Berries_Red": 0.0172,
+    "Ingredient_Salt": -0.0,
+    "Ingredient_Spices": -0.0,
+    "Ingredient_Tree_Sap": 0.0,
+    "Plant_Crop_Wheat_Item": 0.0,
+    "Plant_Crop_Rice_Item": 0.0,
+    "Food_Popcorn": 0.0069
+  },
+  "layerWidth": {
+    "Burgeria_Egg_Baked_Flat": 0.5,
+    "Burgeria_Overcooked_Egg_Baked_Flat": 0.5,
+    "Burgeria_Bun_Bottom": 0.5,
+    "Burgeria_Burger": 0.2,
+    "Burgeria_Burger_To_Serve": 0.2,
+    "Burgeria_Burger_Build": 0.2,
+    "Burgeria_Bun_Top": 0.4571,
+    "Burgeria_Patty_Raw": 0.5,
+    "Burgeria_Patty_Cooked": 0.5,
+    "Burgeria_Chicken_Fillet_Raw": 0.5,
+    "Burgeria_Chicken_Fillet_Cooked": 0.5,
+    "Burgeria_Fish_Fillet_Raw": 0.5,
+    "Burgeria_Fish_Fillet_Cooked": 0.5,
+    "Burgeria_Lettuce_Leaf": 0.5,
+    "Burgeria_Tomato_Slice": 0.5,
+    "Burgeria_Mushroom_Slice": 0.5,
+    "Burgeria_Onion_Rings": 0.5,
+    "Burgeria_Onions_Grilled": 0.5,
+    "Burgeria_Carrot_Slices": 0.5,
+    "Burgeria_Potato_Slices": 0.5,
+    "Burgeria_Fries": 0.5,
+    "Burgeria_Onion_Rings_Fried": 0.5,
+    "Burgeria_Chicken_Fried": 0.5,
+    "Burgeria_Turnip_Slices": 0.5,
+    "Burgeria_Cauliflower_Florets": 0.5,
+    "Burgeria_Aubergine_Slices": 0.5,
+    "Burgeria_Aubergine_Grilled": 0.5,
+    "Burgeria_Pumpkin_Slices": 0.5,
+    "Burgeria_Chilli_Rings": 0.5,
+    "Burgeria_Cheese_Slice": 0.5,
+    "Burgeria_Apple_Slices": 0.5,
+    "Burgeria_Mango_Slices": 0.5,
+    "Burgeria_Tomato_Soup": 0.5,
+    "Burgeria_Vegetable_Soup": 0.5,
+    "Burgeria_Beef_Stew": 0.5,
+    "Burgeria_Chicken_Soup": 0.5,
+    "Burgeria_Fish_Stew": 0.5,
+    "Burgeria_Pumpkin_Soup": 0.5,
+    "Burgeria_Pot_Soup": 1.25,
+    "Burgeria_Pot_Soup_Tomato_Soup": 1.25,
+    "Burgeria_Pot_Soup_Vegetable_Soup": 1.25,
+    "Burgeria_Pot_Soup_Beef_Stew": 1.25,
+    "Burgeria_Pot_Soup_Chicken_Soup": 1.25,
+    "Burgeria_Pot_Soup_Fish_Stew": 1.25,
+    "Burgeria_Pot_Soup_Pumpkin_Soup": 1.25,
+    "Burgeria_Warmer_Lid": 0.725,
+    "Burgeria_Pot_Spoon": 0.8001,
+    "Burgeria_Fryer_Basket": 1.725,
+    "Burgeria_Fryer_Basket_R0": 1.725,
+    "Burgeria_Fryer_Basket_R1": 1.725,
+    "Burgeria_Fryer_Basket_R2": 1.725,
+    "Burgeria_Fryer_Basket_R3": 1.725,
+    "Burgeria_Mechanical_Arm_Head": 0.7152,
+    "Burgeria_Deployer_Head": 0.7375,
+    "Burgeria_Mechanical_Arm_Boom": 1.7312,
+    "Burgeria_Sign_Closed": 1.7563,
+    "Burgeria_Sign_Open": 1.7563,
+    "Burgeria_Sign_Open_R0": 1.7563,
+    "Burgeria_Sign_Open_R1": 1.7563,
+    "Burgeria_Sign_Closed_R0": 1.7563,
+    "Burgeria_Sign_Closed_R1": 1.7563,
+    "Burgeria_Beetroot": 0.2476,
+    "Burgeria_Beetroot_Slices": 0.5,
+    "Burgeria_Cabbage": 0.2321,
+    "Burgeria_Cabbage_Leaf": 0.5,
+    "Burgeria_Egg_Baked": 0.5,
+    "Burgeria_Mixer_Whisk": 0.7347,
+    "Burgeria_Ejector_Plate": 1.625,
+    "Burgeria_Ketchup": 0.5,
+    "Burgeria_Mayo": 0.5,
+    "Burgeria_Mustard": 0.5,
+    "Burgeria_BBQ_Sauce": 0.5,
+    "Burgeria_Trork_Head": 2.04,
+    "Burgeria_Trork_Head_Super": 2.04,
+    "Burgeria_Order_Ticket": 0.375,
+    "Burgeria_Ponder_Floor": 3.125,
+    "Burgeria_Ponder_Marker": 0.125,
+    "Burgeria_Thought_Happy": 1.875,
+    "Burgeria_Thought_Okay": 1.875,
+    "Burgeria_Thought_Angry": 1.875,
+    "Burgeria_Toilet_Door_Open": 1.625,
+    "Burgeria_Toilet_Door_Closed": 1.625,
+    "Burgeria_Sink_Water": 0.0625,
+    "Burgeria_Tray": 1.375,
+    "Burgeria_Burger_Box": 0.5375,
+    "Burgeria_Fries_Box": 0.3563,
+    "Burgeria_Soda_Cup": 0.3187,
+    "Burgeria_Nuggets": 0.2414,
+    "Burgeria_Sauce_Dip": 0.1875,
+    "Burgeria_Tray_Burger_Menu": 1.375,
+    "Burgeria_Tray_Nugget_Menu": 1.375,
+    "Burgeria_Soda_Bunola": 0.0843,
+    "Burgeria_Soda_Orange_Blaze": 0.0843,
+    "Burgeria_Soda_Lemon_Zing": 0.0843,
+    "Burgeria_Soda_Berry_Bash": 0.0843,
+    "Burgeria_Milkshake": 0.0708,
+    "Burgeria_Stuffed_Portobello_Cap": 0.5,
+    "Burgeria_Cooked_Tropical_Fish": 0.5,
+    "Burgeria_Cooked_Tropical_Fish_Slice": 0.5,
+    "Burgeria_Tropical_Fish_Slice": 0.5,
+    "Burgeria_Apple_Cider": 0.5,
+    "Burgeria_Bacon": 0.5,
+    "Burgeria_Bacon_And_Eggs": 0.5,
+    "Burgeria_Baked_Cod_Stew": 0.5,
+    "Burgeria_Cabbage_Rolls": 0.5,
+    "Burgeria_Cooked_Bacon": 0.5,
+    "Burgeria_Cooked_Mutton_Chops": 0.5,
+    "Burgeria_Cooked_Rice": 0.5,
+    "Burgeria_Dumplings": 0.5,
+    "Burgeria_Fried_Rice": 0.5,
+    "Burgeria_Glow_Berry_Custard": 0.5,
+    "Burgeria_Grilled_Salmon": 0.5,
+    "Burgeria_Mushroom_Rice": 0.5,
+    "Burgeria_Mutton_Chops": 0.5,
+    "Burgeria_Ratatouille": 0.5,
+    "Burgeria_Raw_Pasta": 0.5,
+    "Burgeria_Roasted_Mutton_Chops": 0.5,
+    "Burgeria_Steak_And_Potatoes": 0.5,
+    "Burgeria_Sweet_Berry_Cheesecake_Slice": 0.5,
+    "Burgeria_Tomato_Sauce": 0.5,
+    "Burgeria_Egg_Soup": 0.5,
+    "Burgeria_Scotch_Eggs": 0.5,
+    "Burgeria_Ham": 0.5,
+    "Burgeria_Bread_Slice": 0.5,
+    "Burgeria_Chopped_Beetroot": 0.5,
+    "Burgeria_Toasted_Bread_Slice": 0.5,
+    "Burgeria_Apple_Sauce_Mason_Jar": 0.5,
+    "Burgeria_Cheese_Pasta": 0.5,
+    "Burgeria_Cheese_Pizza": 0.5,
+    "Burgeria_Cheese_Pizza_Slice": 0.5,
+    "Burgeria_Glow_Berry_Mason_Jar": 0.5,
+    "Burgeria_Meat_Pizza": 0.5,
+    "Burgeria_Meat_Pizza_Slice": 0.5,
+    "Burgeria_Sweet_Berry_Mason_Jar": 0.5,
+    "Burgeria_Avgolemono": 0.5,
+    "Burgeria_Bowl_Of_Cream": 0.5,
+    "Burgeria_Butter": 0.5,
+    "Burgeria_Candy_Apple": 0.5,
+    "Burgeria_Dried_Fish": 0.5,
+    "Burgeria_Imitation_Crab": 0.5,
+    "Burgeria_Mayonnaise_Bottle": 0.5,
+    "Burgeria_Pork_Rice_Ball": 0.5,
+    "Burgeria_Tamagoyaki": 0.5,
+    "Burgeria_Tamagoyaki_Slice": 0.5,
+    "Burgeria_Tuscan_Salmon": 0.5,
+    "Burgeria_Roast_Chicken": 0.3111,
+    "Burgeria_Honey_Glazed_Ham": 0.3,
+    "Burgeria_Shepherds_Pie": 0.35,
+    "Burgeria_Rice_Roll_Medley": 0.5,
+    "Burgeria_Stuffed_Pumpkin": 0.1356,
+    "Burgeria_Sweet_Berry_Cheesecake": 0.5,
+    "Burgeria_Sprite_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Bottom": 0.0,
+    "Burgeria_Sprite_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Bubble_Burgeria_Bun_Top": 0.0,
+    "Burgeria_Sprite_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Patty_Cooked": 0.0,
+    "Burgeria_Sprite_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Wildmeat_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Chicken_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Bubble_Burgeria_Fish_Fillet_Cooked": 0.0,
+    "Burgeria_Sprite_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Bubble_Burgeria_Egg_Baked": 0.0,
+    "Burgeria_Sprite_Food_Kebab_Meat": 0.0,
+    "Burgeria_Bubble_Food_Kebab_Meat": 0.0,
+    "Burgeria_Sprite_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Lettuce_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Tomato_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Mushroom_Slice": 0.0,
+    "Burgeria_Sprite_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Onion_Rings": 0.0,
+    "Burgeria_Sprite_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Onions_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Carrot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Fries": 0.0,
+    "Burgeria_Bubble_Burgeria_Fries": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Corn_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Turnip_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Bubble_Burgeria_Cauliflower_Florets": 0.0,
+    "Burgeria_Sprite_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Bubble_Burgeria_Aubergine_Grilled": 0.0,
+    "Burgeria_Sprite_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Pumpkin_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Bubble_Burgeria_Chilli_Rings": 0.0,
+    "Burgeria_Sprite_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Bubble_Food_Vegetable_Cooked": 0.0,
+    "Burgeria_Sprite_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Bubble_Plant_Fruit_Berries_Red": 0.0,
+    "Burgeria_Sprite_Ingredient_Salt": 0.0,
+    "Burgeria_Bubble_Ingredient_Salt": 0.0,
+    "Burgeria_Sprite_Ingredient_Spices": 0.0,
+    "Burgeria_Bubble_Ingredient_Spices": 0.0,
+    "Burgeria_Sprite_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Bubble_Ingredient_Tree_Sap": 0.0,
+    "Burgeria_Sprite_Burgeria_Ketchup": 0.0,
+    "Burgeria_Bubble_Burgeria_Ketchup": 0.0,
+    "Burgeria_Sprite_Burgeria_Mayo": 0.0,
+    "Burgeria_Bubble_Burgeria_Mayo": 0.0,
+    "Burgeria_Sprite_Burgeria_Mustard": 0.0,
+    "Burgeria_Bubble_Burgeria_Mustard": 0.0,
+    "Burgeria_Sprite_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Bubble_Burgeria_BBQ_Sauce": 0.0,
+    "Burgeria_Sprite_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Bubble_Burgeria_Cheese_Slice": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Wheat_Item": 0.0,
+    "Burgeria_Sprite_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Apple_Slices": 0.0,
+    "Burgeria_Sprite_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Bubble_Plant_Crop_Rice_Item": 0.0,
+    "Burgeria_Sprite_Food_Popcorn": 0.0,
+    "Burgeria_Bubble_Food_Popcorn": 0.0,
+    "Burgeria_Sprite_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Bubble_Burgeria_Beetroot_Slices": 0.0,
+    "Burgeria_Sprite_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Bubble_Burgeria_Cabbage_Leaf": 0.0,
+    "Burgeria_Sprite_Burgeria_Nuggets": 0.0,
+    "Burgeria_Bubble_Burgeria_Nuggets": 0.0,
+    "Burgeria_Glyph_A": 0.0,
+    "Burgeria_Glyph_B": 0.0,
+    "Burgeria_Glyph_C": 0.0,
+    "Burgeria_Glyph_D": 0.0,
+    "Burgeria_Glyph_E": 0.0,
+    "Burgeria_Glyph_F": 0.0,
+    "Burgeria_Glyph_G": 0.0,
+    "Burgeria_Glyph_H": 0.0,
+    "Burgeria_Glyph_I": 0.0,
+    "Burgeria_Glyph_J": 0.0,
+    "Burgeria_Glyph_K": 0.0,
+    "Burgeria_Glyph_L": 0.0,
+    "Burgeria_Glyph_M": 0.0,
+    "Burgeria_Glyph_N": 0.0,
+    "Burgeria_Glyph_O": 0.0,
+    "Burgeria_Glyph_P": 0.0,
+    "Burgeria_Glyph_Q": 0.0,
+    "Burgeria_Glyph_R": 0.0,
+    "Burgeria_Glyph_S": 0.0,
+    "Burgeria_Glyph_T": 0.0,
+    "Burgeria_Glyph_U": 0.0,
+    "Burgeria_Glyph_V": 0.0,
+    "Burgeria_Glyph_W": 0.0,
+    "Burgeria_Glyph_X": 0.0,
+    "Burgeria_Glyph_Y": 0.0,
+    "Burgeria_Glyph_Z": 0.0,
+    "Burgeria_Glyph_0": 0.0,
+    "Burgeria_Glyph_1": 0.0,
+    "Burgeria_Glyph_2": 0.0,
+    "Burgeria_Glyph_3": 0.0,
+    "Burgeria_Glyph_4": 0.0,
+    "Burgeria_Glyph_5": 0.0,
+    "Burgeria_Glyph_6": 0.0,
+    "Burgeria_Glyph_7": 0.0,
+    "Burgeria_Glyph_8": 0.0,
+    "Burgeria_Glyph_9": 0.0,
+    "Burgeria_Glyph_Hash": 0.0,
+    "Burgeria_Portrait_Employee_01": 0.0,
+    "Burgeria_Portrait_Employee_02": 0.0,
+    "Burgeria_Portrait_Employee_03": 0.0,
+    "Burgeria_Portrait_Employee_04": 0.0,
+    "Burgeria_Portrait_Employee_09": 0.0,
+    "Burgeria_Portrait_Employee_11": 0.0,
+    "Burgeria_Portrait_Employee_14": 0.0,
+    "Burgeria_Portrait_Employee_15": 0.0,
+    "Burgeria_Portrait_Employee_18": 0.0,
+    "Burgeria_Portrait_Employee_20": 0.0,
+    "Burgeria_Portrait_Employee_23": 0.0,
+    "Burgeria_Portrait_Employee_24": 0.0,
+    "Burgeria_Overcooked_Patty_Cooked": 0.5,
+    "Burgeria_Overcooked_Chicken_Fillet_Cooked": 0.5,
+    "Burgeria_Overcooked_Fish_Fillet_Cooked": 0.5,
+    "Burgeria_Overcooked_Onions_Grilled": 0.5,
+    "Burgeria_Overcooked_Aubergine_Grilled": 0.5,
+    "Burgeria_Overcooked_Egg_Baked": 0.5,
+    "Burgeria_Overcooked_Fries": 0.5,
+    "Burgeria_Overcooked_Onion_Rings_Fried": 0.5,
+    "Burgeria_Overcooked_Chicken_Fried": 0.5,
+    "Burgeria_Overcooked_Tomato_Soup": 0.5,
+    "Burgeria_Overcooked_Vegetable_Soup": 0.5,
+    "Burgeria_Overcooked_Beef_Stew": 0.5,
+    "Burgeria_Overcooked_Chicken_Soup": 0.5,
+    "Burgeria_Overcooked_Fish_Stew": 0.5,
+    "Burgeria_Overcooked_Pumpkin_Soup": 0.5,
+    "Food_Bread": 0.5,
+    "Food_Beef_Raw": 0.5,
+    "Food_Chicken_Raw": 0.5,
+    "Food_Fish_Raw": 0.5,
+    "Plant_Crop_Lettuce_Item": 0.1911,
+    "Plant_Crop_Tomato_Item": 0.2799,
+    "Plant_Crop_Onion_Item": 0.1908,
+    "Plant_Crop_Carrot_Item": 0.302,
+    "Plant_Crop_Potato_Item": 0.3998,
+    "Plant_Crop_Turnip_Item": 0.3062,
+    "Plant_Crop_Cauliflower_Item": 0.1911,
+    "Plant_Crop_Aubergine_Item": 0.4269,
+    "Plant_Crop_Pumpkin_Item": 0.2265,
+    "Plant_Crop_Chilli_Item": 0.4132,
+    "Food_Cheese": 0.3808,
+    "Plant_Fruit_Apple": 0.2317,
+    "Plant_Fruit_Mango": 0.1508,
+    "Food_Wildmeat_Raw": 0.4592,
+    "Food_Pork_Raw": 0.5,
+    "Food_Fish_Raw_Uncommon": 0.5,
+    "Food_Fish_Raw_Rare": 0.5,
+    "Food_Fish_Raw_Epic": 0.5,
+    "Food_Fish_Raw_Legendary": 0.5,
+    "Plant_Crop_Mushroom_Common_Brown": 0.3377,
+    "Plant_Crop_Mushroom_Common_Blue": 0.3377,
+    "Plant_Crop_Mushroom_Common_Lime": 0.2681,
+    "Plant_Crop_Mushroom_Common_Lime_Large": 0.1996,
+    "Plant_Crop_Mushroom_Cap_Brown": 0.3556,
+    "Plant_Crop_Mushroom_Cap_White": 0.2403,
+    "Plant_Crop_Mushroom_Cap_Red": 0.4162,
+    "Plant_Crop_Mushroom_Cap_Green": 0.3556,
+    "Plant_Crop_Mushroom_Flatcap_Blue": 0.5,
+    "Plant_Crop_Mushroom_Flatcap_Green": 0.5,
+    "Plant_Crop_Mushroom_Shelve_Brown": 0.2159,
+    "Food_Wildmeat_Cooked": 0.4592,
+    "Food_Egg": 0.1778,
+    "Food_Fish_Grilled": 0.5,
+    "Food_Kebab_Meat": 0.44,
+    "Plant_Crop_Corn_Item": 0.3556,
+    "Food_Vegetable_Cooked": 0.4554,
+    "Plant_Fruit_Berries_Red": 0.5,
+    "Ingredient_Salt": 0.2769,
+    "Ingredient_Spices": 0.1714,
+    "Ingredient_Tree_Sap": 0.0,
+    "Plant_Crop_Wheat_Item": 0.0,
+    "Plant_Crop_Rice_Item": 0.0,
+    "Food_Popcorn": 0.1379
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Burgeria_Tomato_Slice.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Burgeria_Tomato_Slice.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Burgeria_Tomato_Slice.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Burgeria_Tomato_Slice.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#6a2e22",
+    "TextureComputedColor": "#6a2e22"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Sprite_Burgeria_Cauliflower_Florets.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Sprite_Burgeria_Cauliflower_Florets.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Sprite_Burgeria_Cauliflower_Florets.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Sprite_Burgeria_Cauliflower_Florets.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.25,
+    "ParticleColor": "#666159",
+    "TextureComputedColor": "#666159"
+  }
+}

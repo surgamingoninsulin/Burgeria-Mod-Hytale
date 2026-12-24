@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Popcorn.name"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Consumables/Food/Popcorn.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Popcorn_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.4414
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Popcorn.png"
+}

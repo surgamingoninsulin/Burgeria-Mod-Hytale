@@ -1,0 +1,28 @@
+{
+  "Input": [
+    {
+      "ItemId": "Plant_Fruit_Berries_Red",
+      "Quantity": 4
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Plant_Crop_Berry_Block",
+    "Quantity": 1
+  },
+  "Output": [
+    {
+      "ItemId": "Plant_Crop_Berry_Block",
+      "Quantity": 1
+    }
+  ],
+  "BenchRequirement": [
+    {
+      "Type": "Crafting",
+      "Id": "Farmingbench",
+      "Categories": [
+        "Seeds"
+      ]
+    }
+  ],
+  "TimeSeconds": 1
+}

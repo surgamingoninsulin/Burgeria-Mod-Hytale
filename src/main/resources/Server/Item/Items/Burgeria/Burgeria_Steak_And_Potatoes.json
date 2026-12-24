@@ -1,0 +1,82 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Steak_And_Potatoes.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Steak_And_Potatoes.png",
+  "Quality": "Common",
+  "Parent": "Template_Food",
+  "Categories": [
+    "Burgeria.Ingredients"
+  ],
+  "MaxStack": 25,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Steak_And_Potatoes.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Steak_And_Potatoes.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#775737",
+    "TextureComputedColor": "#775737",
+    "CustomModelScale": 0.6
+  },
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T3"
+  },
+  "IconProperties": {
+    "Scale": 1.0,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      0
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "Input": [
+      {
+        "ItemId": "Food_Vegetable_Cooked",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Patty_Cooked",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Plant_Crop_Onion_Item",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Cooked_Rice",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Steak_And_Potatoes",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  }
+}

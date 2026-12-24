@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Chilli.name",
+    "Description": "server.items.Plant_Crop_Chilli_Item.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Chilli.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Chilli_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.2203
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Chilli.png"
+}

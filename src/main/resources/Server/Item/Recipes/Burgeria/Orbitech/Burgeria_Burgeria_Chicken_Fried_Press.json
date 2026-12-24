@@ -1,0 +1,25 @@
+{
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Press"
+    }
+  ],
+  "Input": [
+    {
+      "ItemId": "Burgeria_Chicken_Fried",
+      "Quantity": 1
+    }
+  ],
+  "Output": [
+    {
+      "ItemId": "Burgeria_Nuggets",
+      "Quantity": 4
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Burgeria_Nuggets",
+    "Quantity": 4
+  },
+  "TimeSeconds": 2
+}

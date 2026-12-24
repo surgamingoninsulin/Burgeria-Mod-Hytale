@@ -1,0 +1,64 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Balcony_Floor.name",
+    "Description": "burgeria.items.Burgeria_Balcony_Floor.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Balcony_Floor.png",
+  "Categories": [
+    "Burgeria.Shop"
+  ],
+  "PlayerAnimationsId": "Block",
+  "MaxStack": 100,
+  "Quality": "Uncommon",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Wood",
+    "Textures": [
+      {
+        "Up": "BlockTextures/Burgeria/Burgeria_Balcony_Floor_up.png",
+        "Down": "BlockTextures/Burgeria/Burgeria_Balcony_Floor_down.png",
+        "Sides": "BlockTextures/Burgeria/Burgeria_Balcony_Floor_sides.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Burgeria_Balcony_Floor"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#b55742"
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Burgeria_Dining_Floor",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Burgeria_Exterior_Wall",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Balcony_Floor",
+        "Quantity": 4
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Floors"
+        ]
+      }
+    ]
+  },
+  "SubCategory": "Floor Set"
+}

@@ -1,0 +1,109 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Roof_Tiles_Hollow.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Roof_Tiles_Hollow.png",
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Roofs/Slope_Hollow.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Burgeria/Burgeria_Roof_Tiles.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Burgeria_Roof_Tiles_Hollow",
+        "GatherType": "Rocks"
+      }
+    },
+    "ParticleColor": "#b23a26",
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Blocks/Structures/Roofs/Corner_Hollow_Right.blockymodel",
+          "HitboxType": "Stairs_Thin_Corner_Right",
+          "FlipType": "OrthogonalInverse",
+          "InteractionHitboxType": "Roof_Corner_Right"
+        },
+        "Corner_Left": {
+          "CustomModel": "Blocks/Structures/Roofs/Corner_Hollow_Left.blockymodel",
+          "HitboxType": "Stairs_Thin_Corner_Left",
+          "FlipType": "Orthogonal",
+          "InteractionHitboxType": "Roof_Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Blocks/Structures/Roofs/Corner_Inverted_Hollow_Right.blockymodel",
+          "HitboxType": "Stairs_Inverted_Corner_Right",
+          "FlipType": "OrthogonalInverse",
+          "InteractionHitboxType": "Stairs_Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Blocks/Structures/Roofs/Corner_Inverted_Hollow_Left.blockymodel",
+          "HitboxType": "Stairs_Inverted_Corner_Left",
+          "FlipType": "Orthogonal",
+          "InteractionHitboxType": "Stairs_Inverted_Corner_Left"
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default",
+          "Block": "Burgeria_Roof_Tiles"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right",
+          "Block": "Burgeria_Roof_Tiles"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left",
+          "Block": "Burgeria_Roof_Tiles"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right",
+          "Block": "Burgeria_Roof_Tiles"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left",
+          "Block": "Burgeria_Roof_Tiles"
+        }
+      },
+      "Hollow": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof"
+    },
+    "Supporting": {},
+    "InteractionHitboxType": "Stairs",
+    "TextureComputedColor": "#a8402a"
+  },
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Burgeria"
+    ]
+  },
+  "Parent": "Wood_Softwood_Roof_Hollow",
+  "Variant": true,
+  "MaxStack": 100
+}

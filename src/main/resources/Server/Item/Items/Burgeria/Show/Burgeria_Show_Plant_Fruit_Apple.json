@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Fruit_Apple.name",
+    "Description": "server.items.Plant_Fruit_Apple.description"
+  },
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Resources/Ingredients/Apple.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Apple_Red.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 0.8
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Fruit_Apple.png"
+}

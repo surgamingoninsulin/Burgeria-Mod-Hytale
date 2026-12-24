@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Pot_Soup_Pumpkin_Soup.name",
+    "Description": "burgeria.items.Burgeria_Pot_Soup_Pumpkin_Soup.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Pot_Soup_Pumpkin_Soup.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Pot_Soup_Pumpkin_Soup.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Pot_Soup_Pumpkin_Soup.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#a67035",
+    "TextureComputedColor": "#a67035"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Burgeria/farmersdelight/cooking_pot_boil_soup1.ogg",
+        "Sounds/Burgeria/farmersdelight/cooking_pot_boil_soup2.ogg",
+        "Sounds/Burgeria/farmersdelight/cooking_pot_boil_soup3.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "Volume": -4
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Burgeria_Dust_Cloud"
+    }
+  ],
+  "CullDistance": 32,
+  "IsImportant": false
+}

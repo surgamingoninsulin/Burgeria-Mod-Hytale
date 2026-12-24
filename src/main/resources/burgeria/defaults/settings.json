@@ -1,0 +1,85 @@
+{
+  "//": "Gameplay tuning. Server owners change these in-game with /burgeriaadmin (it saves this file in the server's Burgeria data folder).",
+  "tickMillis": 100,
+  "walkSpeed": 2.0,
+  "spawnSecondsMin": 5,
+  "spawnSecondsMax": 10,
+  "spawnDistance": 8,
+  "despawnDistance": 10,
+  "queueSpacing": 1.3,
+  "waitingRange": 12,
+  "sitChance": 0.6,
+  "queueLength": 7,
+  "queueOffsetZ": 1.5,
+  "yawWalkingDegrees": 90,
+  "yawFacingCounterDegrees": 180,
+  "openHour": 6,
+  "lastSpawnHour": 18,
+  "closeHour": 20,
+  "minMenuMains": 3,
+  "maxOrderLayers": 14,
+  "reputationPriceBonusPerLevel": 0.2,
+  "chapterGateUntilLevel": 25,
+  "levelsPerChapter": 5,
+  "coins": [
+    {
+      "item": "Burgeria_Prisma_Coin",
+      "value": 10000
+    },
+    {
+      "item": "Burgeria_Mithril_Coin",
+      "value": 5000
+    },
+    {
+      "item": "Burgeria_Adamantite_Coin",
+      "value": 1000
+    },
+    {
+      "item": "Burgeria_Cobalt_Coin",
+      "value": 500
+    },
+    {
+      "item": "Burgeria_Thorium_Coin",
+      "value": 100
+    },
+    {
+      "item": "Burgeria_Gold_Coin",
+      "value": 50
+    },
+    {
+      "item": "Burgeria_Silver_Coin",
+      "value": 10
+    },
+    {
+      "item": "Burgeria_Iron_Coin",
+      "value": 5
+    },
+    {
+      "item": "Burgeria_Copper_Coin",
+      "value": 1
+    }
+  ],
+  "atmChanceMin": 0.02,
+  "atmChanceMax": 0.06,
+  "devMode": false,
+  "difficulty": 2,
+  "patienceEasy": 360,
+  "patienceNormal": 240,
+  "patienceHard": 150,
+  "angryDrop": 0.1,
+  "angryMaxDrop": 0.5,
+  "angryDays": 3,
+  "staffWageMin": 40,
+  "staffWageMax": 120,
+  "staffUnpaidDays": 5,
+  "staffFine": 250,
+  "staffTrainCost": 150,
+  "sideChance": 0.35,
+  "dipChance": 0.6,
+  "sidePrice": 12,
+  "dipPrice": 4,
+  "inspectorBadReviews": 4,
+  "inspectorCooldownMinutes": 40,
+  "inspectorFine": 300,
+  "inspectorSurpriseChance": 0.15
+}

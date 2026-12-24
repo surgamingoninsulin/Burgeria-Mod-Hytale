@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Order_Ticket.name",
+    "Description": "burgeria.items.Burgeria_Order_Ticket.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Order_Ticket.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Order_Ticket.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Order_Ticket.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 2.0,
+    "ParticleColor": "#978d8b",
+    "TextureComputedColor": "#978d8b"
+  }
+}

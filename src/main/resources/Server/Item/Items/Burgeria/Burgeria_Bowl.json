@@ -1,0 +1,40 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Bowl.name",
+    "Description": "burgeria.items.Burgeria_Bowl.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Bowl.png",
+  "Quality": "Common",
+  "Categories": [
+    "Burgeria.Tools"
+  ],
+  "MaxStack": 64,
+  "Model": "Items/Burgeria/Burgeria_Bowl.blockymodel",
+  "Texture": "Items/Burgeria/Burgeria_Bowl.png",
+  "PlayerAnimationsId": "Item",
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Burgeria_Bowl",
+        "Quantity": 4
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Burgeria_Workbench",
+        "Categories": [
+          "Burgeria_Tools"
+        ]
+      }
+    ]
+  }
+}

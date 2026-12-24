@@ -1,0 +1,24 @@
+{
+  "TranslationProperties": {
+    "Name": "burgeria.items.Burgeria_Ponder_Floor.name",
+    "Description": "burgeria.items.Burgeria_Ponder_Floor.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Burgeria_Ponder_Floor.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "HitboxType": "Food_Medium",
+    "CustomModel": "Items/Burgeria/Burgeria_Ponder_Floor.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Burgeria/Burgeria_Ponder_Floor.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0,
+    "ParticleColor": "#7c7875",
+    "TextureComputedColor": "#7c7875"
+  }
+}
