@@ -49,7 +49,6 @@ build/
 *.exe
 *.lnk
 opencode.bat
-runme.ps1
 
 # Reference models from other games: never publish
 animal_crossing_*.glb
@@ -60,7 +59,6 @@ burgeria NPC Maker.exe.config
 opencode.bat
 overview.md
 runeme.ps1
-to-do_board.ink
 content/
 
 
